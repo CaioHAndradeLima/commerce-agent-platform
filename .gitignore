@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.Python
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Build & tooling
+dist/
+build/
+.next/
+.turbo/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE & OS
+.idea/
+.vscode/
+.DS_Store
+*.swp
+
+# Logs & local data
+*.log
+data/local/
+.checkpoints/
