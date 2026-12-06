@@ -1,0 +1,12 @@
+**/node_modules
+.git
+.idea
+.vscode
+**/.terraform
+**/*.tfstate*
+reports
+data/runtime
+**/dist
+.env
+.env.*
+!.env.example

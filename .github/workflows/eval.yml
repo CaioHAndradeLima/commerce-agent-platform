@@ -1,0 +1,106 @@
+name: Eval (live LLM agent + LLM-as-judge)
+
+# Runs the real LangGraph agent (AGENT_LLM_MODE=gateway) against the full docker stack and scores every
+# scenario with deterministic assertions + an LLM judge, both routed through the LiteLLM gateway.
+# Works with whichever provider key is configured as a repo secret (Gemini, OpenAI or Anthropic).
+
+on:
+  workflow_dispatch:
+    inputs:
+      suite:
+        description: "Scenario suite: llm (LLM-path scenarios) or all"
+        default: all
+        type: choice
+        options: [all, llm]
+  push:
+    branches: [main]
+  pull_request:
+    paths:
+      - "agents/**"
+      - "apps/agent-api/**"
+      - "packages/eval/**"
+      - "packages/schemas/**"
+      - "packages/agent-config/**"
+      - "tests/eval/**"
+      - "infra/local/**"
+      - ".github/workflows/eval.yml"
+
+concurrency:
+  group: eval-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    outputs:
+      enabled: ${{ steps.check.outputs.enabled }}
+    steps:
+      - id: check
+        env:
+          GEMINI: ${{ secrets.GEMINI_API_KEY }}
+          OPENAI: ${{ secrets.OPENAI_API_KEY }}
+          ANTHROPIC: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          if [ -n "$GEMINI$OPENAI$ANTHROPIC" ]; then echo "enabled=true" >> "$GITHUB_OUTPUT";
+          else echo "enabled=false" >> "$GITHUB_OUTPUT"; echo "::notice::No LLM provider secret set — live eval skipped"; fi
+
+  eval-live:
+    needs: gate
+    if: needs.gate.outputs.enabled == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      EVAL_LIVE: "1"
+      AGENT_LLM_MODE: gateway
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      LITELLM_API_KEY: local-dev-master-key
+      AGENT_API_URL: http://localhost:8020
+      # Judge goes through the gateway; pick a route that exists for your key (vars.EVAL_JUDGE_MODEL overrides).
+      LITELLM_BASE_URL: http://localhost:4000
+      EVAL_JUDGE_MODEL: ${{ vars.EVAL_JUDGE_MODEL || (secrets.OPENAI_API_KEY != '' && 'reasoning-openai') || 'reasoning-gemini' }}
+      SESSION_MAX_COST_USD: "1"
+    steps:
+      - uses: actions/checkout@v7
+      - uses: pnpm/action-setup@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - uses: docker/setup-buildx-action@v4
+      - name: Start stack (agent in gateway mode)
+        run: |
+          cp .env.example .env
+          docker compose -f infra/local/docker-compose.yml --env-file .env up -d --build --wait --wait-timeout 600
+          curl -sf localhost:8020/v1/healthz
+      - name: Live smoke
+        run: pnpm test:eval:live
+      - name: LLM-as-judge eval
+        run: |
+          if [ "${{ github.event.inputs.suite }}" = "llm" ]; then pnpm eval:llm; else pnpm eval:all; fi
+      - name: Job summary
+        if: always()
+        run: |
+          python3 - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json, os
+          p = "reports/eval-summary.json"
+          if not os.path.exists(p):
+              print("No eval report produced."); raise SystemExit
+          d = json.load(open(p))
+          print(f"## LLM eval — {d['passed']}/{d['total']} passed\n")
+          print("| scenario | deterministic | judge overall | result |\n|---|---|---|---|")
+          for r in d["records"]:
+              j = r.get("judge") or {}
+              ok = r["deterministic_pass"] and j.get("pass", True)
+              print(f"| {r['scenario_id']} | {'✅' if r['deterministic_pass'] else '❌'} | {j.get('overall', '–')} | {'PASS' if ok else 'FAIL'} |")
+          PY
+      - name: Stack logs on failure
+        if: failure()
+        run: docker compose -f infra/local/docker-compose.yml logs --no-color --tail 200 agent-api litellm-gateway
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: eval-report
+          path: reports/

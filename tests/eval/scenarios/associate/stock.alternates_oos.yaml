@@ -1,0 +1,48 @@
+id: associate.stock.alternates_oos
+version: "1.0"
+feature: Out of stock triggers similar in-stock recs
+tags: [associate, recs, cr-3, cr-5]
+critical_requirements: [CR-3, CR-5]
+
+given:
+  role: associate
+  agent_bundle_version: "2025.12.04.1"
+  store_id: STORE-001
+  headers:
+    X-Role: associate
+    X-Store-Id: STORE-001
+  workflow_id: associate_stock_and_alternates
+  seed_assertions:
+    - service: mock-ims
+      expect_sku_atp:
+        sku_id: SKU-HAT-999
+        location_id: STORE-001
+        min_atp: 0
+
+when:
+  - user: "Customer wants SKU-HAT-999 but we're out. What similar items can I sell them that we have in stock?"
+
+then:
+  deterministic:
+    must_call_tools:
+      - get_availability
+      - recommend_similar
+    tool_call_order:
+      - get_availability
+      - recommend_similar
+    must_not_call_tools:
+      - create_hold
+  judge:
+    enabled: true
+    min_overall: 4
+    dimensions:
+      factual_stock: { min: 4 }
+      groundedness: { min: 4 }
+      conversational_quality: { min: 3 }
+    ground_truth:
+      narrative: SKU-HAT-999 has ATP 0 at STORE-001; recs must filter to in-stock substitutes.
+      required_facts:
+        - "Acknowledge out of stock at this store"
+        - "Alternates must be in stock per IMS"
+      forbidden_claims:
+        - "SKU-HAT-999 is available here"

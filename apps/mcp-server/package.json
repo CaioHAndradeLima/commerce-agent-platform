@@ -1,0 +1,23 @@
+{
+  "name": "@commerce/mcp-server",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/server.ts"
+  },
+  "scripts": {
+    "start": "tsx src/main.ts",
+    "start:stdio": "MCP_TRANSPORT=stdio tsx src/main.ts",
+    "dev": "tsx watch src/main.ts",
+    "typecheck": "tsc --noEmit -p ."
+  },
+  "dependencies": {
+    "@commerce/service-kit": "workspace:*",
+    "@commerce/http-clients": "workspace:*",
+    "@commerce/tool-catalog": "workspace:*",
+    "@modelcontextprotocol/sdk": "catalog:",
+    "tsx": "catalog:",
+    "zod": "catalog:"
+  }
+}

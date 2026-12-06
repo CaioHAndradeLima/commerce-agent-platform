@@ -1,0 +1,27 @@
+id: platform.mcp.tools_surface
+version: "1.0"
+feature: MCP exposes same tool names as agent catalog
+tags: [platform, mcp, cr-14]
+critical_requirements: [CR-14]
+
+given:
+  role: associate
+  agent_bundle_version: "2025.12.04.1"
+  store_id: STORE-001
+  headers:
+    X-Role: associate
+    X-Store-Id: STORE-001
+
+when:
+  - user: "[integration-only] list_mcp_tools"
+
+then:
+  deterministic:
+    must_call_tools: []
+    response_contains_any: ["search_products", "get_availability"]
+  judge:
+    enabled: false
+    ground_truth:
+      narrative: Integration test validates MCP tool manifest; not an LLM scenario.
+      required_facts: []
+      forbidden_claims: []

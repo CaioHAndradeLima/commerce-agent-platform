@@ -1,0 +1,17 @@
+{
+  "name": "@commerce/eval",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@commerce/schemas": "workspace:*",
+    "yaml": "catalog:",
+    "zod": "catalog:"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit -p ."
+  }
+}

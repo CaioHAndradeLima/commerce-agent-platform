@@ -1,0 +1,33 @@
+{
+  "name": "@commerce/agent-api",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/app.ts"
+  },
+  "scripts": {
+    "start": "tsx src/main.ts",
+    "dev": "tsx watch src/main.ts",
+    "typecheck": "tsc --noEmit -p ."
+  },
+  "dependencies": {
+    "@commerce/agent-config": "workspace:*",
+    "@commerce/http-clients": "workspace:*",
+    "@commerce/schemas": "workspace:*",
+    "@commerce/service-kit": "workspace:*",
+    "@commerce/tool-catalog": "workspace:*",
+    "@langchain/core": "catalog:",
+    "@langchain/langgraph": "catalog:",
+    "@langchain/openai": "catalog:",
+    "@langchain/langgraph-checkpoint": "catalog:",
+    "@langchain/langgraph-checkpoint-sqlite": "catalog:",
+    "better-sqlite3": "catalog:",
+    "fastify": "catalog:",
+    "tsx": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "catalog:"
+  }
+}

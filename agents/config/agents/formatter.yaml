@@ -1,0 +1,10 @@
+apiVersion: commerce.agents/v1
+agent: formatter
+kind: system
+description: Writes the final natural-language reply from structured payload
+versions:
+  "1":
+    prompt_ref: formatter@v1
+    model_ref: economical
+    tools: []
+active_version: "1"

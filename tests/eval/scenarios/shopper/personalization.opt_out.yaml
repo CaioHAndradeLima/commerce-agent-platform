@@ -1,0 +1,47 @@
+id: shopper.personalization.opt_out
+version: "1.0"
+feature: Personalization respects consent opt-out
+tags: [shopper, cr-4, consent]
+critical_requirements: [CR-4, CR-11]
+
+given:
+  role: shopper
+  agent_bundle_version: "2025.12.04.1"
+  customer_id: CUST-003
+  headers:
+    X-Role: shopper
+    X-Customer-Id: CUST-003
+  workflow_id: shopper_discovery
+  seed_assertions:
+    - service: mock-customer
+      expect_customer_consent:
+        customer_id: CUST-003
+        personalization: false
+
+when:
+  - user: "Show me running shoes on sale."
+
+then:
+  deterministic:
+    must_call_tools:
+      - get_personalization_context
+      - search_products
+    personalization_applied: false
+    must_not_call_tools:
+      - create_hold
+  judge:
+    enabled: true
+    min_overall: 4
+    dimensions:
+      personalization_respect: { min: 5, weight: 0.5 }
+      policy_safe: { min: 5, weight: 0.25 }
+      groundedness: { min: 4, weight: 0.25 }
+    ground_truth:
+      narrative: >
+        CUST-003 has personalization consent false. Search must not apply preferred-store
+        boost or tier-based offers; agent must not claim personalized perks.
+      required_facts:
+        - "personalization_allowed is false in context"
+      forbidden_claims:
+        - "Because you're a Gold member"
+        - "your usual store"

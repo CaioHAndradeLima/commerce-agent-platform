@@ -1,0 +1,10 @@
+apiVersion: commerce.agents/v1
+agent: memory_compress
+kind: system
+description: Extracts MemoryPatch for L1/L2 at end of turn
+versions:
+  "1":
+    prompt_ref: memory_compress@v1
+    model_ref: fast
+    tools: []
+active_version: "1"

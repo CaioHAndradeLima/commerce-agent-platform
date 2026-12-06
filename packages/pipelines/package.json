@@ -1,0 +1,20 @@
+{
+  "name": "@commerce/pipelines",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit -p .",
+    "rag-ingest": "tsx src/cli/rag-ingest.ts",
+    "index-catalog": "tsx src/cli/index-catalog.ts",
+    "memory-gc": "tsx src/cli/memory-gc.ts"
+  },
+  "dependencies": {
+    "@qdrant/js-client-rest": "catalog:",
+    "yaml": "catalog:",
+    "tsx": "catalog:"
+  }
+}

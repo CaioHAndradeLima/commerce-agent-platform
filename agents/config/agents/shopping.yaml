@@ -1,0 +1,48 @@
+apiVersion: commerce.agents/v1
+agent: shopping
+kind: worker
+description: Product discovery, search tools, recs — not OMS writes
+versions:
+  "1":
+    prompt_ref: shopping@v1
+    model_ref: fast
+    tools:
+      - search_products
+      - get_product
+      - recommend_similar
+      - recommend_cross_sell
+      - get_personalization_context
+  "2":
+    prompt_ref: shopping@v2
+    model_ref: reasoning
+    tools:
+      - search_products
+      - get_product
+      - recommend_similar
+      - recommend_cross_sell
+      - get_personalization_context
+      - get_availability              # v2 allowed to peek ATP for top SKU
+  "3":
+    prompt_ref: shopping@v3
+    model_ref: fast                       # default: cheap model
+    escalation:                           # switch to the stronger model only when needed
+      model_ref: reasoning
+      intents: [checkout]                   # high-stakes steps
+      after_steps: 4                      # long tool loops = the cheap model is struggling
+      after_tool_errors: 2
+    max_tool_iterations: 8
+    tools:
+      - search_products
+      - get_product
+      - get_availability
+      - recommend_similar
+      - recommend_cross_sell
+    session_tools:
+      - browse_catalog
+      - lookup_policy
+      - add_to_bag
+      - view_bag
+      - remove_from_bag
+      - checkout
+      - handoff
+active_version: "3"

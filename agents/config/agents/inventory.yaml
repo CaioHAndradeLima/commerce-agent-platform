@@ -1,0 +1,33 @@
+apiVersion: commerce.agents/v1
+agent: inventory
+kind: worker
+description: Store/DC stock, in-stock alternates, holds (HITL-gated)
+versions:
+  "1":
+    prompt_ref: inventory@v1
+    model_ref: fast
+    tools:
+      - get_availability
+      - get_nearby_stock
+      - get_product
+      - recommend_similar
+      - create_hold
+  "2":
+    prompt_ref: inventory@v2
+    model_ref: fast                       # default: cheap model
+    escalation:                           # switch to the stronger model only when needed
+      model_ref: reasoning
+      intents: [place_hold]       # high-stakes steps
+      after_steps: 3                      # long tool loops = the cheap model is struggling
+      after_tool_errors: 2
+    max_tool_iterations: 6
+    tools:
+      - get_availability
+      - get_nearby_stock
+      - get_product
+      - recommend_similar
+      - search_products
+    session_tools:
+      - request_hold
+      - handoff
+active_version: "2"

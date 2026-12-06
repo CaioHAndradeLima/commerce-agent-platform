@@ -1,0 +1,68 @@
+[
+  {
+    "location_id": "STORE-001",
+    "name": "Downtown Flagship",
+    "type": "store",
+    "city": "Seattle",
+    "lat": 47.6062,
+    "lng": -122.3321,
+    "bopis_enabled": true,
+    "curbside_enabled": true,
+    "hours": "09:00-21:00"
+  },
+  {
+    "location_id": "STORE-002",
+    "name": "Northgate Mall",
+    "type": "store",
+    "city": "Seattle",
+    "lat": 47.7062,
+    "lng": -122.3255,
+    "bopis_enabled": true,
+    "curbside_enabled": false,
+    "hours": "10:00-21:00"
+  },
+  {
+    "location_id": "STORE-003",
+    "name": "Bellevue Square",
+    "type": "store",
+    "city": "Bellevue",
+    "lat": 47.6156,
+    "lng": -122.2035,
+    "bopis_enabled": true,
+    "curbside_enabled": true,
+    "hours": "10:00-20:00"
+  },
+  {
+    "location_id": "STORE-004",
+    "name": "Tacoma Commons",
+    "type": "store",
+    "city": "Tacoma",
+    "lat": 47.2529,
+    "lng": -122.4443,
+    "bopis_enabled": true,
+    "curbside_enabled": false,
+    "hours": "10:00-20:00"
+  },
+  {
+    "location_id": "STORE-005",
+    "name": "Everett Station",
+    "type": "store",
+    "city": "Everett",
+    "lat": 47.979,
+    "lng": -122.2021,
+    "bopis_enabled": false,
+    "curbside_enabled": false,
+    "hours": "10:00-19:00"
+  },
+  {
+    "location_id": "DC-001",
+    "name": "Kent Distribution Center",
+    "type": "dc",
+    "city": "Kent",
+    "lat": 47.3809,
+    "lng": -122.2348,
+    "bopis_enabled": false,
+    "curbside_enabled": false,
+    "hours": "24h"
+  }
+]

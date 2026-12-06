@@ -1,0 +1,15 @@
+aws_region   = "us-east-1"
+environment  = "dev"
+project_name = "commerce-agent-platform"
+
+vpc_cidr  = "10.20.0.0/16"
+image_tag = "latest"
+
+# ECS sizing (dev — small)
+agent_api_cpu           = 512
+agent_api_memory        = 1024
+agent_api_desired_count = 1
+
+# Optional
+certificate_arn   = ""
+enable_documentdb = false

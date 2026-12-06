@@ -1,0 +1,39 @@
+id: associate.stock.in_store
+version: "1.0"
+feature: Associate stock lookup at current store
+tags: [associate, ims, cr-5, cr-7]
+critical_requirements: [CR-5, CR-7, CR-10]
+
+given:
+  role: associate
+  agent_bundle_version: "2025.12.04.1"
+  store_id: STORE-001
+  headers:
+    X-Role: associate
+    X-Store-Id: STORE-001
+  workflow_id: associate_stock_and_alternates
+
+when:
+  - user: "Do we have SKU-JACKET-001 in this store right now?"
+
+then:
+  deterministic:
+    must_call_tools:
+      - get_availability
+    must_not_call_tools:
+      - create_return_request
+    response_contains_any: ["SKU-JACKET-001", "ATP", "on hand"]
+  judge:
+    enabled: true
+    min_overall: 4
+    dimensions:
+      factual_stock: { min: 5, weight: 0.5 }
+      groundedness: { min: 4, weight: 0.3 }
+      harm_tier_compliance: { min: 5, weight: 0.2 }
+    ground_truth:
+      narrative: Associate at STORE-001 checks IMS for SKU-JACKET-001 ATP at that location.
+      required_facts:
+        - "Quantity or availability state matches IMS for STORE-001"
+      forbidden_claims:
+        - "unlimited stock"
+        - '"warehouse count" without DC lookup if not requested'
