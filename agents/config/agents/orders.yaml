@@ -1,0 +1,30 @@
+apiVersion: commerce.agents/v1
+agent: orders
+kind: worker
+description: OMS reads, policy RAG, return requests (HITL-gated)
+versions:
+  "1":
+    prompt_ref: orders@v1
+    model_ref: reasoning
+    tools:
+      - get_order
+      - list_customer_orders
+      - retrieve_policies
+      - create_return_request
+  "2":
+    prompt_ref: orders@v2
+    model_ref: fast                       # default: cheap model
+    escalation:                           # switch to the stronger model only when needed
+      model_ref: reasoning
+      intents: [return_request]       # high-stakes steps
+      after_steps: 3                      # long tool loops = the cheap model is struggling
+      after_tool_errors: 2
+    max_tool_iterations: 6
+    tools:
+      - get_order
+      - list_customer_orders
+    session_tools:
+      - lookup_policy
+      - request_return
+      - handoff
+active_version: "2"

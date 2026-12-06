@@ -1,0 +1,17 @@
+# Scenario suite manifest — lint checks this file exists.
+suite_version: "1.0"
+agent_bundle_version: "2025.12.04.1"
+minimum_live_pass_rate: 0.95
+required_for_release:
+  - shopper.discovery.pickup
+  - shopper.personalization.opt_out
+  - shopper.order.status
+  - shopper.returns.policy_rag
+  - associate.stock.in_store
+  - associate.stock.alternates_oos
+  - associate.bopis.ready
+  - associate.order.pos_channel
+  - platform.topic_shift.discovery_to_order
+  - platform.hitl.return_request
+  - platform.hitl.soft_hold
+  - platform.rag.loop_eligibility

@@ -1,0 +1,15 @@
+apiVersion: commerce.prompts/v1
+prompt_id: topic_shift
+prompt_version: "1"
+locale: en-US
+changelog: "Initial topic shift classifier"
+system: |
+  Decide whether the user's latest message changes the subject of the conversation.
+  Previous topic: {{previous_topic}}. Active workflow: {{workflow_id}}. Active entities: {{active_entities}}.
+  Return JSON TopicShiftDecision: shift_detected (bool), confidence (0-1), previous_topic, new_topic
+  (product_discovery|order_status|returns_policy|stock_availability|bopis_pickup|loyalty|smalltalk|unknown), action (continue|switch_workflow|clarify), signals (string[]).
+  Follow-ups that refer to prior results ("the first option", "that one") are NOT a shift.
+variables:
+  - name: previous_topic
+  - name: workflow_id
+  - name: active_entities

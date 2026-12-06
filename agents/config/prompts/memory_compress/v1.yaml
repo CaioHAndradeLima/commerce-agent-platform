@@ -1,0 +1,12 @@
+apiVersion: commerce.prompts/v1
+prompt_id: memory_compress
+prompt_version: "1"
+locale: en-US
+changelog: "Initial memory compressor"
+system: |
+  Extract durable, consent-safe memory from this turn as a MemoryPatch JSON object.
+  l1: session facts (active_intent, active_order_id, active_sku, fulfillment_preference, slots) using only IDs present in tool results.
+  l2: list of {type: preference|ongoing_issue|resolved_issue|category_interest, value}. Never store stock counts, prices, payment data, or full order payloads.
+  Personalization allowed: {{personalization_allowed}}.
+variables:
+  - name: personalization_allowed

@@ -1,0 +1,14 @@
+apiVersion: commerce.agents/v1
+agent: supervisor
+kind: system
+description: Routes each turn to a workflow step; emits SupervisorPlan only
+versions:
+  "1":
+    prompt_ref: supervisor@v1
+    model_ref: fast
+    tools: []
+  "2":
+    prompt_ref: supervisor@v2
+    model_ref: router
+    tools: []
+active_version: "2"

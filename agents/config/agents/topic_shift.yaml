@@ -1,0 +1,10 @@
+apiVersion: commerce.agents/v1
+agent: topic_shift
+kind: system
+description: Classifies subject change; emits TopicShiftDecision only
+versions:
+  "1":
+    prompt_ref: topic_shift@v1
+    model_ref: fast
+    tools: []
+active_version: "1"

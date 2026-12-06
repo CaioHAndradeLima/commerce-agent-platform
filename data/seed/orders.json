@@ -1,0 +1,280 @@
+[
+  {
+    "order_id": "ORD-1001",
+    "customer_id": "CUST-001",
+    "channel": "web",
+    "store_id": null,
+    "status": "shipped",
+    "payment_status": "captured",
+    "placed_days_ago": 4,
+    "shipped_days_ago": 2,
+    "delivered_days_ago": null,
+    "fulfillment": {
+      "method": "ship",
+      "carrier": "UPS",
+      "tracking_number": "1Z999AA10123456784",
+      "estimated_delivery_days_from_now": 2
+    },
+    "lines": [
+      {
+        "sku_id": "SKU-JACKET-001",
+        "title": "Cascade Waterproof Hiking Shell Jacket",
+        "qty": 1,
+        "unit_price": 189,
+        "size": "M"
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-1002",
+    "customer_id": "CUST-001",
+    "channel": "web",
+    "store_id": null,
+    "status": "delivered",
+    "payment_status": "captured",
+    "placed_days_ago": 9,
+    "shipped_days_ago": 8,
+    "delivered_days_ago": 6,
+    "fulfillment": {
+      "method": "ship",
+      "carrier": "FedEx",
+      "tracking_number": "794612345678",
+      "estimated_delivery_days_from_now": null
+    },
+    "lines": [
+      {
+        "sku_id": "SKU-BOOTS-010",
+        "title": "Granite Waterproof Leather Hiking Boot",
+        "qty": 1,
+        "unit_price": 179,
+        "size": "10"
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-1003",
+    "customer_id": "CUST-002",
+    "channel": "web",
+    "store_id": null,
+    "status": "processing",
+    "payment_status": "authorized",
+    "placed_days_ago": 1,
+    "shipped_days_ago": null,
+    "delivered_days_ago": null,
+    "fulfillment": {
+      "method": "ship",
+      "carrier": null,
+      "tracking_number": null,
+      "estimated_delivery_days_from_now": 5
+    },
+    "lines": [
+      {
+        "sku_id": "SKU-SHOE-002",
+        "title": "Velocity Waterproof Running Shoe",
+        "qty": 1,
+        "unit_price": 106.95,
+        "size": "11"
+      },
+      {
+        "sku_id": "SKU-SOCK-001",
+        "title": "Ultralight Hiking Sock",
+        "qty": 2,
+        "unit_price": 19.44,
+        "size": "L"
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-1004",
+    "customer_id": "CUST-003",
+    "channel": "web",
+    "store_id": null,
+    "status": "delivered",
+    "payment_status": "captured",
+    "placed_days_ago": 45,
+    "shipped_days_ago": 44,
+    "delivered_days_ago": 41,
+    "fulfillment": {
+      "method": "ship",
+      "carrier": "USPS",
+      "tracking_number": "9400111899223344556677",
+      "estimated_delivery_days_from_now": null
+    },
+    "lines": [
+      {
+        "sku_id": "SKU-SHOE-005",
+        "title": "Velocity Road Running Shoe",
+        "qty": 1,
+        "unit_price": 164.62,
+        "size": "9"
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-2001",
+    "customer_id": "CUST-002",
+    "channel": "pos",
+    "store_id": "STORE-002",
+    "status": "completed",
+    "payment_status": "captured",
+    "placed_days_ago": 3,
+    "shipped_days_ago": null,
+    "delivered_days_ago": 3,
+    "fulfillment": {
+      "method": "in_store",
+      "register_id": "REG-02",
+      "associate_id": "ASSOC-117"
+    },
+    "lines": [
+      {
+        "sku_id": "SKU-PACK-003",
+        "title": "Trailhead Waterproof Hydration Pack",
+        "qty": 1,
+        "unit_price": 57.07
+      },
+      {
+        "sku_id": "SKU-HAT-102",
+        "title": "Breezy Beanie",
+        "qty": 1,
+        "unit_price": 20.83
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-2002",
+    "customer_id": "CUST-001",
+    "channel": "pos",
+    "store_id": "STORE-001",
+    "status": "completed",
+    "payment_status": "captured",
+    "placed_days_ago": 20,
+    "shipped_days_ago": null,
+    "delivered_days_ago": 20,
+    "fulfillment": {
+      "method": "in_store",
+      "register_id": "REG-05",
+      "associate_id": "ASSOC-042"
+    },
+    "lines": [
+      {
+        "sku_id": "SKU-BASE-002",
+        "title": "Midweight Base Layer Bottom",
+        "qty": 2,
+        "unit_price": 50.09,
+        "size": "M"
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-2003",
+    "customer_id": "CUST-003",
+    "channel": "pos",
+    "store_id": "STORE-003",
+    "status": "completed",
+    "payment_status": "captured",
+    "placed_days_ago": 12,
+    "shipped_days_ago": null,
+    "delivered_days_ago": 12,
+    "fulfillment": {
+      "method": "in_store",
+      "register_id": "REG-01",
+      "associate_id": "ASSOC-301"
+    },
+    "lines": [
+      {
+        "sku_id": "SKU-SOCK-003",
+        "title": "Ultralight Hiking Sock",
+        "qty": 3,
+        "unit_price": 22.47,
+        "size": "S"
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-3001",
+    "customer_id": "CUST-001",
+    "channel": "bopis",
+    "store_id": "STORE-002",
+    "status": "ready_for_pickup",
+    "payment_status": "captured",
+    "placed_days_ago": 1,
+    "shipped_days_ago": null,
+    "delivered_days_ago": null,
+    "fulfillment": {
+      "method": "pickup",
+      "pickup_location_id": "STORE-002",
+      "pickup_code": "PK-4821",
+      "ready_days_ago": 0,
+      "hold_until_days_from_now": 7
+    },
+    "lines": [
+      {
+        "sku_id": "SKU-PANT-002",
+        "title": "Trail Waterproof Hiking Pant",
+        "qty": 1,
+        "unit_price": 90.94,
+        "size": "M"
+      },
+      {
+        "sku_id": "SKU-SOCK-002",
+        "title": "Ultralight Running Sock",
+        "qty": 1,
+        "unit_price": 26.7,
+        "size": "M"
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-3002",
+    "customer_id": "CUST-002",
+    "channel": "bopis",
+    "store_id": "STORE-001",
+    "status": "picked_up",
+    "payment_status": "captured",
+    "placed_days_ago": 15,
+    "shipped_days_ago": null,
+    "delivered_days_ago": 14,
+    "fulfillment": {
+      "method": "pickup",
+      "pickup_location_id": "STORE-001",
+      "pickup_code": "PK-1198",
+      "ready_days_ago": 14,
+      "hold_until_days_from_now": null
+    },
+    "lines": [
+      {
+        "sku_id": "SKU-TENT-001",
+        "title": "Featherweight Waterproof Backpacking Tent",
+        "qty": 1,
+        "unit_price": 350.99
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-3003",
+    "customer_id": "CUST-003",
+    "channel": "bopis",
+    "store_id": "STORE-001",
+    "status": "processing",
+    "payment_status": "authorized",
+    "placed_days_ago": 0,
+    "shipped_days_ago": null,
+    "delivered_days_ago": null,
+    "fulfillment": {
+      "method": "pickup",
+      "pickup_location_id": "STORE-001",
+      "pickup_code": null,
+      "ready_days_ago": null,
+      "hold_until_days_from_now": null
+    },
+    "lines": [
+      {
+        "sku_id": "SKU-SHOE-007",
+        "title": "Stride Waterproof Racing Flat",
+        "qty": 1,
+        "unit_price": 125.09,
+        "size": "9"
+      }
+    ]
+  }
+]

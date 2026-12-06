@@ -1,0 +1,1637 @@
+[
+  {
+    "sku_id": "SKU-JACKET-001",
+    "similar_to": [
+      "SKU-JACKET-005",
+      "SKU-JACKET-010",
+      "SKU-JACKET-006",
+      "SKU-JACKET-008",
+      "SKU-JACKET-013"
+    ],
+    "cross_sell": [
+      "SKU-PANT-001",
+      "SKU-PANT-002",
+      "SKU-BASE-001",
+      "SKU-BASE-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-JACKET-002",
+    "similar_to": [
+      "SKU-JACKET-007",
+      "SKU-JACKET-003",
+      "SKU-JACKET-014",
+      "SKU-JACKET-013",
+      "SKU-JACKET-006"
+    ],
+    "cross_sell": [
+      "SKU-PANT-001",
+      "SKU-PANT-002",
+      "SKU-BASE-001",
+      "SKU-BASE-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-JACKET-003",
+    "similar_to": [
+      "SKU-JACKET-007",
+      "SKU-JACKET-002",
+      "SKU-JACKET-014",
+      "SKU-JACKET-009",
+      "SKU-JACKET-013"
+    ],
+    "cross_sell": [
+      "SKU-PANT-001",
+      "SKU-PANT-002",
+      "SKU-BASE-001",
+      "SKU-BASE-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-JACKET-004",
+    "similar_to": [
+      "SKU-JACKET-012",
+      "SKU-JACKET-011",
+      "SKU-JACKET-008",
+      "SKU-JACKET-001",
+      "SKU-JACKET-005"
+    ],
+    "cross_sell": [
+      "SKU-PANT-001",
+      "SKU-PANT-002",
+      "SKU-BASE-001",
+      "SKU-BASE-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-JACKET-005",
+    "similar_to": [
+      "SKU-JACKET-001",
+      "SKU-JACKET-010",
+      "SKU-JACKET-006",
+      "SKU-JACKET-008",
+      "SKU-JACKET-013"
+    ],
+    "cross_sell": [
+      "SKU-PANT-001",
+      "SKU-PANT-002",
+      "SKU-BASE-001",
+      "SKU-BASE-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-JACKET-006",
+    "similar_to": [
+      "SKU-JACKET-010",
+      "SKU-JACKET-005",
+      "SKU-JACKET-013",
+      "SKU-JACKET-001",
+      "SKU-JACKET-009"
+    ],
+    "cross_sell": [
+      "SKU-PANT-001",
+      "SKU-PANT-002",
+      "SKU-BASE-001",
+      "SKU-BASE-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-JACKET-007",
+    "similar_to": [
+      "SKU-JACKET-002",
+      "SKU-JACKET-003",
+      "SKU-JACKET-014",
+      "SKU-JACKET-013",
+      "SKU-JACKET-009"
+    ],
+    "cross_sell": [
+      "SKU-PANT-001",
+      "SKU-PANT-002",
+      "SKU-BASE-001",
+      "SKU-BASE-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-JACKET-008",
+    "similar_to": [
+      "SKU-JACKET-001",
+      "SKU-JACKET-011",
+      "SKU-JACKET-005",
+      "SKU-JACKET-012",
+      "SKU-JACKET-010"
+    ],
+    "cross_sell": [
+      "SKU-PANT-001",
+      "SKU-PANT-002",
+      "SKU-BASE-001",
+      "SKU-BASE-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-JACKET-009",
+    "similar_to": [
+      "SKU-JACKET-015",
+      "SKU-JACKET-013",
+      "SKU-JACKET-006",
+      "SKU-JACKET-010",
+      "SKU-JACKET-005"
+    ],
+    "cross_sell": [
+      "SKU-PANT-001",
+      "SKU-PANT-002",
+      "SKU-BASE-001",
+      "SKU-BASE-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-JACKET-010",
+    "similar_to": [
+      "SKU-JACKET-006",
+      "SKU-JACKET-005",
+      "SKU-JACKET-001",
+      "SKU-JACKET-013",
+      "SKU-JACKET-009"
+    ],
+    "cross_sell": [
+      "SKU-PANT-001",
+      "SKU-PANT-002",
+      "SKU-BASE-001",
+      "SKU-BASE-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-JACKET-011",
+    "similar_to": [
+      "SKU-JACKET-012",
+      "SKU-JACKET-004",
+      "SKU-JACKET-008",
+      "SKU-JACKET-001",
+      "SKU-JACKET-005"
+    ],
+    "cross_sell": [
+      "SKU-PANT-001",
+      "SKU-PANT-002",
+      "SKU-BASE-001",
+      "SKU-BASE-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-JACKET-012",
+    "similar_to": [
+      "SKU-JACKET-011",
+      "SKU-JACKET-004",
+      "SKU-JACKET-008",
+      "SKU-JACKET-001",
+      "SKU-JACKET-005"
+    ],
+    "cross_sell": [
+      "SKU-PANT-001",
+      "SKU-PANT-002",
+      "SKU-BASE-001",
+      "SKU-BASE-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-JACKET-013",
+    "similar_to": [
+      "SKU-JACKET-009",
+      "SKU-JACKET-006",
+      "SKU-JACKET-015",
+      "SKU-JACKET-010",
+      "SKU-JACKET-005"
+    ],
+    "cross_sell": [
+      "SKU-PANT-001",
+      "SKU-PANT-002",
+      "SKU-BASE-001",
+      "SKU-BASE-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-JACKET-014",
+    "similar_to": [
+      "SKU-JACKET-003",
+      "SKU-JACKET-007",
+      "SKU-JACKET-002",
+      "SKU-JACKET-015",
+      "SKU-JACKET-009"
+    ],
+    "cross_sell": [
+      "SKU-PANT-001",
+      "SKU-PANT-002",
+      "SKU-BASE-001",
+      "SKU-BASE-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-JACKET-015",
+    "similar_to": [
+      "SKU-JACKET-009",
+      "SKU-JACKET-013",
+      "SKU-JACKET-006",
+      "SKU-JACKET-010",
+      "SKU-JACKET-005"
+    ],
+    "cross_sell": [
+      "SKU-PANT-001",
+      "SKU-PANT-002",
+      "SKU-BASE-001",
+      "SKU-BASE-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-BOOTS-001",
+    "similar_to": [
+      "SKU-BOOTS-005",
+      "SKU-BOOTS-004",
+      "SKU-BOOTS-007",
+      "SKU-BOOTS-011",
+      "SKU-BOOTS-002"
+    ],
+    "cross_sell": [
+      "SKU-SOCK-001",
+      "SKU-SOCK-002",
+      "SKU-PANT-001",
+      "SKU-PANT-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-BOOTS-002",
+    "similar_to": [
+      "SKU-BOOTS-012",
+      "SKU-BOOTS-011",
+      "SKU-BOOTS-010",
+      "SKU-BOOTS-006",
+      "SKU-BOOTS-003"
+    ],
+    "cross_sell": [
+      "SKU-SOCK-001",
+      "SKU-SOCK-002",
+      "SKU-PANT-001",
+      "SKU-PANT-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-BOOTS-003",
+    "similar_to": [
+      "SKU-BOOTS-006",
+      "SKU-BOOTS-010",
+      "SKU-BOOTS-008",
+      "SKU-BOOTS-009",
+      "SKU-BOOTS-012"
+    ],
+    "cross_sell": [
+      "SKU-SOCK-001",
+      "SKU-SOCK-002",
+      "SKU-PANT-001",
+      "SKU-PANT-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-BOOTS-004",
+    "similar_to": [
+      "SKU-BOOTS-007",
+      "SKU-BOOTS-005",
+      "SKU-BOOTS-001",
+      "SKU-BOOTS-009",
+      "SKU-BOOTS-008"
+    ],
+    "cross_sell": [
+      "SKU-SOCK-001",
+      "SKU-SOCK-002",
+      "SKU-PANT-001",
+      "SKU-PANT-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-BOOTS-005",
+    "similar_to": [
+      "SKU-BOOTS-001",
+      "SKU-BOOTS-004",
+      "SKU-BOOTS-007",
+      "SKU-BOOTS-010",
+      "SKU-BOOTS-006"
+    ],
+    "cross_sell": [
+      "SKU-SOCK-001",
+      "SKU-SOCK-002",
+      "SKU-PANT-001",
+      "SKU-PANT-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-BOOTS-006",
+    "similar_to": [
+      "SKU-BOOTS-010",
+      "SKU-BOOTS-003",
+      "SKU-BOOTS-012",
+      "SKU-BOOTS-002",
+      "SKU-BOOTS-008"
+    ],
+    "cross_sell": [
+      "SKU-SOCK-001",
+      "SKU-SOCK-002",
+      "SKU-PANT-001",
+      "SKU-PANT-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-BOOTS-007",
+    "similar_to": [
+      "SKU-BOOTS-004",
+      "SKU-BOOTS-005",
+      "SKU-BOOTS-001",
+      "SKU-BOOTS-009",
+      "SKU-BOOTS-008"
+    ],
+    "cross_sell": [
+      "SKU-SOCK-001",
+      "SKU-SOCK-002",
+      "SKU-PANT-001",
+      "SKU-PANT-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-BOOTS-008",
+    "similar_to": [
+      "SKU-BOOTS-009",
+      "SKU-BOOTS-003",
+      "SKU-BOOTS-006",
+      "SKU-BOOTS-010",
+      "SKU-BOOTS-012"
+    ],
+    "cross_sell": [
+      "SKU-SOCK-001",
+      "SKU-SOCK-002",
+      "SKU-PANT-001",
+      "SKU-PANT-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-BOOTS-009",
+    "similar_to": [
+      "SKU-BOOTS-008",
+      "SKU-BOOTS-003",
+      "SKU-BOOTS-006",
+      "SKU-BOOTS-010",
+      "SKU-BOOTS-012"
+    ],
+    "cross_sell": [
+      "SKU-SOCK-001",
+      "SKU-SOCK-002",
+      "SKU-PANT-001",
+      "SKU-PANT-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-BOOTS-010",
+    "similar_to": [
+      "SKU-BOOTS-006",
+      "SKU-BOOTS-003",
+      "SKU-BOOTS-012",
+      "SKU-BOOTS-002",
+      "SKU-BOOTS-008"
+    ],
+    "cross_sell": [
+      "SKU-SOCK-001",
+      "SKU-SOCK-002",
+      "SKU-PANT-001",
+      "SKU-PANT-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-BOOTS-011",
+    "similar_to": [
+      "SKU-BOOTS-002",
+      "SKU-BOOTS-012",
+      "SKU-BOOTS-010",
+      "SKU-BOOTS-006",
+      "SKU-BOOTS-003"
+    ],
+    "cross_sell": [
+      "SKU-SOCK-001",
+      "SKU-SOCK-002",
+      "SKU-PANT-001",
+      "SKU-PANT-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-BOOTS-012",
+    "similar_to": [
+      "SKU-BOOTS-002",
+      "SKU-BOOTS-010",
+      "SKU-BOOTS-006",
+      "SKU-BOOTS-011",
+      "SKU-BOOTS-003"
+    ],
+    "cross_sell": [
+      "SKU-SOCK-001",
+      "SKU-SOCK-002",
+      "SKU-PANT-001",
+      "SKU-PANT-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-HAT-101",
+    "similar_to": [
+      "SKU-HAT-104",
+      "SKU-HAT-107",
+      "SKU-HAT-108",
+      "SKU-HAT-109",
+      "SKU-HAT-999"
+    ],
+    "cross_sell": [
+      "SKU-ACC-001",
+      "SKU-ACC-002",
+      "SKU-JACKET-001",
+      "SKU-JACKET-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-HAT-102",
+    "similar_to": [
+      "SKU-HAT-107",
+      "SKU-HAT-104",
+      "SKU-HAT-101",
+      "SKU-HAT-108",
+      "SKU-HAT-109"
+    ],
+    "cross_sell": [
+      "SKU-ACC-001",
+      "SKU-ACC-002",
+      "SKU-JACKET-001",
+      "SKU-JACKET-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-HAT-103",
+    "similar_to": [
+      "SKU-HAT-105",
+      "SKU-HAT-106",
+      "SKU-HAT-999",
+      "SKU-HAT-109",
+      "SKU-HAT-108"
+    ],
+    "cross_sell": [
+      "SKU-ACC-001",
+      "SKU-ACC-002",
+      "SKU-JACKET-001",
+      "SKU-JACKET-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-HAT-104",
+    "similar_to": [
+      "SKU-HAT-107",
+      "SKU-HAT-102",
+      "SKU-HAT-101",
+      "SKU-HAT-108",
+      "SKU-HAT-109"
+    ],
+    "cross_sell": [
+      "SKU-ACC-001",
+      "SKU-ACC-002",
+      "SKU-JACKET-001",
+      "SKU-JACKET-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-HAT-105",
+    "similar_to": [
+      "SKU-HAT-103",
+      "SKU-HAT-106",
+      "SKU-HAT-999",
+      "SKU-HAT-109",
+      "SKU-HAT-108"
+    ],
+    "cross_sell": [
+      "SKU-ACC-001",
+      "SKU-ACC-002",
+      "SKU-JACKET-001",
+      "SKU-JACKET-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-HAT-106",
+    "similar_to": [
+      "SKU-HAT-103",
+      "SKU-HAT-105",
+      "SKU-HAT-999",
+      "SKU-HAT-109",
+      "SKU-HAT-108"
+    ],
+    "cross_sell": [
+      "SKU-ACC-001",
+      "SKU-ACC-002",
+      "SKU-JACKET-001",
+      "SKU-JACKET-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-HAT-107",
+    "similar_to": [
+      "SKU-HAT-104",
+      "SKU-HAT-102",
+      "SKU-HAT-101",
+      "SKU-HAT-108",
+      "SKU-HAT-109"
+    ],
+    "cross_sell": [
+      "SKU-ACC-001",
+      "SKU-ACC-002",
+      "SKU-JACKET-001",
+      "SKU-JACKET-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-HAT-108",
+    "similar_to": [
+      "SKU-HAT-109",
+      "SKU-HAT-999",
+      "SKU-HAT-101",
+      "SKU-HAT-106",
+      "SKU-HAT-103"
+    ],
+    "cross_sell": [
+      "SKU-ACC-001",
+      "SKU-ACC-002",
+      "SKU-JACKET-001",
+      "SKU-JACKET-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-HAT-109",
+    "similar_to": [
+      "SKU-HAT-999",
+      "SKU-HAT-108",
+      "SKU-HAT-106",
+      "SKU-HAT-103",
+      "SKU-HAT-105"
+    ],
+    "cross_sell": [
+      "SKU-ACC-001",
+      "SKU-ACC-002",
+      "SKU-JACKET-001",
+      "SKU-JACKET-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-HAT-999",
+    "similar_to": [
+      "SKU-HAT-109",
+      "SKU-HAT-108",
+      "SKU-HAT-106",
+      "SKU-HAT-103",
+      "SKU-HAT-105"
+    ],
+    "cross_sell": [
+      "SKU-ACC-001",
+      "SKU-ACC-002",
+      "SKU-JACKET-001",
+      "SKU-JACKET-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-SHOE-001",
+    "similar_to": [
+      "SKU-SHOE-010",
+      "SKU-SHOE-005",
+      "SKU-SHOE-015",
+      "SKU-SHOE-004",
+      "SKU-SHOE-008"
+    ],
+    "cross_sell": [
+      "SKU-SOCK-001",
+      "SKU-SOCK-002",
+      "SKU-BASE-001",
+      "SKU-BASE-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-SHOE-002",
+    "similar_to": [
+      "SKU-SHOE-009",
+      "SKU-SHOE-006",
+      "SKU-SHOE-007",
+      "SKU-SHOE-012",
+      "SKU-SHOE-013"
+    ],
+    "cross_sell": [
+      "SKU-SOCK-001",
+      "SKU-SOCK-002",
+      "SKU-BASE-001",
+      "SKU-BASE-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-SHOE-003",
+    "similar_to": [
+      "SKU-SHOE-014",
+      "SKU-SHOE-013",
+      "SKU-SHOE-008",
+      "SKU-SHOE-004",
+      "SKU-SHOE-015"
+    ],
+    "cross_sell": [
+      "SKU-SOCK-001",
+      "SKU-SOCK-002",
+      "SKU-BASE-001",
+      "SKU-BASE-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-SHOE-004",
+    "similar_to": [
+      "SKU-SHOE-015",
+      "SKU-SHOE-005",
+      "SKU-SHOE-008",
+      "SKU-SHOE-014",
+      "SKU-SHOE-010"
+    ],
+    "cross_sell": [
+      "SKU-SOCK-001",
+      "SKU-SOCK-002",
+      "SKU-BASE-001",
+      "SKU-BASE-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-SHOE-005",
+    "similar_to": [
+      "SKU-SHOE-015",
+      "SKU-SHOE-004",
+      "SKU-SHOE-010",
+      "SKU-SHOE-001",
+      "SKU-SHOE-008"
+    ],
+    "cross_sell": [
+      "SKU-SOCK-001",
+      "SKU-SOCK-002",
+      "SKU-BASE-001",
+      "SKU-BASE-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-SHOE-006",
+    "similar_to": [
+      "SKU-SHOE-007",
+      "SKU-SHOE-009",
+      "SKU-SHOE-002",
+      "SKU-SHOE-012",
+      "SKU-SHOE-013"
+    ],
+    "cross_sell": [
+      "SKU-SOCK-001",
+      "SKU-SOCK-002",
+      "SKU-BASE-001",
+      "SKU-BASE-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-SHOE-007",
+    "similar_to": [
+      "SKU-SHOE-006",
+      "SKU-SHOE-009",
+      "SKU-SHOE-002",
+      "SKU-SHOE-012",
+      "SKU-SHOE-003"
+    ],
+    "cross_sell": [
+      "SKU-SOCK-001",
+      "SKU-SOCK-002",
+      "SKU-BASE-001",
+      "SKU-BASE-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-SHOE-008",
+    "similar_to": [
+      "SKU-SHOE-014",
+      "SKU-SHOE-003",
+      "SKU-SHOE-004",
+      "SKU-SHOE-013",
+      "SKU-SHOE-015"
+    ],
+    "cross_sell": [
+      "SKU-SOCK-001",
+      "SKU-SOCK-002",
+      "SKU-BASE-001",
+      "SKU-BASE-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-SHOE-009",
+    "similar_to": [
+      "SKU-SHOE-006",
+      "SKU-SHOE-002",
+      "SKU-SHOE-007",
+      "SKU-SHOE-012",
+      "SKU-SHOE-013"
+    ],
+    "cross_sell": [
+      "SKU-SOCK-001",
+      "SKU-SOCK-002",
+      "SKU-BASE-001",
+      "SKU-BASE-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-SHOE-010",
+    "similar_to": [
+      "SKU-SHOE-001",
+      "SKU-SHOE-005",
+      "SKU-SHOE-015",
+      "SKU-SHOE-004",
+      "SKU-SHOE-008"
+    ],
+    "cross_sell": [
+      "SKU-SOCK-001",
+      "SKU-SOCK-002",
+      "SKU-BASE-001",
+      "SKU-BASE-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-SHOE-011",
+    "similar_to": [
+      "SKU-SHOE-013",
+      "SKU-SHOE-003",
+      "SKU-SHOE-014",
+      "SKU-SHOE-008",
+      "SKU-SHOE-004"
+    ],
+    "cross_sell": [
+      "SKU-SOCK-001",
+      "SKU-SOCK-002",
+      "SKU-BASE-001",
+      "SKU-BASE-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-SHOE-012",
+    "similar_to": [
+      "SKU-SHOE-007",
+      "SKU-SHOE-006",
+      "SKU-SHOE-009",
+      "SKU-SHOE-002",
+      "SKU-SHOE-004"
+    ],
+    "cross_sell": [
+      "SKU-SOCK-001",
+      "SKU-SOCK-002",
+      "SKU-BASE-001",
+      "SKU-BASE-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-SHOE-013",
+    "similar_to": [
+      "SKU-SHOE-003",
+      "SKU-SHOE-014",
+      "SKU-SHOE-008",
+      "SKU-SHOE-004",
+      "SKU-SHOE-015"
+    ],
+    "cross_sell": [
+      "SKU-SOCK-001",
+      "SKU-SOCK-002",
+      "SKU-BASE-001",
+      "SKU-BASE-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-SHOE-014",
+    "similar_to": [
+      "SKU-SHOE-008",
+      "SKU-SHOE-003",
+      "SKU-SHOE-013",
+      "SKU-SHOE-004",
+      "SKU-SHOE-015"
+    ],
+    "cross_sell": [
+      "SKU-SOCK-001",
+      "SKU-SOCK-002",
+      "SKU-BASE-001",
+      "SKU-BASE-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-SHOE-015",
+    "similar_to": [
+      "SKU-SHOE-005",
+      "SKU-SHOE-004",
+      "SKU-SHOE-010",
+      "SKU-SHOE-001",
+      "SKU-SHOE-008"
+    ],
+    "cross_sell": [
+      "SKU-SOCK-001",
+      "SKU-SOCK-002",
+      "SKU-BASE-001",
+      "SKU-BASE-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-PACK-001",
+    "similar_to": [
+      "SKU-PACK-006",
+      "SKU-PACK-010",
+      "SKU-PACK-003",
+      "SKU-PACK-007",
+      "SKU-PACK-002"
+    ],
+    "cross_sell": [
+      "SKU-TENT-001",
+      "SKU-TENT-002",
+      "SKU-JACKET-001",
+      "SKU-JACKET-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-PACK-002",
+    "similar_to": [
+      "SKU-PACK-007",
+      "SKU-PACK-009",
+      "SKU-PACK-005",
+      "SKU-PACK-004",
+      "SKU-PACK-008"
+    ],
+    "cross_sell": [
+      "SKU-TENT-001",
+      "SKU-TENT-002",
+      "SKU-JACKET-001",
+      "SKU-JACKET-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-PACK-003",
+    "similar_to": [
+      "SKU-PACK-010",
+      "SKU-PACK-006",
+      "SKU-PACK-001",
+      "SKU-PACK-008",
+      "SKU-PACK-004"
+    ],
+    "cross_sell": [
+      "SKU-TENT-001",
+      "SKU-TENT-002",
+      "SKU-JACKET-001",
+      "SKU-JACKET-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-PACK-004",
+    "similar_to": [
+      "SKU-PACK-008",
+      "SKU-PACK-005",
+      "SKU-PACK-009",
+      "SKU-PACK-002",
+      "SKU-PACK-007"
+    ],
+    "cross_sell": [
+      "SKU-TENT-001",
+      "SKU-TENT-002",
+      "SKU-JACKET-001",
+      "SKU-JACKET-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-PACK-005",
+    "similar_to": [
+      "SKU-PACK-004",
+      "SKU-PACK-008",
+      "SKU-PACK-009",
+      "SKU-PACK-002",
+      "SKU-PACK-007"
+    ],
+    "cross_sell": [
+      "SKU-TENT-001",
+      "SKU-TENT-002",
+      "SKU-JACKET-001",
+      "SKU-JACKET-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-PACK-006",
+    "similar_to": [
+      "SKU-PACK-010",
+      "SKU-PACK-001",
+      "SKU-PACK-003",
+      "SKU-PACK-009",
+      "SKU-PACK-002"
+    ],
+    "cross_sell": [
+      "SKU-TENT-001",
+      "SKU-TENT-002",
+      "SKU-JACKET-001",
+      "SKU-JACKET-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-PACK-007",
+    "similar_to": [
+      "SKU-PACK-002",
+      "SKU-PACK-009",
+      "SKU-PACK-005",
+      "SKU-PACK-004",
+      "SKU-PACK-008"
+    ],
+    "cross_sell": [
+      "SKU-TENT-001",
+      "SKU-TENT-002",
+      "SKU-JACKET-001",
+      "SKU-JACKET-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-PACK-008",
+    "similar_to": [
+      "SKU-PACK-004",
+      "SKU-PACK-005",
+      "SKU-PACK-009",
+      "SKU-PACK-002",
+      "SKU-PACK-007"
+    ],
+    "cross_sell": [
+      "SKU-TENT-001",
+      "SKU-TENT-002",
+      "SKU-JACKET-001",
+      "SKU-JACKET-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-PACK-009",
+    "similar_to": [
+      "SKU-PACK-002",
+      "SKU-PACK-007",
+      "SKU-PACK-005",
+      "SKU-PACK-004",
+      "SKU-PACK-008"
+    ],
+    "cross_sell": [
+      "SKU-TENT-001",
+      "SKU-TENT-002",
+      "SKU-JACKET-001",
+      "SKU-JACKET-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-PACK-010",
+    "similar_to": [
+      "SKU-PACK-006",
+      "SKU-PACK-001",
+      "SKU-PACK-003",
+      "SKU-PACK-005",
+      "SKU-PACK-009"
+    ],
+    "cross_sell": [
+      "SKU-TENT-001",
+      "SKU-TENT-002",
+      "SKU-JACKET-001",
+      "SKU-JACKET-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-BASE-001",
+    "similar_to": [
+      "SKU-BASE-010",
+      "SKU-BASE-003",
+      "SKU-BASE-006",
+      "SKU-BASE-005",
+      "SKU-BASE-007"
+    ],
+    "cross_sell": [
+      "SKU-JACKET-001",
+      "SKU-JACKET-002",
+      "SKU-SOCK-001",
+      "SKU-SOCK-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-BASE-002",
+    "similar_to": [
+      "SKU-BASE-008",
+      "SKU-BASE-007",
+      "SKU-BASE-004",
+      "SKU-BASE-009",
+      "SKU-BASE-005"
+    ],
+    "cross_sell": [
+      "SKU-JACKET-001",
+      "SKU-JACKET-002",
+      "SKU-SOCK-001",
+      "SKU-SOCK-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-BASE-003",
+    "similar_to": [
+      "SKU-BASE-010",
+      "SKU-BASE-001",
+      "SKU-BASE-006",
+      "SKU-BASE-005",
+      "SKU-BASE-007"
+    ],
+    "cross_sell": [
+      "SKU-JACKET-001",
+      "SKU-JACKET-002",
+      "SKU-SOCK-001",
+      "SKU-SOCK-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-BASE-004",
+    "similar_to": [
+      "SKU-BASE-008",
+      "SKU-BASE-002",
+      "SKU-BASE-009",
+      "SKU-BASE-007",
+      "SKU-BASE-005"
+    ],
+    "cross_sell": [
+      "SKU-JACKET-001",
+      "SKU-JACKET-002",
+      "SKU-SOCK-001",
+      "SKU-SOCK-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-BASE-005",
+    "similar_to": [
+      "SKU-BASE-006",
+      "SKU-BASE-003",
+      "SKU-BASE-010",
+      "SKU-BASE-001",
+      "SKU-BASE-007"
+    ],
+    "cross_sell": [
+      "SKU-JACKET-001",
+      "SKU-JACKET-002",
+      "SKU-SOCK-001",
+      "SKU-SOCK-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-BASE-006",
+    "similar_to": [
+      "SKU-BASE-005",
+      "SKU-BASE-003",
+      "SKU-BASE-010",
+      "SKU-BASE-001",
+      "SKU-BASE-007"
+    ],
+    "cross_sell": [
+      "SKU-JACKET-001",
+      "SKU-JACKET-002",
+      "SKU-SOCK-001",
+      "SKU-SOCK-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-BASE-007",
+    "similar_to": [
+      "SKU-BASE-002",
+      "SKU-BASE-008",
+      "SKU-BASE-004",
+      "SKU-BASE-009",
+      "SKU-BASE-005"
+    ],
+    "cross_sell": [
+      "SKU-JACKET-001",
+      "SKU-JACKET-002",
+      "SKU-SOCK-001",
+      "SKU-SOCK-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-BASE-008",
+    "similar_to": [
+      "SKU-BASE-002",
+      "SKU-BASE-004",
+      "SKU-BASE-007",
+      "SKU-BASE-009",
+      "SKU-BASE-005"
+    ],
+    "cross_sell": [
+      "SKU-JACKET-001",
+      "SKU-JACKET-002",
+      "SKU-SOCK-001",
+      "SKU-SOCK-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-BASE-009",
+    "similar_to": [
+      "SKU-BASE-004",
+      "SKU-BASE-008",
+      "SKU-BASE-002",
+      "SKU-BASE-007",
+      "SKU-BASE-005"
+    ],
+    "cross_sell": [
+      "SKU-JACKET-001",
+      "SKU-JACKET-002",
+      "SKU-SOCK-001",
+      "SKU-SOCK-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-BASE-010",
+    "similar_to": [
+      "SKU-BASE-001",
+      "SKU-BASE-003",
+      "SKU-BASE-006",
+      "SKU-BASE-005",
+      "SKU-BASE-007"
+    ],
+    "cross_sell": [
+      "SKU-JACKET-001",
+      "SKU-JACKET-002",
+      "SKU-SOCK-001",
+      "SKU-SOCK-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-PANT-001",
+    "similar_to": [
+      "SKU-PANT-010",
+      "SKU-PANT-002",
+      "SKU-PANT-007",
+      "SKU-PANT-006",
+      "SKU-PANT-003"
+    ],
+    "cross_sell": [
+      "SKU-BOOTS-001",
+      "SKU-BOOTS-002",
+      "SKU-JACKET-001",
+      "SKU-JACKET-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-PANT-002",
+    "similar_to": [
+      "SKU-PANT-001",
+      "SKU-PANT-010",
+      "SKU-PANT-003",
+      "SKU-PANT-007",
+      "SKU-PANT-006"
+    ],
+    "cross_sell": [
+      "SKU-BOOTS-001",
+      "SKU-BOOTS-002",
+      "SKU-JACKET-001",
+      "SKU-JACKET-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-PANT-003",
+    "similar_to": [
+      "SKU-PANT-002",
+      "SKU-PANT-001",
+      "SKU-PANT-010",
+      "SKU-PANT-007",
+      "SKU-PANT-006"
+    ],
+    "cross_sell": [
+      "SKU-BOOTS-001",
+      "SKU-BOOTS-002",
+      "SKU-JACKET-001",
+      "SKU-JACKET-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-PANT-004",
+    "similar_to": [
+      "SKU-PANT-008",
+      "SKU-PANT-009",
+      "SKU-PANT-005",
+      "SKU-PANT-002",
+      "SKU-PANT-001"
+    ],
+    "cross_sell": [
+      "SKU-BOOTS-001",
+      "SKU-BOOTS-002",
+      "SKU-JACKET-001",
+      "SKU-JACKET-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-PANT-005",
+    "similar_to": [
+      "SKU-PANT-009",
+      "SKU-PANT-008",
+      "SKU-PANT-004",
+      "SKU-PANT-010",
+      "SKU-PANT-001"
+    ],
+    "cross_sell": [
+      "SKU-BOOTS-001",
+      "SKU-BOOTS-002",
+      "SKU-JACKET-001",
+      "SKU-JACKET-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-PANT-006",
+    "similar_to": [
+      "SKU-PANT-007",
+      "SKU-PANT-010",
+      "SKU-PANT-001",
+      "SKU-PANT-002",
+      "SKU-PANT-003"
+    ],
+    "cross_sell": [
+      "SKU-BOOTS-001",
+      "SKU-BOOTS-002",
+      "SKU-JACKET-001",
+      "SKU-JACKET-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-PANT-007",
+    "similar_to": [
+      "SKU-PANT-006",
+      "SKU-PANT-010",
+      "SKU-PANT-001",
+      "SKU-PANT-002",
+      "SKU-PANT-003"
+    ],
+    "cross_sell": [
+      "SKU-BOOTS-001",
+      "SKU-BOOTS-002",
+      "SKU-JACKET-001",
+      "SKU-JACKET-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-PANT-008",
+    "similar_to": [
+      "SKU-PANT-009",
+      "SKU-PANT-005",
+      "SKU-PANT-004",
+      "SKU-PANT-001",
+      "SKU-PANT-010"
+    ],
+    "cross_sell": [
+      "SKU-BOOTS-001",
+      "SKU-BOOTS-002",
+      "SKU-JACKET-001",
+      "SKU-JACKET-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-PANT-009",
+    "similar_to": [
+      "SKU-PANT-008",
+      "SKU-PANT-005",
+      "SKU-PANT-004",
+      "SKU-PANT-010",
+      "SKU-PANT-001"
+    ],
+    "cross_sell": [
+      "SKU-BOOTS-001",
+      "SKU-BOOTS-002",
+      "SKU-JACKET-001",
+      "SKU-JACKET-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-PANT-010",
+    "similar_to": [
+      "SKU-PANT-001",
+      "SKU-PANT-007",
+      "SKU-PANT-006",
+      "SKU-PANT-002",
+      "SKU-PANT-003"
+    ],
+    "cross_sell": [
+      "SKU-BOOTS-001",
+      "SKU-BOOTS-002",
+      "SKU-JACKET-001",
+      "SKU-JACKET-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-SOCK-001",
+    "similar_to": [
+      "SKU-SOCK-004",
+      "SKU-SOCK-003",
+      "SKU-SOCK-008",
+      "SKU-SOCK-006",
+      "SKU-SOCK-005"
+    ],
+    "cross_sell": [
+      "SKU-BOOTS-001",
+      "SKU-BOOTS-002",
+      "SKU-SHOE-001",
+      "SKU-SHOE-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-SOCK-002",
+    "similar_to": [
+      "SKU-SOCK-006",
+      "SKU-SOCK-003",
+      "SKU-SOCK-001",
+      "SKU-SOCK-004",
+      "SKU-SOCK-008"
+    ],
+    "cross_sell": [
+      "SKU-BOOTS-001",
+      "SKU-BOOTS-002",
+      "SKU-SHOE-001",
+      "SKU-SHOE-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-SOCK-003",
+    "similar_to": [
+      "SKU-SOCK-006",
+      "SKU-SOCK-001",
+      "SKU-SOCK-002",
+      "SKU-SOCK-004",
+      "SKU-SOCK-008"
+    ],
+    "cross_sell": [
+      "SKU-BOOTS-001",
+      "SKU-BOOTS-002",
+      "SKU-SHOE-001",
+      "SKU-SHOE-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-SOCK-004",
+    "similar_to": [
+      "SKU-SOCK-001",
+      "SKU-SOCK-008",
+      "SKU-SOCK-005",
+      "SKU-SOCK-007",
+      "SKU-SOCK-003"
+    ],
+    "cross_sell": [
+      "SKU-BOOTS-001",
+      "SKU-BOOTS-002",
+      "SKU-SHOE-001",
+      "SKU-SHOE-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-SOCK-005",
+    "similar_to": [
+      "SKU-SOCK-008",
+      "SKU-SOCK-007",
+      "SKU-SOCK-004",
+      "SKU-SOCK-001",
+      "SKU-SOCK-003"
+    ],
+    "cross_sell": [
+      "SKU-BOOTS-001",
+      "SKU-BOOTS-002",
+      "SKU-SHOE-001",
+      "SKU-SHOE-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-SOCK-006",
+    "similar_to": [
+      "SKU-SOCK-003",
+      "SKU-SOCK-002",
+      "SKU-SOCK-001",
+      "SKU-SOCK-004",
+      "SKU-SOCK-008"
+    ],
+    "cross_sell": [
+      "SKU-BOOTS-001",
+      "SKU-BOOTS-002",
+      "SKU-SHOE-001",
+      "SKU-SHOE-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-SOCK-007",
+    "similar_to": [
+      "SKU-SOCK-005",
+      "SKU-SOCK-008",
+      "SKU-SOCK-004",
+      "SKU-SOCK-001",
+      "SKU-SOCK-003"
+    ],
+    "cross_sell": [
+      "SKU-BOOTS-001",
+      "SKU-BOOTS-002",
+      "SKU-SHOE-001",
+      "SKU-SHOE-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-SOCK-008",
+    "similar_to": [
+      "SKU-SOCK-005",
+      "SKU-SOCK-007",
+      "SKU-SOCK-004",
+      "SKU-SOCK-001",
+      "SKU-SOCK-003"
+    ],
+    "cross_sell": [
+      "SKU-BOOTS-001",
+      "SKU-BOOTS-002",
+      "SKU-SHOE-001",
+      "SKU-SHOE-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-TENT-001",
+    "similar_to": [
+      "SKU-TENT-002",
+      "SKU-TENT-003",
+      "SKU-TENT-004",
+      "SKU-TENT-005"
+    ],
+    "cross_sell": [
+      "SKU-PACK-001",
+      "SKU-PACK-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-TENT-002",
+    "similar_to": [
+      "SKU-TENT-001",
+      "SKU-TENT-003",
+      "SKU-TENT-004",
+      "SKU-TENT-005"
+    ],
+    "cross_sell": [
+      "SKU-PACK-001",
+      "SKU-PACK-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-TENT-003",
+    "similar_to": [
+      "SKU-TENT-001",
+      "SKU-TENT-002",
+      "SKU-TENT-005",
+      "SKU-TENT-004"
+    ],
+    "cross_sell": [
+      "SKU-PACK-001",
+      "SKU-PACK-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-TENT-004",
+    "similar_to": [
+      "SKU-TENT-002",
+      "SKU-TENT-001",
+      "SKU-TENT-003",
+      "SKU-TENT-005"
+    ],
+    "cross_sell": [
+      "SKU-PACK-001",
+      "SKU-PACK-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-TENT-005",
+    "similar_to": [
+      "SKU-TENT-003",
+      "SKU-TENT-001",
+      "SKU-TENT-002",
+      "SKU-TENT-004"
+    ],
+    "cross_sell": [
+      "SKU-PACK-001",
+      "SKU-PACK-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-ACC-001",
+    "similar_to": [
+      "SKU-ACC-003",
+      "SKU-ACC-002",
+      "SKU-ACC-004",
+      "SKU-ACC-005"
+    ],
+    "cross_sell": [
+      "SKU-HAT-101",
+      "SKU-HAT-102",
+      "SKU-JACKET-001",
+      "SKU-JACKET-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-ACC-002",
+    "similar_to": [
+      "SKU-ACC-004",
+      "SKU-ACC-005",
+      "SKU-ACC-003",
+      "SKU-ACC-001"
+    ],
+    "cross_sell": [
+      "SKU-HAT-101",
+      "SKU-HAT-102",
+      "SKU-JACKET-001",
+      "SKU-JACKET-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-ACC-003",
+    "similar_to": [
+      "SKU-ACC-001",
+      "SKU-ACC-005",
+      "SKU-ACC-004",
+      "SKU-ACC-002"
+    ],
+    "cross_sell": [
+      "SKU-HAT-101",
+      "SKU-HAT-102",
+      "SKU-JACKET-001",
+      "SKU-JACKET-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-ACC-004",
+    "similar_to": [
+      "SKU-ACC-002",
+      "SKU-ACC-005",
+      "SKU-ACC-003",
+      "SKU-ACC-001"
+    ],
+    "cross_sell": [
+      "SKU-HAT-101",
+      "SKU-HAT-102",
+      "SKU-JACKET-001",
+      "SKU-JACKET-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-ACC-005",
+    "similar_to": [
+      "SKU-ACC-004",
+      "SKU-ACC-002",
+      "SKU-ACC-003",
+      "SKU-ACC-001"
+    ],
+    "cross_sell": [
+      "SKU-HAT-101",
+      "SKU-HAT-102",
+      "SKU-JACKET-001",
+      "SKU-JACKET-002"
+    ]
+  },
+  {
+    "sku_id": "SKU-HLANE-001",
+    "similar_to": [
+      "SKU-HLANE-005",
+      "SKU-HLANE-002",
+      "SKU-HLANE-004",
+      "SKU-HLANE-006"
+    ],
+    "cross_sell": []
+  },
+  {
+    "sku_id": "SKU-HLANE-002",
+    "similar_to": [
+      "SKU-HLANE-006",
+      "SKU-HLANE-001",
+      "SKU-HLANE-004",
+      "SKU-HLANE-005"
+    ],
+    "cross_sell": []
+  },
+  {
+    "sku_id": "SKU-HLANE-003",
+    "similar_to": [],
+    "cross_sell": []
+  },
+  {
+    "sku_id": "SKU-HLANE-004",
+    "similar_to": [
+      "SKU-HLANE-006",
+      "SKU-HLANE-005",
+      "SKU-HLANE-002",
+      "SKU-HLANE-001"
+    ],
+    "cross_sell": []
+  },
+  {
+    "sku_id": "SKU-HLANE-005",
+    "similar_to": [
+      "SKU-HLANE-001",
+      "SKU-HLANE-006",
+      "SKU-HLANE-004",
+      "SKU-HLANE-002"
+    ],
+    "cross_sell": []
+  },
+  {
+    "sku_id": "SKU-HLANE-006",
+    "similar_to": [
+      "SKU-HLANE-002",
+      "SKU-HLANE-005",
+      "SKU-HLANE-004",
+      "SKU-HLANE-001"
+    ],
+    "cross_sell": []
+  }
+]

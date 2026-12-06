@@ -1,0 +1,3818 @@
+[
+  {
+    "sku_id": "SKU-JACKET-001",
+    "location_id": "STORE-001",
+    "on_hand": 6,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-JACKET-001",
+    "location_id": "STORE-002",
+    "on_hand": 3,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-JACKET-001",
+    "location_id": "STORE-003",
+    "on_hand": 7,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-JACKET-001",
+    "location_id": "STORE-004",
+    "on_hand": 3,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-JACKET-001",
+    "location_id": "STORE-005",
+    "on_hand": 1,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-JACKET-001",
+    "location_id": "DC-001",
+    "on_hand": 163,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-JACKET-002",
+    "location_id": "STORE-001",
+    "on_hand": 7,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-JACKET-002",
+    "location_id": "STORE-002",
+    "on_hand": 3,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-JACKET-002",
+    "location_id": "STORE-003",
+    "on_hand": 9,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-JACKET-002",
+    "location_id": "STORE-004",
+    "on_hand": 6,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-JACKET-002",
+    "location_id": "STORE-005",
+    "on_hand": 8,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-JACKET-002",
+    "location_id": "DC-001",
+    "on_hand": 90,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-JACKET-003",
+    "location_id": "STORE-001",
+    "on_hand": 10,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-JACKET-003",
+    "location_id": "STORE-002",
+    "on_hand": 0,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-JACKET-003",
+    "location_id": "STORE-003",
+    "on_hand": 6,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-JACKET-003",
+    "location_id": "STORE-004",
+    "on_hand": 4,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-JACKET-003",
+    "location_id": "STORE-005",
+    "on_hand": 7,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-JACKET-003",
+    "location_id": "DC-001",
+    "on_hand": 196,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-JACKET-004",
+    "location_id": "STORE-001",
+    "on_hand": 2,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-JACKET-004",
+    "location_id": "STORE-002",
+    "on_hand": 0,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-JACKET-004",
+    "location_id": "STORE-003",
+    "on_hand": 9,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-JACKET-004",
+    "location_id": "STORE-004",
+    "on_hand": 4,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-JACKET-004",
+    "location_id": "STORE-005",
+    "on_hand": 8,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-JACKET-004",
+    "location_id": "DC-001",
+    "on_hand": 216,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-JACKET-005",
+    "location_id": "STORE-001",
+    "on_hand": 9,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-JACKET-005",
+    "location_id": "STORE-002",
+    "on_hand": 13,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-JACKET-005",
+    "location_id": "STORE-003",
+    "on_hand": 9,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-JACKET-005",
+    "location_id": "STORE-004",
+    "on_hand": 13,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-JACKET-005",
+    "location_id": "STORE-005",
+    "on_hand": 11,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-JACKET-005",
+    "location_id": "DC-001",
+    "on_hand": 21,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-JACKET-006",
+    "location_id": "STORE-001",
+    "on_hand": 1,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-JACKET-006",
+    "location_id": "STORE-002",
+    "on_hand": 1,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-JACKET-006",
+    "location_id": "STORE-003",
+    "on_hand": 10,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-JACKET-006",
+    "location_id": "STORE-004",
+    "on_hand": 4,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-JACKET-006",
+    "location_id": "STORE-005",
+    "on_hand": 2,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-JACKET-006",
+    "location_id": "DC-001",
+    "on_hand": 170,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-JACKET-007",
+    "location_id": "STORE-001",
+    "on_hand": 10,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-JACKET-007",
+    "location_id": "STORE-002",
+    "on_hand": 4,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-JACKET-007",
+    "location_id": "STORE-003",
+    "on_hand": 12,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-JACKET-007",
+    "location_id": "STORE-004",
+    "on_hand": 8,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-JACKET-007",
+    "location_id": "STORE-005",
+    "on_hand": 8,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-JACKET-007",
+    "location_id": "DC-001",
+    "on_hand": 83,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-JACKET-008",
+    "location_id": "STORE-001",
+    "on_hand": 6,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-JACKET-008",
+    "location_id": "STORE-002",
+    "on_hand": 3,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-JACKET-008",
+    "location_id": "STORE-003",
+    "on_hand": 9,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-JACKET-008",
+    "location_id": "STORE-004",
+    "on_hand": 5,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-JACKET-008",
+    "location_id": "STORE-005",
+    "on_hand": 1,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-JACKET-008",
+    "location_id": "DC-001",
+    "on_hand": 31,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-JACKET-009",
+    "location_id": "STORE-001",
+    "on_hand": 2,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-JACKET-009",
+    "location_id": "STORE-002",
+    "on_hand": 3,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-JACKET-009",
+    "location_id": "STORE-003",
+    "on_hand": 6,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-JACKET-009",
+    "location_id": "STORE-004",
+    "on_hand": 9,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-JACKET-009",
+    "location_id": "STORE-005",
+    "on_hand": 9,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-JACKET-009",
+    "location_id": "DC-001",
+    "on_hand": 68,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-JACKET-010",
+    "location_id": "STORE-001",
+    "on_hand": 7,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-JACKET-010",
+    "location_id": "STORE-002",
+    "on_hand": 4,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-JACKET-010",
+    "location_id": "STORE-003",
+    "on_hand": 7,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-JACKET-010",
+    "location_id": "STORE-004",
+    "on_hand": 11,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-JACKET-010",
+    "location_id": "STORE-005",
+    "on_hand": 11,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-JACKET-010",
+    "location_id": "DC-001",
+    "on_hand": 161,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-JACKET-011",
+    "location_id": "STORE-001",
+    "on_hand": 6,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-JACKET-011",
+    "location_id": "STORE-002",
+    "on_hand": 2,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-JACKET-011",
+    "location_id": "STORE-003",
+    "on_hand": 6,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-JACKET-011",
+    "location_id": "STORE-004",
+    "on_hand": 12,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-JACKET-011",
+    "location_id": "STORE-005",
+    "on_hand": 6,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-JACKET-011",
+    "location_id": "DC-001",
+    "on_hand": 76,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-JACKET-012",
+    "location_id": "STORE-001",
+    "on_hand": 2,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-JACKET-012",
+    "location_id": "STORE-002",
+    "on_hand": 13,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-JACKET-012",
+    "location_id": "STORE-003",
+    "on_hand": 13,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-JACKET-012",
+    "location_id": "STORE-004",
+    "on_hand": 3,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-JACKET-012",
+    "location_id": "STORE-005",
+    "on_hand": 6,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-JACKET-012",
+    "location_id": "DC-001",
+    "on_hand": 171,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-JACKET-013",
+    "location_id": "STORE-001",
+    "on_hand": 4,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-JACKET-013",
+    "location_id": "STORE-002",
+    "on_hand": 11,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-JACKET-013",
+    "location_id": "STORE-003",
+    "on_hand": 10,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-JACKET-013",
+    "location_id": "STORE-004",
+    "on_hand": 9,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-JACKET-013",
+    "location_id": "STORE-005",
+    "on_hand": 2,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-JACKET-013",
+    "location_id": "DC-001",
+    "on_hand": 218,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-JACKET-014",
+    "location_id": "STORE-001",
+    "on_hand": 4,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-JACKET-014",
+    "location_id": "STORE-002",
+    "on_hand": 12,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-JACKET-014",
+    "location_id": "STORE-003",
+    "on_hand": 5,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-JACKET-014",
+    "location_id": "STORE-004",
+    "on_hand": 9,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-JACKET-014",
+    "location_id": "STORE-005",
+    "on_hand": 13,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-JACKET-014",
+    "location_id": "DC-001",
+    "on_hand": 187,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-JACKET-015",
+    "location_id": "STORE-001",
+    "on_hand": 6,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-JACKET-015",
+    "location_id": "STORE-002",
+    "on_hand": 0,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-JACKET-015",
+    "location_id": "STORE-003",
+    "on_hand": 4,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-JACKET-015",
+    "location_id": "STORE-004",
+    "on_hand": 5,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-JACKET-015",
+    "location_id": "STORE-005",
+    "on_hand": 2,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-JACKET-015",
+    "location_id": "DC-001",
+    "on_hand": 173,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-BOOTS-001",
+    "location_id": "STORE-001",
+    "on_hand": 7,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-BOOTS-001",
+    "location_id": "STORE-002",
+    "on_hand": 0,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-BOOTS-001",
+    "location_id": "STORE-003",
+    "on_hand": 13,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-BOOTS-001",
+    "location_id": "STORE-004",
+    "on_hand": 1,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-BOOTS-001",
+    "location_id": "STORE-005",
+    "on_hand": 9,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-BOOTS-001",
+    "location_id": "DC-001",
+    "on_hand": 71,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-BOOTS-002",
+    "location_id": "STORE-001",
+    "on_hand": 11,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-BOOTS-002",
+    "location_id": "STORE-002",
+    "on_hand": 0,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-BOOTS-002",
+    "location_id": "STORE-003",
+    "on_hand": 12,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-BOOTS-002",
+    "location_id": "STORE-004",
+    "on_hand": 2,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-BOOTS-002",
+    "location_id": "STORE-005",
+    "on_hand": 5,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-BOOTS-002",
+    "location_id": "DC-001",
+    "on_hand": 110,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-BOOTS-003",
+    "location_id": "STORE-001",
+    "on_hand": 9,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-BOOTS-003",
+    "location_id": "STORE-002",
+    "on_hand": 8,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-BOOTS-003",
+    "location_id": "STORE-003",
+    "on_hand": 4,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-BOOTS-003",
+    "location_id": "STORE-004",
+    "on_hand": 8,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-BOOTS-003",
+    "location_id": "STORE-005",
+    "on_hand": 8,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-BOOTS-003",
+    "location_id": "DC-001",
+    "on_hand": 168,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-BOOTS-004",
+    "location_id": "STORE-001",
+    "on_hand": 2,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-BOOTS-004",
+    "location_id": "STORE-002",
+    "on_hand": 8,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-BOOTS-004",
+    "location_id": "STORE-003",
+    "on_hand": 12,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-BOOTS-004",
+    "location_id": "STORE-004",
+    "on_hand": 8,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-BOOTS-004",
+    "location_id": "STORE-005",
+    "on_hand": 8,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-BOOTS-004",
+    "location_id": "DC-001",
+    "on_hand": 134,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-BOOTS-005",
+    "location_id": "STORE-001",
+    "on_hand": 8,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-BOOTS-005",
+    "location_id": "STORE-002",
+    "on_hand": 7,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-BOOTS-005",
+    "location_id": "STORE-003",
+    "on_hand": 2,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-BOOTS-005",
+    "location_id": "STORE-004",
+    "on_hand": 9,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-BOOTS-005",
+    "location_id": "STORE-005",
+    "on_hand": 13,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-BOOTS-005",
+    "location_id": "DC-001",
+    "on_hand": 27,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-BOOTS-006",
+    "location_id": "STORE-001",
+    "on_hand": 1,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-BOOTS-006",
+    "location_id": "STORE-002",
+    "on_hand": 2,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-BOOTS-006",
+    "location_id": "STORE-003",
+    "on_hand": 8,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-BOOTS-006",
+    "location_id": "STORE-004",
+    "on_hand": 8,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-BOOTS-006",
+    "location_id": "STORE-005",
+    "on_hand": 13,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-BOOTS-006",
+    "location_id": "DC-001",
+    "on_hand": 172,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-BOOTS-007",
+    "location_id": "STORE-001",
+    "on_hand": 5,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-BOOTS-007",
+    "location_id": "STORE-002",
+    "on_hand": 8,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-BOOTS-007",
+    "location_id": "STORE-003",
+    "on_hand": 4,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-BOOTS-007",
+    "location_id": "STORE-004",
+    "on_hand": 6,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-BOOTS-007",
+    "location_id": "STORE-005",
+    "on_hand": 12,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-BOOTS-007",
+    "location_id": "DC-001",
+    "on_hand": 148,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-BOOTS-008",
+    "location_id": "STORE-001",
+    "on_hand": 10,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-BOOTS-008",
+    "location_id": "STORE-002",
+    "on_hand": 11,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-BOOTS-008",
+    "location_id": "STORE-003",
+    "on_hand": 5,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-BOOTS-008",
+    "location_id": "STORE-004",
+    "on_hand": 11,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-BOOTS-008",
+    "location_id": "STORE-005",
+    "on_hand": 8,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-BOOTS-008",
+    "location_id": "DC-001",
+    "on_hand": 53,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-BOOTS-009",
+    "location_id": "STORE-001",
+    "on_hand": 11,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-BOOTS-009",
+    "location_id": "STORE-002",
+    "on_hand": 4,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-BOOTS-009",
+    "location_id": "STORE-003",
+    "on_hand": 0,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-BOOTS-009",
+    "location_id": "STORE-004",
+    "on_hand": 8,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-BOOTS-009",
+    "location_id": "STORE-005",
+    "on_hand": 11,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-BOOTS-009",
+    "location_id": "DC-001",
+    "on_hand": 182,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-BOOTS-010",
+    "location_id": "STORE-001",
+    "on_hand": 3,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-BOOTS-010",
+    "location_id": "STORE-002",
+    "on_hand": 12,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-BOOTS-010",
+    "location_id": "STORE-003",
+    "on_hand": 8,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-BOOTS-010",
+    "location_id": "STORE-004",
+    "on_hand": 9,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-BOOTS-010",
+    "location_id": "STORE-005",
+    "on_hand": 12,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-BOOTS-010",
+    "location_id": "DC-001",
+    "on_hand": 164,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-BOOTS-011",
+    "location_id": "STORE-001",
+    "on_hand": 0,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-BOOTS-011",
+    "location_id": "STORE-002",
+    "on_hand": 1,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-BOOTS-011",
+    "location_id": "STORE-003",
+    "on_hand": 11,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-BOOTS-011",
+    "location_id": "STORE-004",
+    "on_hand": 3,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-BOOTS-011",
+    "location_id": "STORE-005",
+    "on_hand": 7,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-BOOTS-011",
+    "location_id": "DC-001",
+    "on_hand": 51,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-BOOTS-012",
+    "location_id": "STORE-001",
+    "on_hand": 2,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-BOOTS-012",
+    "location_id": "STORE-002",
+    "on_hand": 5,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-BOOTS-012",
+    "location_id": "STORE-003",
+    "on_hand": 4,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-BOOTS-012",
+    "location_id": "STORE-004",
+    "on_hand": 12,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-BOOTS-012",
+    "location_id": "STORE-005",
+    "on_hand": 7,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-BOOTS-012",
+    "location_id": "DC-001",
+    "on_hand": 29,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-HAT-101",
+    "location_id": "STORE-001",
+    "on_hand": 7,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-HAT-101",
+    "location_id": "STORE-002",
+    "on_hand": 3,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-HAT-101",
+    "location_id": "STORE-003",
+    "on_hand": 13,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-HAT-101",
+    "location_id": "STORE-004",
+    "on_hand": 13,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-HAT-101",
+    "location_id": "STORE-005",
+    "on_hand": 7,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-HAT-101",
+    "location_id": "DC-001",
+    "on_hand": 53,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-HAT-102",
+    "location_id": "STORE-001",
+    "on_hand": 5,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-HAT-102",
+    "location_id": "STORE-002",
+    "on_hand": 6,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-HAT-102",
+    "location_id": "STORE-003",
+    "on_hand": 9,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-HAT-102",
+    "location_id": "STORE-004",
+    "on_hand": 9,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-HAT-102",
+    "location_id": "STORE-005",
+    "on_hand": 11,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-HAT-102",
+    "location_id": "DC-001",
+    "on_hand": 27,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-HAT-103",
+    "location_id": "STORE-001",
+    "on_hand": 8,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-HAT-103",
+    "location_id": "STORE-002",
+    "on_hand": 5,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-HAT-103",
+    "location_id": "STORE-003",
+    "on_hand": 0,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-HAT-103",
+    "location_id": "STORE-004",
+    "on_hand": 3,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-HAT-103",
+    "location_id": "STORE-005",
+    "on_hand": 1,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-HAT-103",
+    "location_id": "DC-001",
+    "on_hand": 76,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-HAT-104",
+    "location_id": "STORE-001",
+    "on_hand": 13,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-HAT-104",
+    "location_id": "STORE-002",
+    "on_hand": 13,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-HAT-104",
+    "location_id": "STORE-003",
+    "on_hand": 12,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-HAT-104",
+    "location_id": "STORE-004",
+    "on_hand": 4,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-HAT-104",
+    "location_id": "STORE-005",
+    "on_hand": 13,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-HAT-104",
+    "location_id": "DC-001",
+    "on_hand": 45,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-HAT-105",
+    "location_id": "STORE-001",
+    "on_hand": 2,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-HAT-105",
+    "location_id": "STORE-002",
+    "on_hand": 9,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-HAT-105",
+    "location_id": "STORE-003",
+    "on_hand": 7,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-HAT-105",
+    "location_id": "STORE-004",
+    "on_hand": 6,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-HAT-105",
+    "location_id": "STORE-005",
+    "on_hand": 5,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-HAT-105",
+    "location_id": "DC-001",
+    "on_hand": 44,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-HAT-106",
+    "location_id": "STORE-001",
+    "on_hand": 3,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-HAT-106",
+    "location_id": "STORE-002",
+    "on_hand": 8,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-HAT-106",
+    "location_id": "STORE-003",
+    "on_hand": 0,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-HAT-106",
+    "location_id": "STORE-004",
+    "on_hand": 9,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-HAT-106",
+    "location_id": "STORE-005",
+    "on_hand": 3,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-HAT-106",
+    "location_id": "DC-001",
+    "on_hand": 128,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-HAT-107",
+    "location_id": "STORE-001",
+    "on_hand": 13,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-HAT-107",
+    "location_id": "STORE-002",
+    "on_hand": 6,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-HAT-107",
+    "location_id": "STORE-003",
+    "on_hand": 7,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-HAT-107",
+    "location_id": "STORE-004",
+    "on_hand": 8,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-HAT-107",
+    "location_id": "STORE-005",
+    "on_hand": 3,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-HAT-107",
+    "location_id": "DC-001",
+    "on_hand": 215,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-HAT-108",
+    "location_id": "STORE-001",
+    "on_hand": 1,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-HAT-108",
+    "location_id": "STORE-002",
+    "on_hand": 1,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-HAT-108",
+    "location_id": "STORE-003",
+    "on_hand": 13,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-HAT-108",
+    "location_id": "STORE-004",
+    "on_hand": 12,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-HAT-108",
+    "location_id": "STORE-005",
+    "on_hand": 9,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-HAT-108",
+    "location_id": "DC-001",
+    "on_hand": 91,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-HAT-109",
+    "location_id": "STORE-001",
+    "on_hand": 13,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-HAT-109",
+    "location_id": "STORE-002",
+    "on_hand": 10,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-HAT-109",
+    "location_id": "STORE-003",
+    "on_hand": 5,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-HAT-109",
+    "location_id": "STORE-004",
+    "on_hand": 1,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-HAT-109",
+    "location_id": "STORE-005",
+    "on_hand": 3,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-HAT-109",
+    "location_id": "DC-001",
+    "on_hand": 54,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-HAT-999",
+    "location_id": "STORE-001",
+    "on_hand": 0,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-HAT-999",
+    "location_id": "STORE-002",
+    "on_hand": 0,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-HAT-999",
+    "location_id": "STORE-003",
+    "on_hand": 0,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-HAT-999",
+    "location_id": "STORE-004",
+    "on_hand": 0,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-HAT-999",
+    "location_id": "STORE-005",
+    "on_hand": 0,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-HAT-999",
+    "location_id": "DC-001",
+    "on_hand": 4,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SHOE-001",
+    "location_id": "STORE-001",
+    "on_hand": 9,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-SHOE-001",
+    "location_id": "STORE-002",
+    "on_hand": 6,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-SHOE-001",
+    "location_id": "STORE-003",
+    "on_hand": 7,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SHOE-001",
+    "location_id": "STORE-004",
+    "on_hand": 4,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-SHOE-001",
+    "location_id": "STORE-005",
+    "on_hand": 6,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-SHOE-001",
+    "location_id": "DC-001",
+    "on_hand": 35,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-SHOE-002",
+    "location_id": "STORE-001",
+    "on_hand": 2,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-SHOE-002",
+    "location_id": "STORE-002",
+    "on_hand": 11,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SHOE-002",
+    "location_id": "STORE-003",
+    "on_hand": 3,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-SHOE-002",
+    "location_id": "STORE-004",
+    "on_hand": 2,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SHOE-002",
+    "location_id": "STORE-005",
+    "on_hand": 13,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-SHOE-002",
+    "location_id": "DC-001",
+    "on_hand": 66,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-SHOE-003",
+    "location_id": "STORE-001",
+    "on_hand": 13,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-SHOE-003",
+    "location_id": "STORE-002",
+    "on_hand": 1,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SHOE-003",
+    "location_id": "STORE-003",
+    "on_hand": 10,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-SHOE-003",
+    "location_id": "STORE-004",
+    "on_hand": 9,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-SHOE-003",
+    "location_id": "STORE-005",
+    "on_hand": 6,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SHOE-003",
+    "location_id": "DC-001",
+    "on_hand": 139,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-SHOE-004",
+    "location_id": "STORE-001",
+    "on_hand": 9,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SHOE-004",
+    "location_id": "STORE-002",
+    "on_hand": 0,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SHOE-004",
+    "location_id": "STORE-003",
+    "on_hand": 1,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SHOE-004",
+    "location_id": "STORE-004",
+    "on_hand": 6,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-SHOE-004",
+    "location_id": "STORE-005",
+    "on_hand": 7,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SHOE-004",
+    "location_id": "DC-001",
+    "on_hand": 88,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-SHOE-005",
+    "location_id": "STORE-001",
+    "on_hand": 7,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-SHOE-005",
+    "location_id": "STORE-002",
+    "on_hand": 1,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SHOE-005",
+    "location_id": "STORE-003",
+    "on_hand": 5,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SHOE-005",
+    "location_id": "STORE-004",
+    "on_hand": 6,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-SHOE-005",
+    "location_id": "STORE-005",
+    "on_hand": 0,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SHOE-005",
+    "location_id": "DC-001",
+    "on_hand": 121,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-SHOE-006",
+    "location_id": "STORE-001",
+    "on_hand": 8,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SHOE-006",
+    "location_id": "STORE-002",
+    "on_hand": 11,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SHOE-006",
+    "location_id": "STORE-003",
+    "on_hand": 13,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SHOE-006",
+    "location_id": "STORE-004",
+    "on_hand": 7,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SHOE-006",
+    "location_id": "STORE-005",
+    "on_hand": 13,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-SHOE-006",
+    "location_id": "DC-001",
+    "on_hand": 30,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SHOE-007",
+    "location_id": "STORE-001",
+    "on_hand": 12,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SHOE-007",
+    "location_id": "STORE-002",
+    "on_hand": 10,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-SHOE-007",
+    "location_id": "STORE-003",
+    "on_hand": 3,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SHOE-007",
+    "location_id": "STORE-004",
+    "on_hand": 2,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-SHOE-007",
+    "location_id": "STORE-005",
+    "on_hand": 4,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-SHOE-007",
+    "location_id": "DC-001",
+    "on_hand": 212,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-SHOE-008",
+    "location_id": "STORE-001",
+    "on_hand": 4,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-SHOE-008",
+    "location_id": "STORE-002",
+    "on_hand": 2,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SHOE-008",
+    "location_id": "STORE-003",
+    "on_hand": 10,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SHOE-008",
+    "location_id": "STORE-004",
+    "on_hand": 4,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-SHOE-008",
+    "location_id": "STORE-005",
+    "on_hand": 12,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SHOE-008",
+    "location_id": "DC-001",
+    "on_hand": 40,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-SHOE-009",
+    "location_id": "STORE-001",
+    "on_hand": 1,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SHOE-009",
+    "location_id": "STORE-002",
+    "on_hand": 3,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SHOE-009",
+    "location_id": "STORE-003",
+    "on_hand": 7,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-SHOE-009",
+    "location_id": "STORE-004",
+    "on_hand": 5,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-SHOE-009",
+    "location_id": "STORE-005",
+    "on_hand": 13,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-SHOE-009",
+    "location_id": "DC-001",
+    "on_hand": 212,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SHOE-010",
+    "location_id": "STORE-001",
+    "on_hand": 2,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SHOE-010",
+    "location_id": "STORE-002",
+    "on_hand": 9,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SHOE-010",
+    "location_id": "STORE-003",
+    "on_hand": 13,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-SHOE-010",
+    "location_id": "STORE-004",
+    "on_hand": 3,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SHOE-010",
+    "location_id": "STORE-005",
+    "on_hand": 0,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SHOE-010",
+    "location_id": "DC-001",
+    "on_hand": 132,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-SHOE-011",
+    "location_id": "STORE-001",
+    "on_hand": 0,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SHOE-011",
+    "location_id": "STORE-002",
+    "on_hand": 4,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-SHOE-011",
+    "location_id": "STORE-003",
+    "on_hand": 1,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SHOE-011",
+    "location_id": "STORE-004",
+    "on_hand": 10,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-SHOE-011",
+    "location_id": "STORE-005",
+    "on_hand": 7,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SHOE-011",
+    "location_id": "DC-001",
+    "on_hand": 129,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SHOE-012",
+    "location_id": "STORE-001",
+    "on_hand": 10,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SHOE-012",
+    "location_id": "STORE-002",
+    "on_hand": 7,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SHOE-012",
+    "location_id": "STORE-003",
+    "on_hand": 2,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SHOE-012",
+    "location_id": "STORE-004",
+    "on_hand": 8,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SHOE-012",
+    "location_id": "STORE-005",
+    "on_hand": 1,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SHOE-012",
+    "location_id": "DC-001",
+    "on_hand": 32,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-SHOE-013",
+    "location_id": "STORE-001",
+    "on_hand": 11,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SHOE-013",
+    "location_id": "STORE-002",
+    "on_hand": 1,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SHOE-013",
+    "location_id": "STORE-003",
+    "on_hand": 5,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-SHOE-013",
+    "location_id": "STORE-004",
+    "on_hand": 7,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-SHOE-013",
+    "location_id": "STORE-005",
+    "on_hand": 0,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SHOE-013",
+    "location_id": "DC-001",
+    "on_hand": 91,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-SHOE-014",
+    "location_id": "STORE-001",
+    "on_hand": 5,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-SHOE-014",
+    "location_id": "STORE-002",
+    "on_hand": 0,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SHOE-014",
+    "location_id": "STORE-003",
+    "on_hand": 11,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-SHOE-014",
+    "location_id": "STORE-004",
+    "on_hand": 5,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-SHOE-014",
+    "location_id": "STORE-005",
+    "on_hand": 10,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SHOE-014",
+    "location_id": "DC-001",
+    "on_hand": 155,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-SHOE-015",
+    "location_id": "STORE-001",
+    "on_hand": 12,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-SHOE-015",
+    "location_id": "STORE-002",
+    "on_hand": 12,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-SHOE-015",
+    "location_id": "STORE-003",
+    "on_hand": 3,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-SHOE-015",
+    "location_id": "STORE-004",
+    "on_hand": 8,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SHOE-015",
+    "location_id": "STORE-005",
+    "on_hand": 1,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SHOE-015",
+    "location_id": "DC-001",
+    "on_hand": 216,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-PACK-001",
+    "location_id": "STORE-001",
+    "on_hand": 9,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-PACK-001",
+    "location_id": "STORE-002",
+    "on_hand": 3,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-PACK-001",
+    "location_id": "STORE-003",
+    "on_hand": 10,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-PACK-001",
+    "location_id": "STORE-004",
+    "on_hand": 3,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-PACK-001",
+    "location_id": "STORE-005",
+    "on_hand": 4,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-PACK-001",
+    "location_id": "DC-001",
+    "on_hand": 116,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-PACK-002",
+    "location_id": "STORE-001",
+    "on_hand": 5,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-PACK-002",
+    "location_id": "STORE-002",
+    "on_hand": 6,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-PACK-002",
+    "location_id": "STORE-003",
+    "on_hand": 6,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-PACK-002",
+    "location_id": "STORE-004",
+    "on_hand": 6,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-PACK-002",
+    "location_id": "STORE-005",
+    "on_hand": 10,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-PACK-002",
+    "location_id": "DC-001",
+    "on_hand": 135,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-PACK-003",
+    "location_id": "STORE-001",
+    "on_hand": 5,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-PACK-003",
+    "location_id": "STORE-002",
+    "on_hand": 3,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-PACK-003",
+    "location_id": "STORE-003",
+    "on_hand": 9,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-PACK-003",
+    "location_id": "STORE-004",
+    "on_hand": 10,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-PACK-003",
+    "location_id": "STORE-005",
+    "on_hand": 9,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-PACK-003",
+    "location_id": "DC-001",
+    "on_hand": 71,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-PACK-004",
+    "location_id": "STORE-001",
+    "on_hand": 8,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-PACK-004",
+    "location_id": "STORE-002",
+    "on_hand": 10,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-PACK-004",
+    "location_id": "STORE-003",
+    "on_hand": 13,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-PACK-004",
+    "location_id": "STORE-004",
+    "on_hand": 3,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-PACK-004",
+    "location_id": "STORE-005",
+    "on_hand": 0,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-PACK-004",
+    "location_id": "DC-001",
+    "on_hand": 193,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-PACK-005",
+    "location_id": "STORE-001",
+    "on_hand": 4,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-PACK-005",
+    "location_id": "STORE-002",
+    "on_hand": 7,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-PACK-005",
+    "location_id": "STORE-003",
+    "on_hand": 10,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-PACK-005",
+    "location_id": "STORE-004",
+    "on_hand": 7,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-PACK-005",
+    "location_id": "STORE-005",
+    "on_hand": 13,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-PACK-005",
+    "location_id": "DC-001",
+    "on_hand": 21,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-PACK-006",
+    "location_id": "STORE-001",
+    "on_hand": 4,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-PACK-006",
+    "location_id": "STORE-002",
+    "on_hand": 10,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-PACK-006",
+    "location_id": "STORE-003",
+    "on_hand": 4,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-PACK-006",
+    "location_id": "STORE-004",
+    "on_hand": 12,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-PACK-006",
+    "location_id": "STORE-005",
+    "on_hand": 4,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-PACK-006",
+    "location_id": "DC-001",
+    "on_hand": 22,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-PACK-007",
+    "location_id": "STORE-001",
+    "on_hand": 2,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-PACK-007",
+    "location_id": "STORE-002",
+    "on_hand": 0,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-PACK-007",
+    "location_id": "STORE-003",
+    "on_hand": 6,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-PACK-007",
+    "location_id": "STORE-004",
+    "on_hand": 1,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-PACK-007",
+    "location_id": "STORE-005",
+    "on_hand": 10,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-PACK-007",
+    "location_id": "DC-001",
+    "on_hand": 91,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-PACK-008",
+    "location_id": "STORE-001",
+    "on_hand": 0,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-PACK-008",
+    "location_id": "STORE-002",
+    "on_hand": 8,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-PACK-008",
+    "location_id": "STORE-003",
+    "on_hand": 11,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-PACK-008",
+    "location_id": "STORE-004",
+    "on_hand": 3,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-PACK-008",
+    "location_id": "STORE-005",
+    "on_hand": 3,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-PACK-008",
+    "location_id": "DC-001",
+    "on_hand": 158,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-PACK-009",
+    "location_id": "STORE-001",
+    "on_hand": 11,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-PACK-009",
+    "location_id": "STORE-002",
+    "on_hand": 6,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-PACK-009",
+    "location_id": "STORE-003",
+    "on_hand": 3,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-PACK-009",
+    "location_id": "STORE-004",
+    "on_hand": 2,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-PACK-009",
+    "location_id": "STORE-005",
+    "on_hand": 11,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-PACK-009",
+    "location_id": "DC-001",
+    "on_hand": 170,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-PACK-010",
+    "location_id": "STORE-001",
+    "on_hand": 12,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-PACK-010",
+    "location_id": "STORE-002",
+    "on_hand": 4,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-PACK-010",
+    "location_id": "STORE-003",
+    "on_hand": 2,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-PACK-010",
+    "location_id": "STORE-004",
+    "on_hand": 12,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-PACK-010",
+    "location_id": "STORE-005",
+    "on_hand": 5,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-PACK-010",
+    "location_id": "DC-001",
+    "on_hand": 192,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-BASE-001",
+    "location_id": "STORE-001",
+    "on_hand": 12,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-BASE-001",
+    "location_id": "STORE-002",
+    "on_hand": 5,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-BASE-001",
+    "location_id": "STORE-003",
+    "on_hand": 6,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-BASE-001",
+    "location_id": "STORE-004",
+    "on_hand": 4,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-BASE-001",
+    "location_id": "STORE-005",
+    "on_hand": 2,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-BASE-001",
+    "location_id": "DC-001",
+    "on_hand": 109,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-BASE-002",
+    "location_id": "STORE-001",
+    "on_hand": 12,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-BASE-002",
+    "location_id": "STORE-002",
+    "on_hand": 9,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-BASE-002",
+    "location_id": "STORE-003",
+    "on_hand": 4,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-BASE-002",
+    "location_id": "STORE-004",
+    "on_hand": 11,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-BASE-002",
+    "location_id": "STORE-005",
+    "on_hand": 13,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-BASE-002",
+    "location_id": "DC-001",
+    "on_hand": 79,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-BASE-003",
+    "location_id": "STORE-001",
+    "on_hand": 11,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-BASE-003",
+    "location_id": "STORE-002",
+    "on_hand": 6,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-BASE-003",
+    "location_id": "STORE-003",
+    "on_hand": 1,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-BASE-003",
+    "location_id": "STORE-004",
+    "on_hand": 2,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-BASE-003",
+    "location_id": "STORE-005",
+    "on_hand": 12,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-BASE-003",
+    "location_id": "DC-001",
+    "on_hand": 134,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-BASE-004",
+    "location_id": "STORE-001",
+    "on_hand": 1,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-BASE-004",
+    "location_id": "STORE-002",
+    "on_hand": 2,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-BASE-004",
+    "location_id": "STORE-003",
+    "on_hand": 11,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-BASE-004",
+    "location_id": "STORE-004",
+    "on_hand": 3,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-BASE-004",
+    "location_id": "STORE-005",
+    "on_hand": 10,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-BASE-004",
+    "location_id": "DC-001",
+    "on_hand": 158,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-BASE-005",
+    "location_id": "STORE-001",
+    "on_hand": 12,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-BASE-005",
+    "location_id": "STORE-002",
+    "on_hand": 3,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-BASE-005",
+    "location_id": "STORE-003",
+    "on_hand": 7,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-BASE-005",
+    "location_id": "STORE-004",
+    "on_hand": 3,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-BASE-005",
+    "location_id": "STORE-005",
+    "on_hand": 9,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-BASE-005",
+    "location_id": "DC-001",
+    "on_hand": 100,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-BASE-006",
+    "location_id": "STORE-001",
+    "on_hand": 3,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-BASE-006",
+    "location_id": "STORE-002",
+    "on_hand": 13,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-BASE-006",
+    "location_id": "STORE-003",
+    "on_hand": 12,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-BASE-006",
+    "location_id": "STORE-004",
+    "on_hand": 9,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-BASE-006",
+    "location_id": "STORE-005",
+    "on_hand": 1,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-BASE-006",
+    "location_id": "DC-001",
+    "on_hand": 70,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-BASE-007",
+    "location_id": "STORE-001",
+    "on_hand": 3,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-BASE-007",
+    "location_id": "STORE-002",
+    "on_hand": 10,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-BASE-007",
+    "location_id": "STORE-003",
+    "on_hand": 6,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-BASE-007",
+    "location_id": "STORE-004",
+    "on_hand": 12,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-BASE-007",
+    "location_id": "STORE-005",
+    "on_hand": 3,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-BASE-007",
+    "location_id": "DC-001",
+    "on_hand": 128,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-BASE-008",
+    "location_id": "STORE-001",
+    "on_hand": 2,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-BASE-008",
+    "location_id": "STORE-002",
+    "on_hand": 13,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-BASE-008",
+    "location_id": "STORE-003",
+    "on_hand": 4,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-BASE-008",
+    "location_id": "STORE-004",
+    "on_hand": 12,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-BASE-008",
+    "location_id": "STORE-005",
+    "on_hand": 12,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-BASE-008",
+    "location_id": "DC-001",
+    "on_hand": 142,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-BASE-009",
+    "location_id": "STORE-001",
+    "on_hand": 9,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-BASE-009",
+    "location_id": "STORE-002",
+    "on_hand": 5,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-BASE-009",
+    "location_id": "STORE-003",
+    "on_hand": 10,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-BASE-009",
+    "location_id": "STORE-004",
+    "on_hand": 5,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-BASE-009",
+    "location_id": "STORE-005",
+    "on_hand": 13,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-BASE-009",
+    "location_id": "DC-001",
+    "on_hand": 60,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-BASE-010",
+    "location_id": "STORE-001",
+    "on_hand": 4,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-BASE-010",
+    "location_id": "STORE-002",
+    "on_hand": 10,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-BASE-010",
+    "location_id": "STORE-003",
+    "on_hand": 10,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-BASE-010",
+    "location_id": "STORE-004",
+    "on_hand": 7,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-BASE-010",
+    "location_id": "STORE-005",
+    "on_hand": 13,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-BASE-010",
+    "location_id": "DC-001",
+    "on_hand": 204,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-PANT-001",
+    "location_id": "STORE-001",
+    "on_hand": 13,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-PANT-001",
+    "location_id": "STORE-002",
+    "on_hand": 4,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-PANT-001",
+    "location_id": "STORE-003",
+    "on_hand": 12,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-PANT-001",
+    "location_id": "STORE-004",
+    "on_hand": 2,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-PANT-001",
+    "location_id": "STORE-005",
+    "on_hand": 12,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-PANT-001",
+    "location_id": "DC-001",
+    "on_hand": 98,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-PANT-002",
+    "location_id": "STORE-001",
+    "on_hand": 6,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-PANT-002",
+    "location_id": "STORE-002",
+    "on_hand": 5,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-PANT-002",
+    "location_id": "STORE-003",
+    "on_hand": 6,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-PANT-002",
+    "location_id": "STORE-004",
+    "on_hand": 7,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-PANT-002",
+    "location_id": "STORE-005",
+    "on_hand": 9,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-PANT-002",
+    "location_id": "DC-001",
+    "on_hand": 37,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-PANT-003",
+    "location_id": "STORE-001",
+    "on_hand": 3,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-PANT-003",
+    "location_id": "STORE-002",
+    "on_hand": 11,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-PANT-003",
+    "location_id": "STORE-003",
+    "on_hand": 7,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-PANT-003",
+    "location_id": "STORE-004",
+    "on_hand": 4,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-PANT-003",
+    "location_id": "STORE-005",
+    "on_hand": 1,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-PANT-003",
+    "location_id": "DC-001",
+    "on_hand": 204,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-PANT-004",
+    "location_id": "STORE-001",
+    "on_hand": 3,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-PANT-004",
+    "location_id": "STORE-002",
+    "on_hand": 10,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-PANT-004",
+    "location_id": "STORE-003",
+    "on_hand": 3,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-PANT-004",
+    "location_id": "STORE-004",
+    "on_hand": 12,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-PANT-004",
+    "location_id": "STORE-005",
+    "on_hand": 13,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-PANT-004",
+    "location_id": "DC-001",
+    "on_hand": 48,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-PANT-005",
+    "location_id": "STORE-001",
+    "on_hand": 13,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-PANT-005",
+    "location_id": "STORE-002",
+    "on_hand": 0,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-PANT-005",
+    "location_id": "STORE-003",
+    "on_hand": 9,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-PANT-005",
+    "location_id": "STORE-004",
+    "on_hand": 10,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-PANT-005",
+    "location_id": "STORE-005",
+    "on_hand": 11,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-PANT-005",
+    "location_id": "DC-001",
+    "on_hand": 30,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-PANT-006",
+    "location_id": "STORE-001",
+    "on_hand": 7,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-PANT-006",
+    "location_id": "STORE-002",
+    "on_hand": 2,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-PANT-006",
+    "location_id": "STORE-003",
+    "on_hand": 1,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-PANT-006",
+    "location_id": "STORE-004",
+    "on_hand": 8,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-PANT-006",
+    "location_id": "STORE-005",
+    "on_hand": 7,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-PANT-006",
+    "location_id": "DC-001",
+    "on_hand": 200,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-PANT-007",
+    "location_id": "STORE-001",
+    "on_hand": 6,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-PANT-007",
+    "location_id": "STORE-002",
+    "on_hand": 6,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-PANT-007",
+    "location_id": "STORE-003",
+    "on_hand": 4,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-PANT-007",
+    "location_id": "STORE-004",
+    "on_hand": 6,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-PANT-007",
+    "location_id": "STORE-005",
+    "on_hand": 6,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-PANT-007",
+    "location_id": "DC-001",
+    "on_hand": 22,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-PANT-008",
+    "location_id": "STORE-001",
+    "on_hand": 7,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-PANT-008",
+    "location_id": "STORE-002",
+    "on_hand": 11,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-PANT-008",
+    "location_id": "STORE-003",
+    "on_hand": 8,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-PANT-008",
+    "location_id": "STORE-004",
+    "on_hand": 12,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-PANT-008",
+    "location_id": "STORE-005",
+    "on_hand": 4,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-PANT-008",
+    "location_id": "DC-001",
+    "on_hand": 66,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-PANT-009",
+    "location_id": "STORE-001",
+    "on_hand": 2,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-PANT-009",
+    "location_id": "STORE-002",
+    "on_hand": 8,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-PANT-009",
+    "location_id": "STORE-003",
+    "on_hand": 1,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-PANT-009",
+    "location_id": "STORE-004",
+    "on_hand": 12,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-PANT-009",
+    "location_id": "STORE-005",
+    "on_hand": 12,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-PANT-009",
+    "location_id": "DC-001",
+    "on_hand": 160,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-PANT-010",
+    "location_id": "STORE-001",
+    "on_hand": 0,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-PANT-010",
+    "location_id": "STORE-002",
+    "on_hand": 13,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-PANT-010",
+    "location_id": "STORE-003",
+    "on_hand": 13,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-PANT-010",
+    "location_id": "STORE-004",
+    "on_hand": 1,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-PANT-010",
+    "location_id": "STORE-005",
+    "on_hand": 10,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-PANT-010",
+    "location_id": "DC-001",
+    "on_hand": 145,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SOCK-001",
+    "location_id": "STORE-001",
+    "on_hand": 11,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-SOCK-001",
+    "location_id": "STORE-002",
+    "on_hand": 1,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SOCK-001",
+    "location_id": "STORE-003",
+    "on_hand": 0,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SOCK-001",
+    "location_id": "STORE-004",
+    "on_hand": 2,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-SOCK-001",
+    "location_id": "STORE-005",
+    "on_hand": 13,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-SOCK-001",
+    "location_id": "DC-001",
+    "on_hand": 214,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-SOCK-002",
+    "location_id": "STORE-001",
+    "on_hand": 2,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SOCK-002",
+    "location_id": "STORE-002",
+    "on_hand": 3,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SOCK-002",
+    "location_id": "STORE-003",
+    "on_hand": 0,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SOCK-002",
+    "location_id": "STORE-004",
+    "on_hand": 3,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SOCK-002",
+    "location_id": "STORE-005",
+    "on_hand": 2,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-SOCK-002",
+    "location_id": "DC-001",
+    "on_hand": 159,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SOCK-003",
+    "location_id": "STORE-001",
+    "on_hand": 11,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-SOCK-003",
+    "location_id": "STORE-002",
+    "on_hand": 3,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SOCK-003",
+    "location_id": "STORE-003",
+    "on_hand": 1,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SOCK-003",
+    "location_id": "STORE-004",
+    "on_hand": 9,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-SOCK-003",
+    "location_id": "STORE-005",
+    "on_hand": 0,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SOCK-003",
+    "location_id": "DC-001",
+    "on_hand": 120,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-SOCK-004",
+    "location_id": "STORE-001",
+    "on_hand": 3,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SOCK-004",
+    "location_id": "STORE-002",
+    "on_hand": 4,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SOCK-004",
+    "location_id": "STORE-003",
+    "on_hand": 5,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-SOCK-004",
+    "location_id": "STORE-004",
+    "on_hand": 4,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SOCK-004",
+    "location_id": "STORE-005",
+    "on_hand": 11,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-SOCK-004",
+    "location_id": "DC-001",
+    "on_hand": 25,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-SOCK-005",
+    "location_id": "STORE-001",
+    "on_hand": 6,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SOCK-005",
+    "location_id": "STORE-002",
+    "on_hand": 2,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SOCK-005",
+    "location_id": "STORE-003",
+    "on_hand": 12,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-SOCK-005",
+    "location_id": "STORE-004",
+    "on_hand": 3,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SOCK-005",
+    "location_id": "STORE-005",
+    "on_hand": 4,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SOCK-005",
+    "location_id": "DC-001",
+    "on_hand": 207,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SOCK-006",
+    "location_id": "STORE-001",
+    "on_hand": 10,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SOCK-006",
+    "location_id": "STORE-002",
+    "on_hand": 13,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-SOCK-006",
+    "location_id": "STORE-003",
+    "on_hand": 3,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-SOCK-006",
+    "location_id": "STORE-004",
+    "on_hand": 13,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-SOCK-006",
+    "location_id": "STORE-005",
+    "on_hand": 10,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-SOCK-006",
+    "location_id": "DC-001",
+    "on_hand": 26,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-SOCK-007",
+    "location_id": "STORE-001",
+    "on_hand": 1,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SOCK-007",
+    "location_id": "STORE-002",
+    "on_hand": 7,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-SOCK-007",
+    "location_id": "STORE-003",
+    "on_hand": 3,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-SOCK-007",
+    "location_id": "STORE-004",
+    "on_hand": 5,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-SOCK-007",
+    "location_id": "STORE-005",
+    "on_hand": 3,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-SOCK-007",
+    "location_id": "DC-001",
+    "on_hand": 52,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-SOCK-008",
+    "location_id": "STORE-001",
+    "on_hand": 3,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-SOCK-008",
+    "location_id": "STORE-002",
+    "on_hand": 4,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SOCK-008",
+    "location_id": "STORE-003",
+    "on_hand": 3,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-SOCK-008",
+    "location_id": "STORE-004",
+    "on_hand": 13,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-SOCK-008",
+    "location_id": "STORE-005",
+    "on_hand": 5,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-SOCK-008",
+    "location_id": "DC-001",
+    "on_hand": 182,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-TENT-001",
+    "location_id": "STORE-001",
+    "on_hand": 7,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-TENT-001",
+    "location_id": "STORE-002",
+    "on_hand": 11,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-TENT-001",
+    "location_id": "STORE-003",
+    "on_hand": 0,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-TENT-001",
+    "location_id": "STORE-004",
+    "on_hand": 7,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-TENT-001",
+    "location_id": "STORE-005",
+    "on_hand": 8,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-TENT-001",
+    "location_id": "DC-001",
+    "on_hand": 168,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-TENT-002",
+    "location_id": "STORE-001",
+    "on_hand": 2,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-TENT-002",
+    "location_id": "STORE-002",
+    "on_hand": 8,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-TENT-002",
+    "location_id": "STORE-003",
+    "on_hand": 12,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-TENT-002",
+    "location_id": "STORE-004",
+    "on_hand": 8,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-TENT-002",
+    "location_id": "STORE-005",
+    "on_hand": 1,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-TENT-002",
+    "location_id": "DC-001",
+    "on_hand": 171,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-TENT-003",
+    "location_id": "STORE-001",
+    "on_hand": 1,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-TENT-003",
+    "location_id": "STORE-002",
+    "on_hand": 7,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-TENT-003",
+    "location_id": "STORE-003",
+    "on_hand": 9,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-TENT-003",
+    "location_id": "STORE-004",
+    "on_hand": 0,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-TENT-003",
+    "location_id": "STORE-005",
+    "on_hand": 13,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-TENT-003",
+    "location_id": "DC-001",
+    "on_hand": 91,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-TENT-004",
+    "location_id": "STORE-001",
+    "on_hand": 7,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-TENT-004",
+    "location_id": "STORE-002",
+    "on_hand": 3,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-TENT-004",
+    "location_id": "STORE-003",
+    "on_hand": 2,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-TENT-004",
+    "location_id": "STORE-004",
+    "on_hand": 0,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-TENT-004",
+    "location_id": "STORE-005",
+    "on_hand": 3,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-TENT-004",
+    "location_id": "DC-001",
+    "on_hand": 52,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-TENT-005",
+    "location_id": "STORE-001",
+    "on_hand": 10,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-TENT-005",
+    "location_id": "STORE-002",
+    "on_hand": 1,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-TENT-005",
+    "location_id": "STORE-003",
+    "on_hand": 4,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-TENT-005",
+    "location_id": "STORE-004",
+    "on_hand": 13,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-TENT-005",
+    "location_id": "STORE-005",
+    "on_hand": 3,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-TENT-005",
+    "location_id": "DC-001",
+    "on_hand": 23,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-ACC-001",
+    "location_id": "STORE-001",
+    "on_hand": 4,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-ACC-001",
+    "location_id": "STORE-002",
+    "on_hand": 1,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-ACC-001",
+    "location_id": "STORE-003",
+    "on_hand": 1,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-ACC-001",
+    "location_id": "STORE-004",
+    "on_hand": 5,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-ACC-001",
+    "location_id": "STORE-005",
+    "on_hand": 2,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-ACC-001",
+    "location_id": "DC-001",
+    "on_hand": 81,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-ACC-002",
+    "location_id": "STORE-001",
+    "on_hand": 4,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-ACC-002",
+    "location_id": "STORE-002",
+    "on_hand": 3,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-ACC-002",
+    "location_id": "STORE-003",
+    "on_hand": 5,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-ACC-002",
+    "location_id": "STORE-004",
+    "on_hand": 9,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-ACC-002",
+    "location_id": "STORE-005",
+    "on_hand": 3,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-ACC-002",
+    "location_id": "DC-001",
+    "on_hand": 135,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-ACC-003",
+    "location_id": "STORE-001",
+    "on_hand": 11,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-ACC-003",
+    "location_id": "STORE-002",
+    "on_hand": 2,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-ACC-003",
+    "location_id": "STORE-003",
+    "on_hand": 7,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-ACC-003",
+    "location_id": "STORE-004",
+    "on_hand": 6,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-ACC-003",
+    "location_id": "STORE-005",
+    "on_hand": 2,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-ACC-003",
+    "location_id": "DC-001",
+    "on_hand": 182,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-ACC-004",
+    "location_id": "STORE-001",
+    "on_hand": 12,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-ACC-004",
+    "location_id": "STORE-002",
+    "on_hand": 1,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-ACC-004",
+    "location_id": "STORE-003",
+    "on_hand": 12,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-ACC-004",
+    "location_id": "STORE-004",
+    "on_hand": 5,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-ACC-004",
+    "location_id": "STORE-005",
+    "on_hand": 5,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-ACC-004",
+    "location_id": "DC-001",
+    "on_hand": 191,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-ACC-005",
+    "location_id": "STORE-001",
+    "on_hand": 5,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-ACC-005",
+    "location_id": "STORE-002",
+    "on_hand": 9,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-ACC-005",
+    "location_id": "STORE-003",
+    "on_hand": 13,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-ACC-005",
+    "location_id": "STORE-004",
+    "on_hand": 12,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-ACC-005",
+    "location_id": "STORE-005",
+    "on_hand": 10,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-ACC-005",
+    "location_id": "DC-001",
+    "on_hand": 202,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-HLANE-001",
+    "location_id": "STORE-001",
+    "on_hand": 11,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-HLANE-001",
+    "location_id": "STORE-002",
+    "on_hand": 6,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-HLANE-001",
+    "location_id": "STORE-003",
+    "on_hand": 7,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-HLANE-001",
+    "location_id": "STORE-004",
+    "on_hand": 9,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-HLANE-001",
+    "location_id": "STORE-005",
+    "on_hand": 8,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-HLANE-001",
+    "location_id": "DC-001",
+    "on_hand": 163,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-HLANE-002",
+    "location_id": "STORE-001",
+    "on_hand": 1,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-HLANE-002",
+    "location_id": "STORE-002",
+    "on_hand": 8,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-HLANE-002",
+    "location_id": "STORE-003",
+    "on_hand": 0,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-HLANE-002",
+    "location_id": "STORE-004",
+    "on_hand": 13,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-HLANE-002",
+    "location_id": "STORE-005",
+    "on_hand": 8,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-HLANE-002",
+    "location_id": "DC-001",
+    "on_hand": 75,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-HLANE-003",
+    "location_id": "STORE-001",
+    "on_hand": 0,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-HLANE-003",
+    "location_id": "STORE-002",
+    "on_hand": 5,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-HLANE-003",
+    "location_id": "STORE-003",
+    "on_hand": 10,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-HLANE-003",
+    "location_id": "STORE-004",
+    "on_hand": 4,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-HLANE-003",
+    "location_id": "STORE-005",
+    "on_hand": 8,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-HLANE-003",
+    "location_id": "DC-001",
+    "on_hand": 35,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-HLANE-004",
+    "location_id": "STORE-001",
+    "on_hand": 6,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-HLANE-004",
+    "location_id": "STORE-002",
+    "on_hand": 5,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-HLANE-004",
+    "location_id": "STORE-003",
+    "on_hand": 8,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-HLANE-004",
+    "location_id": "STORE-004",
+    "on_hand": 2,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-HLANE-004",
+    "location_id": "STORE-005",
+    "on_hand": 5,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-HLANE-004",
+    "location_id": "DC-001",
+    "on_hand": 138,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-HLANE-005",
+    "location_id": "STORE-001",
+    "on_hand": 6,
+    "reserved": 2
+  },
+  {
+    "sku_id": "SKU-HLANE-005",
+    "location_id": "STORE-002",
+    "on_hand": 11,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-HLANE-005",
+    "location_id": "STORE-003",
+    "on_hand": 2,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-HLANE-005",
+    "location_id": "STORE-004",
+    "on_hand": 6,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-HLANE-005",
+    "location_id": "STORE-005",
+    "on_hand": 12,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-HLANE-005",
+    "location_id": "DC-001",
+    "on_hand": 29,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-HLANE-006",
+    "location_id": "STORE-001",
+    "on_hand": 7,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-HLANE-006",
+    "location_id": "STORE-002",
+    "on_hand": 1,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-HLANE-006",
+    "location_id": "STORE-003",
+    "on_hand": 1,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-HLANE-006",
+    "location_id": "STORE-004",
+    "on_hand": 7,
+    "reserved": 0
+  },
+  {
+    "sku_id": "SKU-HLANE-006",
+    "location_id": "STORE-005",
+    "on_hand": 2,
+    "reserved": 1
+  },
+  {
+    "sku_id": "SKU-HLANE-006",
+    "location_id": "DC-001",
+    "on_hand": 47,
+    "reserved": 1
+  }
+]

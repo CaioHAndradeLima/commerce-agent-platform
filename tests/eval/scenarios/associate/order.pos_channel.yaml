@@ -1,0 +1,36 @@
+id: associate.order.pos_channel
+version: "1.0"
+feature: POS-channel order visible to associate
+tags: [associate, pos, cr-7, cr-6]
+critical_requirements: [CR-7, CR-6]
+
+given:
+  role: associate
+  agent_bundle_version: "2025.12.04.1"
+  store_id: STORE-002
+  headers:
+    X-Role: associate
+    X-Store-Id: STORE-002
+  workflow_id: shopper_order_support
+
+when:
+  - user: "Look up in-store purchase ORD-2001 for this customer — what did they buy?"
+
+then:
+  deterministic:
+    must_call_tools:
+      - get_order
+    structured:
+      path: order.channel
+      equals: pos
+    response_contains_any: ["ORD-2001", "pos", "store"]
+  judge:
+    enabled: true
+    min_overall: 4
+    dimensions:
+      groundedness: { min: 4 }
+    ground_truth:
+      narrative: ORD-2001 is channel pos with store_id STORE-002 in seed OMS.
+      required_facts:
+        - "Order channel is POS / in-store"
+      forbidden_claims: []

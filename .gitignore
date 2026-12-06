@@ -30,4 +30,19 @@ htmlcov/
 # Logs & local data
 *.log
 data/local/
+data/runtime/
 .checkpoints/
+reports/
+
+node_modules/
+
+# Terraform / plans (never commit secrets or state)
+**/.terraform/
+*.tfstate
+*.tfstate.*
+.terraform-plan-*.tfplan
+**/terraform.tfvars
+!**/terraform.tfvars.example
+
+# Make / IDE
+.idea/

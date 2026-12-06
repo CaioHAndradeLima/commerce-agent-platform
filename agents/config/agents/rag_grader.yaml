@@ -1,0 +1,10 @@
+apiVersion: commerce.agents/v1
+agent: rag_grader
+kind: system
+description: Grades retrieved policy chunks; emits RagGrader only
+versions:
+  "1":
+    prompt_ref: rag_grader@v1
+    model_ref: router
+    tools: []
+active_version: "1"

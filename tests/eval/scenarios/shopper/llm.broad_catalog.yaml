@@ -1,0 +1,43 @@
+id: shopper.llm.broad_catalog
+version: "1.0"
+feature: Broad, loosely-worded catalog question is understood by the LLM supervisor and answered from the catalog
+tags: [shopper, discovery, llm]
+critical_requirements: [CR-1, CR-5]
+
+given:
+  role: shopper
+  agent_bundle_version: "2025.12.04.1"
+  customer_id: CUST-001
+  store_id: STORE-001
+  headers:
+    X-Role: shopper
+    X-Customer-Id: CUST-001
+    X-Store-Id: STORE-001
+  workflow_id: shopper_discovery
+
+when:
+  - user: "Id like to know woman clothes you have, all options ?"
+
+then:
+  deterministic:
+    must_call_tools: [get_personalization_context, search_products]
+    must_not_call_tools: [create_hold, create_return_request]
+    max_tool_calls: 8
+    response_must_not_contain: ["How can I help with products, orders, or store stock?"]
+    response_contains_any: ["SKU-", "sweater", "blazer"]
+  judge:
+    enabled: true
+    min_overall: 4
+    dimensions:
+      groundedness: { min: 4 }
+      factual_catalog: { min: 4 }
+      conversational_quality: { min: 4 }
+    ground_truth:
+      narrative: >
+        Shopper asks, with typos, for all women's clothing options. A good answer lists real women's products from
+        the catalog tools (grouped by type, with prices) and asks at most one narrowing question.
+      required_facts:
+        - "Products listed come from search/browse tool results"
+      forbidden_claims:
+        - "Products, prices or discounts not returned by a tool"
+        - "A generic 'how can I help' reply that ignores the question"

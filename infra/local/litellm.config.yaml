@@ -1,0 +1,54 @@
+# LiteLLM proxy config — https://docs.litellm.ai/docs/proxy/configs
+# Groups (model_name) are the `route` values in agents/config/models.yaml.
+# `*-openai` groups exist so agent-api can skip Anthropic when no key is configured (§19.2).
+
+model_list:
+  - model_name: fast
+    litellm_params:
+      model: openai/gpt-4.1-mini
+      api_key: os.environ/OPENAI_API_KEY
+  - model_name: fast
+    litellm_params:
+      model: anthropic/claude-haiku-4-5
+      api_key: os.environ/ANTHROPIC_API_KEY
+  - model_name: fast-openai
+    litellm_params:
+      model: openai/gpt-4.1-mini
+      api_key: os.environ/OPENAI_API_KEY
+  - model_name: fast-gemini
+    litellm_params:
+      model: gemini/gemini-3.5-flash-lite
+      api_key: os.environ/GEMINI_API_KEY
+  - model_name: reasoning-gemini
+    litellm_params:
+      model: gemini/gemini-3.5-flash
+      api_key: os.environ/GEMINI_API_KEY
+  - model_name: reasoning
+    litellm_params:
+      model: openai/gpt-4.1
+      api_key: os.environ/OPENAI_API_KEY
+  - model_name: reasoning
+    litellm_params:
+      model: anthropic/claude-sonnet-4-5
+      api_key: os.environ/ANTHROPIC_API_KEY
+  - model_name: reasoning-openai
+    litellm_params:
+      model: openai/gpt-4.1
+      api_key: os.environ/OPENAI_API_KEY
+
+router_settings:
+  routing_strategy: latency-based-routing
+  num_retries: 2
+  timeout: 60
+  fallbacks:
+    - reasoning: [fast]
+    - reasoning-openai: [fast-openai]
+    - reasoning-gemini: [fast-gemini]
+
+litellm_settings:
+  drop_params: true
+  # max_budget: 50          # enable in AWS (§19.4)
+  # budget_duration: 30d
+
+general_settings:
+  master_key: os.environ/LITELLM_MASTER_KEY

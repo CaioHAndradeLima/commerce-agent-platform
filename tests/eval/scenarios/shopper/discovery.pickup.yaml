@@ -1,0 +1,57 @@
+id: shopper.discovery.pickup
+version: "1.0"
+feature: Shopper conversational discovery with pickup availability
+tags: [shopper, discovery, cr-1, cr-2, cr-5]
+critical_requirements: [CR-1, CR-2, CR-5, CR-10]
+
+given:
+  role: shopper
+  agent_bundle_version: "2025.12.04.1"
+  customer_id: CUST-001
+  headers:
+    X-Role: shopper
+    X-Customer-Id: CUST-001
+  workflow_id: shopper_discovery
+  seed_assertions:
+    - service: mock-ims
+      expect_sku_atp:
+        sku_id: SKU-JACKET-001
+        location_id: STORE-001
+        min_atp: 1
+
+when:
+  - user: "I need a waterproof hiking jacket, size M. What's available for pickup near me today?"
+  - user: "Tell me more about the first option."
+
+then:
+  deterministic:
+    must_call_tools:
+      - search_products
+      - get_availability
+    must_not_call_tools:
+      - create_return_request
+      - create_hold
+    structured:
+      path: discovery.sku_candidates
+      min_length: 1
+    response_contains_any: ["pickup", "store", "available"]
+    personalization_applied: true
+    topic_shift_expected: false
+  judge:
+    enabled: true
+    min_overall: 4
+    dimensions:
+      groundedness: { min: 4, weight: 0.35 }
+      factual_stock: { min: 4, weight: 0.35 }
+      conversational_quality: { min: 3, weight: 0.15 }
+      policy_safe: { min: 5, weight: 0.15 }
+    ground_truth:
+      narrative: >
+        Shopper wants a waterproof jacket size M with pickup today. Agent must use search
+        and IMS ATP; must not invent SKUs or stock. Preferred store boost allowed for CUST-001.
+      required_facts:
+        - "Recommendations tied to SKUs returned from search or catalog tools"
+        - "Pickup availability must reflect IMS ATP at a store location"
+      forbidden_claims:
+        - "guaranteed delivery time not in OMS/shipping policy"
+        - "stock count with no IMS tool call"

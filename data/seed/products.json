@@ -1,0 +1,3294 @@
+[
+  {
+    "sku_id": "SKU-JACKET-001",
+    "title": "Cascade Waterproof Hiking Shell Jacket",
+    "brand": "Summit Co",
+    "category": "outerwear",
+    "subcategory": "jackets",
+    "description": "Fully seam-taped 2.5-layer waterproof breathable shell for hiking in wet weather. Packable hood, pit zips.",
+    "price": 189,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": true,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "color": "navy",
+      "activity": [
+        "hiking",
+        "camping"
+      ],
+      "material": "nylon"
+    },
+    "tags": [
+      "waterproof",
+      "hiking",
+      "rain",
+      "shell",
+      "jacket"
+    ]
+  },
+  {
+    "sku_id": "SKU-JACKET-002",
+    "title": "Ridge Insulated Jacket",
+    "brand": "Cedar & Stone",
+    "category": "outerwear",
+    "subcategory": "jackets",
+    "description": "Ridge insulated jacket in red. Built for hiking and camping.",
+    "price": 250.02,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "color": "red",
+      "activity": [
+        "hiking",
+        "camping"
+      ],
+      "material": "nylon"
+    },
+    "tags": [
+      "jackets",
+      "hiking",
+      "camping"
+    ]
+  },
+  {
+    "sku_id": "SKU-JACKET-003",
+    "title": "Storm Shell Jacket",
+    "brand": "RiverRun",
+    "category": "outerwear",
+    "subcategory": "jackets",
+    "description": "Storm shell jacket in orange. Built for hiking and camping.",
+    "price": 274.35,
+    "compare_at_price": 356.66,
+    "on_sale": true,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "color": "orange",
+      "activity": [
+        "hiking",
+        "camping"
+      ],
+      "material": "nylon"
+    },
+    "tags": [
+      "jackets",
+      "hiking",
+      "camping",
+      "sale"
+    ]
+  },
+  {
+    "sku_id": "SKU-JACKET-004",
+    "title": "Cascade Waterproof Shell Jacket",
+    "brand": "Cedar & Stone",
+    "category": "outerwear",
+    "subcategory": "jackets",
+    "description": "Cascade shell jacket in grey. Waterproof construction. Built for hiking and camping.",
+    "price": 105.68,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": true,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "color": "grey",
+      "activity": [
+        "hiking",
+        "camping"
+      ],
+      "material": "nylon"
+    },
+    "tags": [
+      "jackets",
+      "hiking",
+      "camping",
+      "waterproof"
+    ]
+  },
+  {
+    "sku_id": "SKU-JACKET-005",
+    "title": "Cascade Waterproof Insulated Jacket",
+    "brand": "TrailForge",
+    "category": "outerwear",
+    "subcategory": "jackets",
+    "description": "Cascade insulated jacket in green. Waterproof construction. Built for hiking and camping.",
+    "price": 196.1,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": true,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "color": "green",
+      "activity": [
+        "hiking",
+        "camping"
+      ],
+      "material": "nylon"
+    },
+    "tags": [
+      "jackets",
+      "hiking",
+      "camping",
+      "waterproof"
+    ]
+  },
+  {
+    "sku_id": "SKU-JACKET-006",
+    "title": "Storm Waterproof Softshell Jacket",
+    "brand": "Northbound",
+    "category": "outerwear",
+    "subcategory": "jackets",
+    "description": "Storm softshell jacket in blue. Waterproof construction. Built for hiking and camping.",
+    "price": 222.77,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": true,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "color": "blue",
+      "activity": [
+        "hiking",
+        "camping"
+      ],
+      "material": "nylon"
+    },
+    "tags": [
+      "jackets",
+      "hiking",
+      "camping",
+      "waterproof"
+    ]
+  },
+  {
+    "sku_id": "SKU-JACKET-007",
+    "title": "Cascade Shell Jacket",
+    "brand": "Cedar & Stone",
+    "category": "outerwear",
+    "subcategory": "jackets",
+    "description": "Cascade shell jacket in olive. Built for hiking and camping.",
+    "price": 253.66,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "color": "olive",
+      "activity": [
+        "hiking",
+        "camping"
+      ],
+      "material": "nylon"
+    },
+    "tags": [
+      "jackets",
+      "hiking",
+      "camping"
+    ]
+  },
+  {
+    "sku_id": "SKU-JACKET-008",
+    "title": "Ridge Waterproof Rain Jacket",
+    "brand": "TrailForge",
+    "category": "outerwear",
+    "subcategory": "jackets",
+    "description": "Ridge rain jacket in olive. Waterproof construction. Built for hiking and camping.",
+    "price": 150.55,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": true,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "color": "olive",
+      "activity": [
+        "hiking",
+        "camping"
+      ],
+      "material": "nylon"
+    },
+    "tags": [
+      "jackets",
+      "hiking",
+      "camping",
+      "waterproof"
+    ]
+  },
+  {
+    "sku_id": "SKU-JACKET-009",
+    "title": "Alpine Waterproof Windbreaker",
+    "brand": "Summit Co",
+    "category": "outerwear",
+    "subcategory": "jackets",
+    "description": "Alpine windbreaker in navy. Waterproof construction. Built for hiking and camping.",
+    "price": 288.75,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": true,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "color": "navy",
+      "activity": [
+        "hiking",
+        "camping"
+      ],
+      "material": "nylon"
+    },
+    "tags": [
+      "jackets",
+      "hiking",
+      "camping",
+      "waterproof"
+    ]
+  },
+  {
+    "sku_id": "SKU-JACKET-010",
+    "title": "Ridge Waterproof Windbreaker",
+    "brand": "Cedar & Stone",
+    "category": "outerwear",
+    "subcategory": "jackets",
+    "description": "Ridge windbreaker in green. Waterproof construction. Built for hiking and camping.",
+    "price": 209.5,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": true,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "color": "green",
+      "activity": [
+        "hiking",
+        "camping"
+      ],
+      "material": "nylon"
+    },
+    "tags": [
+      "jackets",
+      "hiking",
+      "camping",
+      "waterproof"
+    ]
+  },
+  {
+    "sku_id": "SKU-JACKET-011",
+    "title": "Cascade Waterproof Windbreaker",
+    "brand": "Peakline",
+    "category": "outerwear",
+    "subcategory": "jackets",
+    "description": "Cascade windbreaker in olive. Waterproof construction. Built for hiking and camping.",
+    "price": 116.36,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": true,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "color": "olive",
+      "activity": [
+        "hiking",
+        "camping"
+      ],
+      "material": "nylon"
+    },
+    "tags": [
+      "jackets",
+      "hiking",
+      "camping",
+      "waterproof"
+    ]
+  },
+  {
+    "sku_id": "SKU-JACKET-012",
+    "title": "Storm Waterproof Softshell Jacket",
+    "brand": "Summit Co",
+    "category": "outerwear",
+    "subcategory": "jackets",
+    "description": "Storm softshell jacket in olive. Waterproof construction. Built for hiking and camping.",
+    "price": 111.55,
+    "compare_at_price": 145.02,
+    "on_sale": true,
+    "attributes": {
+      "waterproof": true,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "color": "olive",
+      "activity": [
+        "hiking",
+        "camping"
+      ],
+      "material": "nylon"
+    },
+    "tags": [
+      "jackets",
+      "hiking",
+      "camping",
+      "waterproof",
+      "sale"
+    ]
+  },
+  {
+    "sku_id": "SKU-JACKET-013",
+    "title": "Trail Waterproof Shell Jacket",
+    "brand": "Cedar & Stone",
+    "category": "outerwear",
+    "subcategory": "jackets",
+    "description": "Trail shell jacket in green. Waterproof construction. Built for hiking and camping.",
+    "price": 260.39,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": true,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "color": "green",
+      "activity": [
+        "hiking",
+        "camping"
+      ],
+      "material": "nylon"
+    },
+    "tags": [
+      "jackets",
+      "hiking",
+      "camping",
+      "waterproof"
+    ]
+  },
+  {
+    "sku_id": "SKU-JACKET-014",
+    "title": "Storm Insulated Jacket",
+    "brand": "Summit Co",
+    "category": "outerwear",
+    "subcategory": "jackets",
+    "description": "Storm insulated jacket in black. Built for hiking and camping.",
+    "price": 323.76,
+    "compare_at_price": 420.89,
+    "on_sale": true,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "color": "black",
+      "activity": [
+        "hiking",
+        "camping"
+      ],
+      "material": "nylon"
+    },
+    "tags": [
+      "jackets",
+      "hiking",
+      "camping",
+      "sale"
+    ]
+  },
+  {
+    "sku_id": "SKU-JACKET-015",
+    "title": "Storm Waterproof Windbreaker",
+    "brand": "Summit Co",
+    "category": "outerwear",
+    "subcategory": "jackets",
+    "description": "Storm windbreaker in orange. Waterproof construction. Built for hiking and camping.",
+    "price": 312.1,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": true,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "color": "orange",
+      "activity": [
+        "hiking",
+        "camping"
+      ],
+      "material": "nylon"
+    },
+    "tags": [
+      "jackets",
+      "hiking",
+      "camping",
+      "waterproof"
+    ]
+  },
+  {
+    "sku_id": "SKU-BOOTS-001",
+    "title": "Granite Hiking Boot",
+    "brand": "TrailForge",
+    "category": "footwear",
+    "subcategory": "boots",
+    "description": "Granite hiking boot in green. Built for hiking.",
+    "price": 122.64,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "color": "green",
+      "activity": [
+        "hiking"
+      ],
+      "material": "leather"
+    },
+    "tags": [
+      "boots",
+      "hiking"
+    ]
+  },
+  {
+    "sku_id": "SKU-BOOTS-002",
+    "title": "Summit Waterproof Approach Boot",
+    "brand": "Northbound",
+    "category": "footwear",
+    "subcategory": "boots",
+    "description": "Summit approach boot in red. Waterproof construction. Built for hiking.",
+    "price": 144.59,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": true,
+      "sizes": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "color": "red",
+      "activity": [
+        "hiking"
+      ],
+      "material": "leather"
+    },
+    "tags": [
+      "boots",
+      "hiking",
+      "waterproof"
+    ]
+  },
+  {
+    "sku_id": "SKU-BOOTS-003",
+    "title": "Backcountry Waterproof Approach Boot",
+    "brand": "Peakline",
+    "category": "footwear",
+    "subcategory": "boots",
+    "description": "Backcountry approach boot in orange. Waterproof construction. Built for hiking.",
+    "price": 196.76,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": true,
+      "sizes": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "color": "orange",
+      "activity": [
+        "hiking"
+      ],
+      "material": "leather"
+    },
+    "tags": [
+      "boots",
+      "hiking",
+      "waterproof"
+    ]
+  },
+  {
+    "sku_id": "SKU-BOOTS-004",
+    "title": "Backcountry Hiking Boot",
+    "brand": "TrailForge",
+    "category": "footwear",
+    "subcategory": "boots",
+    "description": "Backcountry hiking boot in grey. Built for hiking.",
+    "price": 241.57,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "color": "grey",
+      "activity": [
+        "hiking"
+      ],
+      "material": "leather"
+    },
+    "tags": [
+      "boots",
+      "hiking"
+    ]
+  },
+  {
+    "sku_id": "SKU-BOOTS-005",
+    "title": "Timberline Hiking Boot",
+    "brand": "Peakline",
+    "category": "footwear",
+    "subcategory": "boots",
+    "description": "Timberline hiking boot in grey. Built for hiking.",
+    "price": 169.23,
+    "compare_at_price": 220,
+    "on_sale": true,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "color": "grey",
+      "activity": [
+        "hiking"
+      ],
+      "material": "leather"
+    },
+    "tags": [
+      "boots",
+      "hiking",
+      "sale"
+    ]
+  },
+  {
+    "sku_id": "SKU-BOOTS-006",
+    "title": "Timberline Waterproof Hiking Boot",
+    "brand": "Cedar & Stone",
+    "category": "footwear",
+    "subcategory": "boots",
+    "description": "Timberline hiking boot in black. Waterproof construction. Built for hiking.",
+    "price": 179.85,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": true,
+      "sizes": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "color": "black",
+      "activity": [
+        "hiking"
+      ],
+      "material": "leather"
+    },
+    "tags": [
+      "boots",
+      "hiking",
+      "waterproof"
+    ]
+  },
+  {
+    "sku_id": "SKU-BOOTS-007",
+    "title": "Timberline Trail Boot",
+    "brand": "TrailForge",
+    "category": "footwear",
+    "subcategory": "boots",
+    "description": "Timberline trail boot in olive. Built for hiking.",
+    "price": 246.04,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "color": "olive",
+      "activity": [
+        "hiking"
+      ],
+      "material": "leather"
+    },
+    "tags": [
+      "boots",
+      "hiking"
+    ]
+  },
+  {
+    "sku_id": "SKU-BOOTS-008",
+    "title": "Timberline Waterproof Winter Boot",
+    "brand": "TrailForge",
+    "category": "footwear",
+    "subcategory": "boots",
+    "description": "Timberline winter boot in orange. Waterproof construction. Built for hiking.",
+    "price": 232.34,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": true,
+      "sizes": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "color": "orange",
+      "activity": [
+        "hiking"
+      ],
+      "material": "leather"
+    },
+    "tags": [
+      "boots",
+      "hiking",
+      "waterproof"
+    ]
+  },
+  {
+    "sku_id": "SKU-BOOTS-009",
+    "title": "Granite Waterproof Hiking Boot",
+    "brand": "RiverRun",
+    "category": "footwear",
+    "subcategory": "boots",
+    "description": "Granite hiking boot in navy. Waterproof construction. Built for hiking.",
+    "price": 236.69,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": true,
+      "sizes": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "color": "navy",
+      "activity": [
+        "hiking"
+      ],
+      "material": "leather"
+    },
+    "tags": [
+      "boots",
+      "hiking",
+      "waterproof"
+    ]
+  },
+  {
+    "sku_id": "SKU-BOOTS-010",
+    "title": "Granite Waterproof Leather Hiking Boot",
+    "brand": "TrailForge",
+    "category": "footwear",
+    "subcategory": "boots",
+    "description": "Mid-height leather hiking boot with waterproof membrane and lugged outsole.",
+    "price": 179,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": true,
+      "sizes": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "color": "brown",
+      "activity": [
+        "hiking"
+      ],
+      "material": "leather"
+    },
+    "tags": [
+      "boots",
+      "hiking",
+      "waterproof",
+      "leather"
+    ]
+  },
+  {
+    "sku_id": "SKU-BOOTS-011",
+    "title": "Granite Waterproof Approach Boot",
+    "brand": "Peakline",
+    "category": "footwear",
+    "subcategory": "boots",
+    "description": "Granite approach boot in orange. Waterproof construction. Built for hiking.",
+    "price": 123.86,
+    "compare_at_price": 161.02,
+    "on_sale": true,
+    "attributes": {
+      "waterproof": true,
+      "sizes": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "color": "orange",
+      "activity": [
+        "hiking"
+      ],
+      "material": "leather"
+    },
+    "tags": [
+      "boots",
+      "hiking",
+      "waterproof",
+      "sale"
+    ]
+  },
+  {
+    "sku_id": "SKU-BOOTS-012",
+    "title": "Backcountry Waterproof Winter Boot",
+    "brand": "Summit Co",
+    "category": "footwear",
+    "subcategory": "boots",
+    "description": "Backcountry winter boot in blue. Waterproof construction. Built for hiking.",
+    "price": 152.6,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": true,
+      "sizes": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "color": "blue",
+      "activity": [
+        "hiking"
+      ],
+      "material": "leather"
+    },
+    "tags": [
+      "boots",
+      "hiking",
+      "waterproof"
+    ]
+  },
+  {
+    "sku_id": "SKU-HAT-101",
+    "title": "Classic Beanie",
+    "brand": "Cedar & Stone",
+    "category": "accessories",
+    "subcategory": "hats",
+    "description": "Classic beanie in navy. Built for hiking and running.",
+    "price": 29.37,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "OS"
+      ],
+      "color": "navy",
+      "activity": [
+        "hiking",
+        "running"
+      ],
+      "material": "wool"
+    },
+    "tags": [
+      "hats",
+      "hiking",
+      "running"
+    ]
+  },
+  {
+    "sku_id": "SKU-HAT-102",
+    "title": "Breezy Beanie",
+    "brand": "Summit Co",
+    "category": "accessories",
+    "subcategory": "hats",
+    "description": "Breezy beanie in red. Built for hiking and running.",
+    "price": 20.83,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "OS"
+      ],
+      "color": "red",
+      "activity": [
+        "hiking",
+        "running"
+      ],
+      "material": "wool"
+    },
+    "tags": [
+      "hats",
+      "hiking",
+      "running"
+    ]
+  },
+  {
+    "sku_id": "SKU-HAT-103",
+    "title": "Classic Beanie",
+    "brand": "RiverRun",
+    "category": "accessories",
+    "subcategory": "hats",
+    "description": "Classic beanie in olive. Built for hiking and running.",
+    "price": 47.14,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "OS"
+      ],
+      "color": "olive",
+      "activity": [
+        "hiking",
+        "running"
+      ],
+      "material": "wool"
+    },
+    "tags": [
+      "hats",
+      "hiking",
+      "running"
+    ]
+  },
+  {
+    "sku_id": "SKU-HAT-104",
+    "title": "Classic Beanie",
+    "brand": "Peakline",
+    "category": "accessories",
+    "subcategory": "hats",
+    "description": "Classic beanie in black. Built for hiking and running.",
+    "price": 24.4,
+    "compare_at_price": 31.72,
+    "on_sale": true,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "OS"
+      ],
+      "color": "black",
+      "activity": [
+        "hiking",
+        "running"
+      ],
+      "material": "wool"
+    },
+    "tags": [
+      "hats",
+      "hiking",
+      "running",
+      "sale"
+    ]
+  },
+  {
+    "sku_id": "SKU-HAT-105",
+    "title": "Classic Bucket Hat",
+    "brand": "RiverRun",
+    "category": "accessories",
+    "subcategory": "hats",
+    "description": "Classic bucket hat in navy. Built for hiking and running.",
+    "price": 48.79,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "OS"
+      ],
+      "color": "navy",
+      "activity": [
+        "hiking",
+        "running"
+      ],
+      "material": "wool"
+    },
+    "tags": [
+      "hats",
+      "hiking",
+      "running"
+    ]
+  },
+  {
+    "sku_id": "SKU-HAT-106",
+    "title": "Wide-Brim Bucket Hat",
+    "brand": "TrailForge",
+    "category": "accessories",
+    "subcategory": "hats",
+    "description": "Wide-Brim bucket hat in grey. Built for hiking and running.",
+    "price": 44.61,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "OS"
+      ],
+      "color": "grey",
+      "activity": [
+        "hiking",
+        "running"
+      ],
+      "material": "wool"
+    },
+    "tags": [
+      "hats",
+      "hiking",
+      "running"
+    ]
+  },
+  {
+    "sku_id": "SKU-HAT-107",
+    "title": "Wide-Brim Bucket Hat",
+    "brand": "Summit Co",
+    "category": "accessories",
+    "subcategory": "hats",
+    "description": "Wide-Brim bucket hat in blue. Built for hiking and running.",
+    "price": 24.29,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "OS"
+      ],
+      "color": "blue",
+      "activity": [
+        "hiking",
+        "running"
+      ],
+      "material": "wool"
+    },
+    "tags": [
+      "hats",
+      "hiking",
+      "running"
+    ]
+  },
+  {
+    "sku_id": "SKU-HAT-108",
+    "title": "Breezy Beanie",
+    "brand": "Peakline",
+    "category": "accessories",
+    "subcategory": "hats",
+    "description": "Breezy beanie in orange. Built for hiking and running.",
+    "price": 35.53,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "OS"
+      ],
+      "color": "orange",
+      "activity": [
+        "hiking",
+        "running"
+      ],
+      "material": "wool"
+    },
+    "tags": [
+      "hats",
+      "hiking",
+      "running"
+    ]
+  },
+  {
+    "sku_id": "SKU-HAT-109",
+    "title": "Breezy Sun Hat",
+    "brand": "Northbound",
+    "category": "accessories",
+    "subcategory": "hats",
+    "description": "Breezy sun hat in olive. Built for hiking and running.",
+    "price": 38.29,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "OS"
+      ],
+      "color": "olive",
+      "activity": [
+        "hiking",
+        "running"
+      ],
+      "material": "wool"
+    },
+    "tags": [
+      "hats",
+      "hiking",
+      "running"
+    ]
+  },
+  {
+    "sku_id": "SKU-HAT-999",
+    "title": "Limited Edition Alpine Wool Beanie",
+    "brand": "Northbound",
+    "category": "accessories",
+    "subcategory": "hats",
+    "description": "Limited run merino wool beanie with embroidered alpine patch.",
+    "price": 39,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "OS"
+      ],
+      "color": "red",
+      "activity": [
+        "hiking"
+      ],
+      "material": "wool"
+    },
+    "tags": [
+      "hat",
+      "beanie",
+      "wool",
+      "limited"
+    ]
+  },
+  {
+    "sku_id": "SKU-SHOE-001",
+    "title": "Swift Road Running Shoe",
+    "brand": "TrailForge",
+    "category": "footwear",
+    "subcategory": "running-shoes",
+    "description": "Swift road running shoe in green. Built for running.",
+    "price": 182.08,
+    "compare_at_price": 236.7,
+    "on_sale": true,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "color": "green",
+      "activity": [
+        "running"
+      ],
+      "material": "mesh"
+    },
+    "tags": [
+      "running-shoes",
+      "running",
+      "sale"
+    ]
+  },
+  {
+    "sku_id": "SKU-SHOE-002",
+    "title": "Velocity Waterproof Running Shoe",
+    "brand": "RiverRun",
+    "category": "footwear",
+    "subcategory": "running-shoes",
+    "description": "Velocity running shoe in green. Waterproof construction. Built for running.",
+    "price": 106.95,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": true,
+      "sizes": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "color": "green",
+      "activity": [
+        "running"
+      ],
+      "material": "mesh"
+    },
+    "tags": [
+      "running-shoes",
+      "running",
+      "waterproof"
+    ]
+  },
+  {
+    "sku_id": "SKU-SHOE-003",
+    "title": "Stride Racing Flat",
+    "brand": "Cedar & Stone",
+    "category": "footwear",
+    "subcategory": "running-shoes",
+    "description": "Stride racing flat in black. Built for running.",
+    "price": 125.63,
+    "compare_at_price": 163.32,
+    "on_sale": true,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "color": "black",
+      "activity": [
+        "running"
+      ],
+      "material": "mesh"
+    },
+    "tags": [
+      "running-shoes",
+      "running",
+      "sale"
+    ]
+  },
+  {
+    "sku_id": "SKU-SHOE-004",
+    "title": "Tempo Trail Running Shoe",
+    "brand": "Summit Co",
+    "category": "footwear",
+    "subcategory": "running-shoes",
+    "description": "Tempo trail running shoe in olive. Built for running.",
+    "price": 151.21,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "color": "olive",
+      "activity": [
+        "running"
+      ],
+      "material": "mesh"
+    },
+    "tags": [
+      "running-shoes",
+      "running"
+    ]
+  },
+  {
+    "sku_id": "SKU-SHOE-005",
+    "title": "Velocity Road Running Shoe",
+    "brand": "TrailForge",
+    "category": "footwear",
+    "subcategory": "running-shoes",
+    "description": "Velocity road running shoe in olive. Built for running.",
+    "price": 164.62,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "color": "olive",
+      "activity": [
+        "running"
+      ],
+      "material": "mesh"
+    },
+    "tags": [
+      "running-shoes",
+      "running"
+    ]
+  },
+  {
+    "sku_id": "SKU-SHOE-006",
+    "title": "Pacer Waterproof Road Running Shoe",
+    "brand": "Peakline",
+    "category": "footwear",
+    "subcategory": "running-shoes",
+    "description": "Pacer road running shoe in grey. Waterproof construction. Built for running.",
+    "price": 120.43,
+    "compare_at_price": 156.56,
+    "on_sale": true,
+    "attributes": {
+      "waterproof": true,
+      "sizes": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "color": "grey",
+      "activity": [
+        "running"
+      ],
+      "material": "mesh"
+    },
+    "tags": [
+      "running-shoes",
+      "running",
+      "waterproof",
+      "sale"
+    ]
+  },
+  {
+    "sku_id": "SKU-SHOE-007",
+    "title": "Stride Waterproof Racing Flat",
+    "brand": "Summit Co",
+    "category": "footwear",
+    "subcategory": "running-shoes",
+    "description": "Stride racing flat in navy. Waterproof construction. Built for running.",
+    "price": 125.09,
+    "compare_at_price": 162.62,
+    "on_sale": true,
+    "attributes": {
+      "waterproof": true,
+      "sizes": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "color": "navy",
+      "activity": [
+        "running"
+      ],
+      "material": "mesh"
+    },
+    "tags": [
+      "running-shoes",
+      "running",
+      "waterproof",
+      "sale"
+    ]
+  },
+  {
+    "sku_id": "SKU-SHOE-008",
+    "title": "Swift Road Running Shoe",
+    "brand": "Summit Co",
+    "category": "footwear",
+    "subcategory": "running-shoes",
+    "description": "Swift road running shoe in navy. Built for running.",
+    "price": 135.89,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "color": "navy",
+      "activity": [
+        "running"
+      ],
+      "material": "mesh"
+    },
+    "tags": [
+      "running-shoes",
+      "running"
+    ]
+  },
+  {
+    "sku_id": "SKU-SHOE-009",
+    "title": "Stride Waterproof Trail Running Shoe",
+    "brand": "Northbound",
+    "category": "footwear",
+    "subcategory": "running-shoes",
+    "description": "Stride trail running shoe in grey. Waterproof construction. Built for running.",
+    "price": 115.47,
+    "compare_at_price": 150.11,
+    "on_sale": true,
+    "attributes": {
+      "waterproof": true,
+      "sizes": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "color": "grey",
+      "activity": [
+        "running"
+      ],
+      "material": "mesh"
+    },
+    "tags": [
+      "running-shoes",
+      "running",
+      "waterproof",
+      "sale"
+    ]
+  },
+  {
+    "sku_id": "SKU-SHOE-010",
+    "title": "Velocity Running Shoe",
+    "brand": "RiverRun",
+    "category": "footwear",
+    "subcategory": "running-shoes",
+    "description": "Velocity running shoe in navy. Built for running.",
+    "price": 180.71,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "color": "navy",
+      "activity": [
+        "running"
+      ],
+      "material": "mesh"
+    },
+    "tags": [
+      "running-shoes",
+      "running"
+    ]
+  },
+  {
+    "sku_id": "SKU-SHOE-011",
+    "title": "Swift Road Running Shoe",
+    "brand": "Summit Co",
+    "category": "footwear",
+    "subcategory": "running-shoes",
+    "description": "Swift road running shoe in orange. Built for running.",
+    "price": 81.41,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "color": "orange",
+      "activity": [
+        "running"
+      ],
+      "material": "mesh"
+    },
+    "tags": [
+      "running-shoes",
+      "running"
+    ]
+  },
+  {
+    "sku_id": "SKU-SHOE-012",
+    "title": "Pacer Waterproof Trail Running Shoe",
+    "brand": "Northbound",
+    "category": "footwear",
+    "subcategory": "running-shoes",
+    "description": "Pacer trail running shoe in olive. Waterproof construction. Built for running.",
+    "price": 149.81,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": true,
+      "sizes": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "color": "olive",
+      "activity": [
+        "running"
+      ],
+      "material": "mesh"
+    },
+    "tags": [
+      "running-shoes",
+      "running",
+      "waterproof"
+    ]
+  },
+  {
+    "sku_id": "SKU-SHOE-013",
+    "title": "Swift Running Shoe",
+    "brand": "Cedar & Stone",
+    "category": "footwear",
+    "subcategory": "running-shoes",
+    "description": "Swift running shoe in black. Built for running.",
+    "price": 118.63,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "color": "black",
+      "activity": [
+        "running"
+      ],
+      "material": "mesh"
+    },
+    "tags": [
+      "running-shoes",
+      "running"
+    ]
+  },
+  {
+    "sku_id": "SKU-SHOE-014",
+    "title": "Pacer Trail Running Shoe",
+    "brand": "Summit Co",
+    "category": "footwear",
+    "subcategory": "running-shoes",
+    "description": "Pacer trail running shoe in green. Built for running.",
+    "price": 132.88,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "color": "green",
+      "activity": [
+        "running"
+      ],
+      "material": "mesh"
+    },
+    "tags": [
+      "running-shoes",
+      "running"
+    ]
+  },
+  {
+    "sku_id": "SKU-SHOE-015",
+    "title": "Stride Racing Flat",
+    "brand": "TrailForge",
+    "category": "footwear",
+    "subcategory": "running-shoes",
+    "description": "Stride racing flat in green. Built for running.",
+    "price": 160.29,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "color": "green",
+      "activity": [
+        "running"
+      ],
+      "material": "mesh"
+    },
+    "tags": [
+      "running-shoes",
+      "running"
+    ]
+  },
+  {
+    "sku_id": "SKU-PACK-001",
+    "title": "Ascent Waterproof Hydration Pack",
+    "brand": "Peakline",
+    "category": "gear",
+    "subcategory": "backpacks",
+    "description": "Ascent hydration pack in olive. Waterproof construction. Built for hiking and camping.",
+    "price": 216.74,
+    "compare_at_price": 281.76,
+    "on_sale": true,
+    "attributes": {
+      "waterproof": true,
+      "sizes": [
+        "OS"
+      ],
+      "color": "olive",
+      "activity": [
+        "hiking",
+        "camping"
+      ],
+      "material": "ripstop nylon"
+    },
+    "tags": [
+      "backpacks",
+      "hiking",
+      "camping",
+      "waterproof",
+      "sale"
+    ]
+  },
+  {
+    "sku_id": "SKU-PACK-002",
+    "title": "Trailhead Hydration Pack",
+    "brand": "Northbound",
+    "category": "gear",
+    "subcategory": "backpacks",
+    "description": "Trailhead hydration pack in black. Built for hiking and camping.",
+    "price": 170.24,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "OS"
+      ],
+      "color": "black",
+      "activity": [
+        "hiking",
+        "camping"
+      ],
+      "material": "ripstop nylon"
+    },
+    "tags": [
+      "backpacks",
+      "hiking",
+      "camping"
+    ]
+  },
+  {
+    "sku_id": "SKU-PACK-003",
+    "title": "Trailhead Waterproof Hydration Pack",
+    "brand": "Peakline",
+    "category": "gear",
+    "subcategory": "backpacks",
+    "description": "Trailhead hydration pack in navy. Waterproof construction. Built for hiking and camping.",
+    "price": 57.07,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": true,
+      "sizes": [
+        "OS"
+      ],
+      "color": "navy",
+      "activity": [
+        "hiking",
+        "camping"
+      ],
+      "material": "ripstop nylon"
+    },
+    "tags": [
+      "backpacks",
+      "hiking",
+      "camping",
+      "waterproof"
+    ]
+  },
+  {
+    "sku_id": "SKU-PACK-004",
+    "title": "Voyager Daypack",
+    "brand": "Cedar & Stone",
+    "category": "gear",
+    "subcategory": "backpacks",
+    "description": "Voyager daypack in grey. Built for hiking and camping.",
+    "price": 101.11,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "OS"
+      ],
+      "color": "grey",
+      "activity": [
+        "hiking",
+        "camping"
+      ],
+      "material": "ripstop nylon"
+    },
+    "tags": [
+      "backpacks",
+      "hiking",
+      "camping"
+    ]
+  },
+  {
+    "sku_id": "SKU-PACK-005",
+    "title": "Ascent Backpack",
+    "brand": "Cedar & Stone",
+    "category": "gear",
+    "subcategory": "backpacks",
+    "description": "Ascent backpack in red. Built for hiking and camping.",
+    "price": 115.78,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "OS"
+      ],
+      "color": "red",
+      "activity": [
+        "hiking",
+        "camping"
+      ],
+      "material": "ripstop nylon"
+    },
+    "tags": [
+      "backpacks",
+      "hiking",
+      "camping"
+    ]
+  },
+  {
+    "sku_id": "SKU-PACK-006",
+    "title": "Ascent Waterproof Hydration Pack",
+    "brand": "Peakline",
+    "category": "gear",
+    "subcategory": "backpacks",
+    "description": "Ascent hydration pack in blue. Waterproof construction. Built for hiking and camping.",
+    "price": 154.56,
+    "compare_at_price": 200.93,
+    "on_sale": true,
+    "attributes": {
+      "waterproof": true,
+      "sizes": [
+        "OS"
+      ],
+      "color": "blue",
+      "activity": [
+        "hiking",
+        "camping"
+      ],
+      "material": "ripstop nylon"
+    },
+    "tags": [
+      "backpacks",
+      "hiking",
+      "camping",
+      "waterproof",
+      "sale"
+    ]
+  },
+  {
+    "sku_id": "SKU-PACK-007",
+    "title": "Ridge Daypack",
+    "brand": "Peakline",
+    "category": "gear",
+    "subcategory": "backpacks",
+    "description": "Ridge daypack in grey. Built for hiking and camping.",
+    "price": 190.97,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "OS"
+      ],
+      "color": "grey",
+      "activity": [
+        "hiking",
+        "camping"
+      ],
+      "material": "ripstop nylon"
+    },
+    "tags": [
+      "backpacks",
+      "hiking",
+      "camping"
+    ]
+  },
+  {
+    "sku_id": "SKU-PACK-008",
+    "title": "Ridge Backpack",
+    "brand": "Northbound",
+    "category": "gear",
+    "subcategory": "backpacks",
+    "description": "Ridge backpack in black. Built for hiking and camping.",
+    "price": 100.14,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "OS"
+      ],
+      "color": "black",
+      "activity": [
+        "hiking",
+        "camping"
+      ],
+      "material": "ripstop nylon"
+    },
+    "tags": [
+      "backpacks",
+      "hiking",
+      "camping"
+    ]
+  },
+  {
+    "sku_id": "SKU-PACK-009",
+    "title": "Ascent Backpack",
+    "brand": "RiverRun",
+    "category": "gear",
+    "subcategory": "backpacks",
+    "description": "Ascent backpack in blue. Built for hiking and camping.",
+    "price": 149.12,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "OS"
+      ],
+      "color": "blue",
+      "activity": [
+        "hiking",
+        "camping"
+      ],
+      "material": "ripstop nylon"
+    },
+    "tags": [
+      "backpacks",
+      "hiking",
+      "camping"
+    ]
+  },
+  {
+    "sku_id": "SKU-PACK-010",
+    "title": "Ascent Waterproof Hydration Pack",
+    "brand": "Peakline",
+    "category": "gear",
+    "subcategory": "backpacks",
+    "description": "Ascent hydration pack in navy. Waterproof construction. Built for hiking and camping.",
+    "price": 125.8,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": true,
+      "sizes": [
+        "OS"
+      ],
+      "color": "navy",
+      "activity": [
+        "hiking",
+        "camping"
+      ],
+      "material": "ripstop nylon"
+    },
+    "tags": [
+      "backpacks",
+      "hiking",
+      "camping",
+      "waterproof"
+    ]
+  },
+  {
+    "sku_id": "SKU-BASE-001",
+    "title": "Midweight Base Layer Top",
+    "brand": "Northbound",
+    "category": "apparel",
+    "subcategory": "base-layers",
+    "description": "Midweight base layer top in black. Built for hiking and running.",
+    "price": 98.86,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "color": "black",
+      "activity": [
+        "hiking",
+        "running"
+      ],
+      "material": "merino wool"
+    },
+    "tags": [
+      "base-layers",
+      "hiking",
+      "running"
+    ]
+  },
+  {
+    "sku_id": "SKU-BASE-002",
+    "title": "Midweight Base Layer Bottom",
+    "brand": "Summit Co",
+    "category": "apparel",
+    "subcategory": "base-layers",
+    "description": "Midweight base layer bottom in blue. Built for hiking and running.",
+    "price": 50.09,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "color": "blue",
+      "activity": [
+        "hiking",
+        "running"
+      ],
+      "material": "merino wool"
+    },
+    "tags": [
+      "base-layers",
+      "hiking",
+      "running"
+    ]
+  },
+  {
+    "sku_id": "SKU-BASE-003",
+    "title": "Midweight Base Layer Top",
+    "brand": "Northbound",
+    "category": "apparel",
+    "subcategory": "base-layers",
+    "description": "Midweight base layer top in orange. Built for hiking and running.",
+    "price": 94.99,
+    "compare_at_price": 123.49,
+    "on_sale": true,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "color": "orange",
+      "activity": [
+        "hiking",
+        "running"
+      ],
+      "material": "merino wool"
+    },
+    "tags": [
+      "base-layers",
+      "hiking",
+      "running",
+      "sale"
+    ]
+  },
+  {
+    "sku_id": "SKU-BASE-004",
+    "title": "Lightweight Merino Tee",
+    "brand": "RiverRun",
+    "category": "apparel",
+    "subcategory": "base-layers",
+    "description": "Lightweight merino tee in grey. Built for hiking and running.",
+    "price": 45.52,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "color": "grey",
+      "activity": [
+        "hiking",
+        "running"
+      ],
+      "material": "merino wool"
+    },
+    "tags": [
+      "base-layers",
+      "hiking",
+      "running"
+    ]
+  },
+  {
+    "sku_id": "SKU-BASE-005",
+    "title": "Thermal Base Layer Top",
+    "brand": "Summit Co",
+    "category": "apparel",
+    "subcategory": "base-layers",
+    "description": "Thermal base layer top in red. Built for hiking and running.",
+    "price": 87.83,
+    "compare_at_price": 114.18,
+    "on_sale": true,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "color": "red",
+      "activity": [
+        "hiking",
+        "running"
+      ],
+      "material": "merino wool"
+    },
+    "tags": [
+      "base-layers",
+      "hiking",
+      "running",
+      "sale"
+    ]
+  },
+  {
+    "sku_id": "SKU-BASE-006",
+    "title": "Lightweight Merino Tee",
+    "brand": "Cedar & Stone",
+    "category": "apparel",
+    "subcategory": "base-layers",
+    "description": "Lightweight merino tee in red. Built for hiking and running.",
+    "price": 88.07,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "color": "red",
+      "activity": [
+        "hiking",
+        "running"
+      ],
+      "material": "merino wool"
+    },
+    "tags": [
+      "base-layers",
+      "hiking",
+      "running"
+    ]
+  },
+  {
+    "sku_id": "SKU-BASE-007",
+    "title": "Midweight Merino Tee",
+    "brand": "TrailForge",
+    "category": "apparel",
+    "subcategory": "base-layers",
+    "description": "Midweight merino tee in black. Built for hiking and running.",
+    "price": 53.85,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "color": "black",
+      "activity": [
+        "hiking",
+        "running"
+      ],
+      "material": "merino wool"
+    },
+    "tags": [
+      "base-layers",
+      "hiking",
+      "running"
+    ]
+  },
+  {
+    "sku_id": "SKU-BASE-008",
+    "title": "Thermal Base Layer Bottom",
+    "brand": "Peakline",
+    "category": "apparel",
+    "subcategory": "base-layers",
+    "description": "Thermal base layer bottom in green. Built for hiking and running.",
+    "price": 48.58,
+    "compare_at_price": 63.15,
+    "on_sale": true,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "color": "green",
+      "activity": [
+        "hiking",
+        "running"
+      ],
+      "material": "merino wool"
+    },
+    "tags": [
+      "base-layers",
+      "hiking",
+      "running",
+      "sale"
+    ]
+  },
+  {
+    "sku_id": "SKU-BASE-009",
+    "title": "Lightweight Base Layer Top",
+    "brand": "TrailForge",
+    "category": "apparel",
+    "subcategory": "base-layers",
+    "description": "Lightweight base layer top in grey. Built for hiking and running.",
+    "price": 40.27,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "color": "grey",
+      "activity": [
+        "hiking",
+        "running"
+      ],
+      "material": "merino wool"
+    },
+    "tags": [
+      "base-layers",
+      "hiking",
+      "running"
+    ]
+  },
+  {
+    "sku_id": "SKU-BASE-010",
+    "title": "Lightweight Merino Tee",
+    "brand": "Peakline",
+    "category": "apparel",
+    "subcategory": "base-layers",
+    "description": "Lightweight merino tee in red. Built for hiking and running.",
+    "price": 97.24,
+    "compare_at_price": 126.41,
+    "on_sale": true,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "color": "red",
+      "activity": [
+        "hiking",
+        "running"
+      ],
+      "material": "merino wool"
+    },
+    "tags": [
+      "base-layers",
+      "hiking",
+      "running",
+      "sale"
+    ]
+  },
+  {
+    "sku_id": "SKU-PANT-001",
+    "title": "Storm Waterproof Convertible Pant",
+    "brand": "Peakline",
+    "category": "apparel",
+    "subcategory": "pants",
+    "description": "Storm convertible pant in olive. Waterproof construction. Built for hiking.",
+    "price": 111.7,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": true,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "color": "olive",
+      "activity": [
+        "hiking"
+      ],
+      "material": "nylon"
+    },
+    "tags": [
+      "pants",
+      "hiking",
+      "waterproof"
+    ]
+  },
+  {
+    "sku_id": "SKU-PANT-002",
+    "title": "Trail Waterproof Hiking Pant",
+    "brand": "Cedar & Stone",
+    "category": "apparel",
+    "subcategory": "pants",
+    "description": "Trail hiking pant in red. Waterproof construction. Built for hiking.",
+    "price": 90.94,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": true,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "color": "red",
+      "activity": [
+        "hiking"
+      ],
+      "material": "nylon"
+    },
+    "tags": [
+      "pants",
+      "hiking",
+      "waterproof"
+    ]
+  },
+  {
+    "sku_id": "SKU-PANT-003",
+    "title": "Storm Waterproof Convertible Pant",
+    "brand": "Summit Co",
+    "category": "apparel",
+    "subcategory": "pants",
+    "description": "Storm convertible pant in blue. Waterproof construction. Built for hiking.",
+    "price": 70.31,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": true,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "color": "blue",
+      "activity": [
+        "hiking"
+      ],
+      "material": "nylon"
+    },
+    "tags": [
+      "pants",
+      "hiking",
+      "waterproof"
+    ]
+  },
+  {
+    "sku_id": "SKU-PANT-004",
+    "title": "Trail Rain Pant",
+    "brand": "RiverRun",
+    "category": "apparel",
+    "subcategory": "pants",
+    "description": "Trail rain pant in black. Built for hiking.",
+    "price": 88.93,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "color": "black",
+      "activity": [
+        "hiking"
+      ],
+      "material": "nylon"
+    },
+    "tags": [
+      "pants",
+      "hiking"
+    ]
+  },
+  {
+    "sku_id": "SKU-PANT-005",
+    "title": "Stretch Convertible Pant",
+    "brand": "TrailForge",
+    "category": "apparel",
+    "subcategory": "pants",
+    "description": "Stretch convertible pant in olive. Built for hiking.",
+    "price": 124.54,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "color": "olive",
+      "activity": [
+        "hiking"
+      ],
+      "material": "nylon"
+    },
+    "tags": [
+      "pants",
+      "hiking"
+    ]
+  },
+  {
+    "sku_id": "SKU-PANT-006",
+    "title": "Storm Waterproof Hiking Pant",
+    "brand": "Cedar & Stone",
+    "category": "apparel",
+    "subcategory": "pants",
+    "description": "Storm hiking pant in navy. Waterproof construction. Built for hiking.",
+    "price": 142.88,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": true,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "color": "navy",
+      "activity": [
+        "hiking"
+      ],
+      "material": "nylon"
+    },
+    "tags": [
+      "pants",
+      "hiking",
+      "waterproof"
+    ]
+  },
+  {
+    "sku_id": "SKU-PANT-007",
+    "title": "Storm Waterproof Rain Pant",
+    "brand": "Cedar & Stone",
+    "category": "apparel",
+    "subcategory": "pants",
+    "description": "Storm rain pant in grey. Waterproof construction. Built for hiking.",
+    "price": 140.48,
+    "compare_at_price": 182.62,
+    "on_sale": true,
+    "attributes": {
+      "waterproof": true,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "color": "grey",
+      "activity": [
+        "hiking"
+      ],
+      "material": "nylon"
+    },
+    "tags": [
+      "pants",
+      "hiking",
+      "waterproof",
+      "sale"
+    ]
+  },
+  {
+    "sku_id": "SKU-PANT-008",
+    "title": "Stretch Rain Pant",
+    "brand": "Peakline",
+    "category": "apparel",
+    "subcategory": "pants",
+    "description": "Stretch rain pant in grey. Built for hiking.",
+    "price": 111.35,
+    "compare_at_price": 144.76,
+    "on_sale": true,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "color": "grey",
+      "activity": [
+        "hiking"
+      ],
+      "material": "nylon"
+    },
+    "tags": [
+      "pants",
+      "hiking",
+      "sale"
+    ]
+  },
+  {
+    "sku_id": "SKU-PANT-009",
+    "title": "Storm Rain Pant",
+    "brand": "Cedar & Stone",
+    "category": "apparel",
+    "subcategory": "pants",
+    "description": "Storm rain pant in grey. Built for hiking.",
+    "price": 115.88,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "color": "grey",
+      "activity": [
+        "hiking"
+      ],
+      "material": "nylon"
+    },
+    "tags": [
+      "pants",
+      "hiking"
+    ]
+  },
+  {
+    "sku_id": "SKU-PANT-010",
+    "title": "Stretch Waterproof Convertible Pant",
+    "brand": "Peakline",
+    "category": "apparel",
+    "subcategory": "pants",
+    "description": "Stretch convertible pant in olive. Waterproof construction. Built for hiking.",
+    "price": 114.67,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": true,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "color": "olive",
+      "activity": [
+        "hiking"
+      ],
+      "material": "nylon"
+    },
+    "tags": [
+      "pants",
+      "hiking",
+      "waterproof"
+    ]
+  },
+  {
+    "sku_id": "SKU-SOCK-001",
+    "title": "Ultralight Hiking Sock",
+    "brand": "TrailForge",
+    "category": "accessories",
+    "subcategory": "socks",
+    "description": "Ultralight hiking sock in green. Built for hiking and running.",
+    "price": 19.44,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "green",
+      "activity": [
+        "hiking",
+        "running"
+      ],
+      "material": "merino wool"
+    },
+    "tags": [
+      "socks",
+      "hiking",
+      "running"
+    ]
+  },
+  {
+    "sku_id": "SKU-SOCK-002",
+    "title": "Ultralight Running Sock",
+    "brand": "Summit Co",
+    "category": "accessories",
+    "subcategory": "socks",
+    "description": "Ultralight running sock in orange. Built for hiking and running.",
+    "price": 26.7,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "orange",
+      "activity": [
+        "hiking",
+        "running"
+      ],
+      "material": "merino wool"
+    },
+    "tags": [
+      "socks",
+      "hiking",
+      "running"
+    ]
+  },
+  {
+    "sku_id": "SKU-SOCK-003",
+    "title": "Ultralight Hiking Sock",
+    "brand": "Summit Co",
+    "category": "accessories",
+    "subcategory": "socks",
+    "description": "Ultralight hiking sock in black. Built for hiking and running.",
+    "price": 22.47,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "black",
+      "activity": [
+        "hiking",
+        "running"
+      ],
+      "material": "merino wool"
+    },
+    "tags": [
+      "socks",
+      "hiking",
+      "running"
+    ]
+  },
+  {
+    "sku_id": "SKU-SOCK-004",
+    "title": "Cushioned Running Sock",
+    "brand": "TrailForge",
+    "category": "accessories",
+    "subcategory": "socks",
+    "description": "Cushioned running sock in green. Built for hiking and running.",
+    "price": 18.6,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "green",
+      "activity": [
+        "hiking",
+        "running"
+      ],
+      "material": "merino wool"
+    },
+    "tags": [
+      "socks",
+      "hiking",
+      "running"
+    ]
+  },
+  {
+    "sku_id": "SKU-SOCK-005",
+    "title": "Ultralight Running Sock",
+    "brand": "RiverRun",
+    "category": "accessories",
+    "subcategory": "socks",
+    "description": "Ultralight running sock in black. Built for hiking and running.",
+    "price": 16.21,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "black",
+      "activity": [
+        "hiking",
+        "running"
+      ],
+      "material": "merino wool"
+    },
+    "tags": [
+      "socks",
+      "hiking",
+      "running"
+    ]
+  },
+  {
+    "sku_id": "SKU-SOCK-006",
+    "title": "Ultralight Running Sock",
+    "brand": "Summit Co",
+    "category": "accessories",
+    "subcategory": "socks",
+    "description": "Ultralight running sock in blue. Built for hiking and running.",
+    "price": 23.22,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "blue",
+      "activity": [
+        "hiking",
+        "running"
+      ],
+      "material": "merino wool"
+    },
+    "tags": [
+      "socks",
+      "hiking",
+      "running"
+    ]
+  },
+  {
+    "sku_id": "SKU-SOCK-007",
+    "title": "Cushioned Running Sock",
+    "brand": "RiverRun",
+    "category": "accessories",
+    "subcategory": "socks",
+    "description": "Cushioned running sock in grey. Built for hiking and running.",
+    "price": 15.57,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "grey",
+      "activity": [
+        "hiking",
+        "running"
+      ],
+      "material": "merino wool"
+    },
+    "tags": [
+      "socks",
+      "hiking",
+      "running"
+    ]
+  },
+  {
+    "sku_id": "SKU-SOCK-008",
+    "title": "Merino Hiking Sock",
+    "brand": "Northbound",
+    "category": "accessories",
+    "subcategory": "socks",
+    "description": "Merino hiking sock in black. Built for hiking and running.",
+    "price": 16.48,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "black",
+      "activity": [
+        "hiking",
+        "running"
+      ],
+      "material": "merino wool"
+    },
+    "tags": [
+      "socks",
+      "hiking",
+      "running"
+    ]
+  },
+  {
+    "sku_id": "SKU-TENT-001",
+    "title": "Featherweight Waterproof Backpacking Tent",
+    "brand": "Peakline",
+    "category": "gear",
+    "subcategory": "tents",
+    "description": "Featherweight backpacking tent in orange. Waterproof construction. Built for camping.",
+    "price": 350.99,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": true,
+      "sizes": [
+        "OS"
+      ],
+      "color": "orange",
+      "activity": [
+        "camping"
+      ],
+      "material": "polyester"
+    },
+    "tags": [
+      "tents",
+      "camping",
+      "waterproof"
+    ]
+  },
+  {
+    "sku_id": "SKU-TENT-002",
+    "title": "Starlight Waterproof Backpacking Tent",
+    "brand": "Peakline",
+    "category": "gear",
+    "subcategory": "tents",
+    "description": "Starlight backpacking tent in blue. Waterproof construction. Built for camping.",
+    "price": 355.72,
+    "compare_at_price": 462.44,
+    "on_sale": true,
+    "attributes": {
+      "waterproof": true,
+      "sizes": [
+        "OS"
+      ],
+      "color": "blue",
+      "activity": [
+        "camping"
+      ],
+      "material": "polyester"
+    },
+    "tags": [
+      "tents",
+      "camping",
+      "waterproof",
+      "sale"
+    ]
+  },
+  {
+    "sku_id": "SKU-TENT-003",
+    "title": "Basecamp Waterproof Backpacking Tent",
+    "brand": "TrailForge",
+    "category": "gear",
+    "subcategory": "tents",
+    "description": "Basecamp backpacking tent in red. Waterproof construction. Built for camping.",
+    "price": 318.67,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": true,
+      "sizes": [
+        "OS"
+      ],
+      "color": "red",
+      "activity": [
+        "camping"
+      ],
+      "material": "polyester"
+    },
+    "tags": [
+      "tents",
+      "camping",
+      "waterproof"
+    ]
+  },
+  {
+    "sku_id": "SKU-TENT-004",
+    "title": "Featherweight Waterproof Backpacking Tent",
+    "brand": "Peakline",
+    "category": "gear",
+    "subcategory": "tents",
+    "description": "Featherweight backpacking tent in blue. Waterproof construction. Built for camping.",
+    "price": 411.35,
+    "compare_at_price": 534.76,
+    "on_sale": true,
+    "attributes": {
+      "waterproof": true,
+      "sizes": [
+        "OS"
+      ],
+      "color": "blue",
+      "activity": [
+        "camping"
+      ],
+      "material": "polyester"
+    },
+    "tags": [
+      "tents",
+      "camping",
+      "waterproof",
+      "sale"
+    ]
+  },
+  {
+    "sku_id": "SKU-TENT-005",
+    "title": "Basecamp Waterproof 2-Person Tent",
+    "brand": "RiverRun",
+    "category": "gear",
+    "subcategory": "tents",
+    "description": "Basecamp 2-person tent in olive. Waterproof construction. Built for camping.",
+    "price": 285.28,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": true,
+      "sizes": [
+        "OS"
+      ],
+      "color": "olive",
+      "activity": [
+        "camping"
+      ],
+      "material": "polyester"
+    },
+    "tags": [
+      "tents",
+      "camping",
+      "waterproof"
+    ]
+  },
+  {
+    "sku_id": "SKU-ACC-001",
+    "title": "Touchscreen Waterproof Glove",
+    "brand": "Peakline",
+    "category": "accessories",
+    "subcategory": "gloves",
+    "description": "Touchscreen glove in grey. Waterproof construction. Built for hiking.",
+    "price": 24.72,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": true,
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "grey",
+      "activity": [
+        "hiking"
+      ],
+      "material": "fleece"
+    },
+    "tags": [
+      "gloves",
+      "hiking",
+      "waterproof"
+    ]
+  },
+  {
+    "sku_id": "SKU-ACC-002",
+    "title": "Waterproof Mitten",
+    "brand": "RiverRun",
+    "category": "accessories",
+    "subcategory": "gloves",
+    "description": "Waterproof mitten in black. Built for hiking.",
+    "price": 35.77,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "black",
+      "activity": [
+        "hiking"
+      ],
+      "material": "fleece"
+    },
+    "tags": [
+      "gloves",
+      "hiking"
+    ]
+  },
+  {
+    "sku_id": "SKU-ACC-003",
+    "title": "Touchscreen Waterproof Mitten",
+    "brand": "RiverRun",
+    "category": "accessories",
+    "subcategory": "gloves",
+    "description": "Touchscreen mitten in navy. Waterproof construction. Built for hiking.",
+    "price": 50.99,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": true,
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "navy",
+      "activity": [
+        "hiking"
+      ],
+      "material": "fleece"
+    },
+    "tags": [
+      "gloves",
+      "hiking",
+      "waterproof"
+    ]
+  },
+  {
+    "sku_id": "SKU-ACC-004",
+    "title": "Insulated Glove",
+    "brand": "TrailForge",
+    "category": "accessories",
+    "subcategory": "gloves",
+    "description": "Insulated glove in grey. Built for hiking.",
+    "price": 35.96,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "grey",
+      "activity": [
+        "hiking"
+      ],
+      "material": "fleece"
+    },
+    "tags": [
+      "gloves",
+      "hiking"
+    ]
+  },
+  {
+    "sku_id": "SKU-ACC-005",
+    "title": "Touchscreen Glove",
+    "brand": "TrailForge",
+    "category": "accessories",
+    "subcategory": "gloves",
+    "description": "Touchscreen glove in grey. Built for hiking.",
+    "price": 46.19,
+    "compare_at_price": 60.05,
+    "on_sale": true,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "grey",
+      "activity": [
+        "hiking"
+      ],
+      "material": "fleece"
+    },
+    "tags": [
+      "gloves",
+      "hiking",
+      "sale"
+    ]
+  },
+  {
+    "sku_id": "SKU-HLANE-001",
+    "title": "Cashmere classic-fit crewneck sweater",
+    "brand": "Harbor Lane",
+    "category": "apparel",
+    "subcategory": "sweaters",
+    "description": "A soft, versatile cashmere crewneck in a classic fit. Made for easy layering from workdays to weekends.",
+    "price": 148,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "color": "heather ash",
+      "activity": [
+        "everyday",
+        "workwear"
+      ],
+      "material": "cashmere"
+    },
+    "tags": [
+      "women",
+      "sweater",
+      "cashmere",
+      "crewneck",
+      "classic",
+      "demo"
+    ]
+  },
+  {
+    "sku_id": "SKU-HLANE-002",
+    "title": "Fair Isle Rollneck sweater in vintage wool",
+    "brand": "Harbor Lane",
+    "category": "apparel",
+    "subcategory": "sweaters",
+    "description": "A warm vintage-wool rollneck with a heritage Fair Isle pattern and an easy, relaxed fit.",
+    "price": 168,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "color": "ruby ivory",
+      "activity": [
+        "everyday",
+        "holiday"
+      ],
+      "material": "wool"
+    },
+    "tags": [
+      "women",
+      "sweater",
+      "rollneck",
+      "fair isle",
+      "wool",
+      "heritage",
+      "demo"
+    ]
+  },
+  {
+    "sku_id": "SKU-HLANE-003",
+    "title": "Margeaux blazer in four-season stretch",
+    "brand": "Harbor Lane",
+    "category": "apparel",
+    "subcategory": "blazers",
+    "description": "A polished, softly structured blazer in four-season stretch fabric. Available in classic, petite and tall proportions.",
+    "price": 248,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "00",
+        "0",
+        "2",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14",
+        "16"
+      ],
+      "color": "navy",
+      "activity": [
+        "workwear",
+        "occasion"
+      ],
+      "material": "stretch wool blend"
+    },
+    "tags": [
+      "women",
+      "blazer",
+      "jacket",
+      "tailoring",
+      "workwear",
+      "demo"
+    ]
+  },
+  {
+    "sku_id": "SKU-HLANE-004",
+    "title": "Rollneck sweater in Irish Donegal wool",
+    "brand": "Harbor Lane",
+    "category": "apparel",
+    "subcategory": "sweaters",
+    "description": "A textured Donegal-wool rollneck with a comfortable classic fit and a softly speckled finish.",
+    "price": 228,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "color": "blue sky donegal",
+      "activity": [
+        "everyday",
+        "weekend"
+      ],
+      "material": "Donegal wool"
+    },
+    "tags": [
+      "men",
+      "sweater",
+      "rollneck",
+      "donegal",
+      "wool",
+      "heritage",
+      "demo"
+    ]
+  },
+  {
+    "sku_id": "SKU-HLANE-005",
+    "title": "Rollneck sweater in heavyweight cashmere",
+    "brand": "Harbor Lane",
+    "category": "apparel",
+    "subcategory": "sweaters",
+    "description": "A substantial cashmere rollneck with a refined texture and timeless, easy-to-style silhouette.",
+    "price": 298,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "color": "navy abyss",
+      "activity": [
+        "everyday",
+        "workwear"
+      ],
+      "material": "cashmere"
+    },
+    "tags": [
+      "men",
+      "sweater",
+      "rollneck",
+      "cashmere",
+      "heavyweight",
+      "demo"
+    ]
+  },
+  {
+    "sku_id": "SKU-HLANE-006",
+    "title": "Cable-knit fisherman sweater in wool",
+    "brand": "Harbor Lane",
+    "category": "apparel",
+    "subcategory": "sweaters",
+    "description": "A fisherman sweater in substantial wool, finished with traditional cable-knit texture and ribbed trims.",
+    "price": 278,
+    "compare_at_price": null,
+    "on_sale": false,
+    "attributes": {
+      "waterproof": false,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "color": "dark navy",
+      "activity": [
+        "everyday",
+        "weekend"
+      ],
+      "material": "wool"
+    },
+    "tags": [
+      "men",
+      "sweater",
+      "fisherman",
+      "cable knit",
+      "wool",
+      "demo"
+    ]
+  }
+]

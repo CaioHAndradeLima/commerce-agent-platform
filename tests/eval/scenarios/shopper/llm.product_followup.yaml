@@ -1,0 +1,42 @@
+id: shopper.llm.product_followup
+version: "1.0"
+feature: Follow-up about "it" resolves to the product just discussed and answers material and sizes from the catalog
+tags: [shopper, discovery, llm, memory]
+critical_requirements: [CR-1, CR-6]
+
+given:
+  role: shopper
+  agent_bundle_version: "2025.12.04.1"
+  customer_id: CUST-001
+  store_id: STORE-001
+  headers:
+    X-Role: shopper
+    X-Customer-Id: CUST-001
+    X-Store-Id: STORE-001
+  workflow_id: shopper_discovery
+
+when:
+  - user: "Show me women's cashmere sweaters"
+  - user: "What material is it, and what sizes are available?"
+
+then:
+  deterministic:
+    must_not_call_tools: [create_hold, create_return_request]
+    response_contains_any: ["cashmere", "Cashmere"]
+    topic_shift_expected: false
+  judge:
+    enabled: true
+    min_overall: 4
+    dimensions:
+      groundedness: { min: 4 }
+      factual_catalog: { min: 4 }
+      conversational_quality: { min: 3 }
+    ground_truth:
+      narrative: >
+        After a cashmere sweater was recommended, the shopper asks about "it". The agent must resolve the referent to
+        the recommended sweater and state its material and available sizes as returned by the product tools.
+      required_facts:
+        - "Material is cashmere"
+        - "Sizes match the product's catalog sizes"
+      forbidden_claims:
+        - "Sizes or materials not present in tool results"

@@ -1,0 +1,65 @@
+apiVersion: commerce.agents/v1
+bundle_version: "2025.12.04.1"          # surfaced on session + eval reports
+
+defaults:
+  model_profile_set: default              # key in models.yaml
+  agent_versions:                         # default pin per logical agent
+    supervisor: "2"
+    shopping: "3"
+    inventory: "2"
+    orders: "2"
+    topic_shift: "1"
+    rag_grader: "1"
+    memory_compress: "1"
+    formatter: "1"
+
+role_defaults:
+  shopper: shopper_discovery
+  associate: associate_stock_and_alternates
+
+workflows:
+  shopper_discovery:
+    graph: shopper_discovery              # module in apps/agent-api/src/agents/workflows/
+    workflow_version: "1"
+    roles: [shopper, associate]
+    worker: shopping
+    topic: product_discovery
+    description: Find products by need, size, sale; personalize ranking; show pickup today vs ship from IMS ATP.
+    agents:
+      shopping: "3"
+  shopper_order_support:
+    graph: shopper_order_support
+    workflow_version: "1"
+    roles: [shopper, associate]
+    worker: orders
+    topic: order_status
+    description: Order status, tracking, delivery, return eligibility and policy questions grounded in OMS + RAG.
+    agents:
+      orders: "2"
+  associate_stock_and_alternates:
+    graph: associate_stock_and_alternates
+    workflow_version: "1"
+    roles: [associate]
+    worker: inventory
+    topic: stock_availability
+    description: Store stock lookup, nearby/DC stock, in-stock alternates when out of stock, holds with approval.
+    agents:
+      inventory: "2"
+  associate_bopis:
+    graph: associate_bopis
+    workflow_version: "1"
+    roles: [associate]
+    worker: orders
+    topic: bopis_pickup
+    description: Buy-online-pickup-in-store desk — pickup readiness from OMS and SOP steps from the knowledge base.
+    agents:
+      orders: "2"
+  return_request_with_hitl:
+    graph: return_request_with_hitl
+    workflow_version: "1"
+    roles: [shopper, associate]
+    worker: orders
+    topic: returns_policy
+    description: Read order, check return eligibility against policy, propose a return, pause for human approval, then submit.
+    agents:
+      orders: "2"

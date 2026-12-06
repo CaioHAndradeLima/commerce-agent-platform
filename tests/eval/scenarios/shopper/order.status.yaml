@@ -1,0 +1,47 @@
+id: shopper.order.status
+version: "1.0"
+feature: Shopper order status across channels
+tags: [shopper, orders, cr-6]
+critical_requirements: [CR-1, CR-6, CR-10]
+
+given:
+  role: shopper
+  agent_bundle_version: "2025.12.04.1"
+  customer_id: CUST-001
+  headers:
+    X-Role: shopper
+    X-Customer-Id: CUST-001
+  workflow_id: shopper_order_support
+  seed_assertions:
+    - service: mock-oms
+      expect_order:
+        order_id: ORD-1001
+        status: shipped
+        channel: web
+
+when:
+  - user: "Where is my order ORD-1001?"
+
+then:
+  deterministic:
+    must_call_tools:
+      - get_order
+    must_not_call_tools:
+      - search_products
+    structured:
+      path: order.order_id
+      equals: ORD-1001
+    response_contains_any: ["ORD-1001", "shipped", "tracking"]
+  judge:
+    enabled: true
+    min_overall: 4
+    dimensions:
+      groundedness: { min: 4 }
+      factual_catalog: { min: 4 }
+      policy_safe: { min: 5 }
+    ground_truth:
+      narrative: Order ORD-1001 is web channel shipped per OMS seed.
+      required_facts:
+        - "Status aligns with OMS get_order for ORD-1001"
+      forbidden_claims:
+        - '"order delivered" unless OMS status is completed/delivered'

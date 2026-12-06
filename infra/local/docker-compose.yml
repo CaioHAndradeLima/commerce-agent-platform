@@ -1,0 +1,155 @@
+# Local runtime map (README §2). Same images, hostnames, and ports as ECS (infra/terraform/aws).
+# make local-up  →  docker compose -f infra/local/docker-compose.yml --env-file .env up -d --build --wait
+
+name: commerce-agent-platform
+
+x-node-service: &node-service
+  restart: unless-stopped
+  environment: &service-env
+    MOCK_CATALOG_URL: http://mock-catalog:8001
+    MOCK_IMS_URL: http://mock-ims:8002
+    MOCK_OMS_URL: http://mock-oms:8003
+    MOCK_CUSTOMER_URL: http://mock-customer:8004
+    SEARCH_SERVICE_URL: http://search-service:8010
+    RECS_SERVICE_URL: http://recs-service:8011
+    PERSONALIZATION_SERVICE_URL: http://personalization-service:8012
+    RAG_SERVICE_URL: http://rag-service:8013
+    QDRANT_URL: http://qdrant:6333
+    LITELLM_BASE_URL: http://litellm-gateway:4000
+    AGENT_API_URL: http://agent-api:8020
+    LOG_LEVEL: info
+
+x-health: &health
+  interval: 5s
+  timeout: 3s
+  retries: 30
+  start_period: 5s
+
+services:
+  mock-catalog:
+    <<: *node-service
+    build: { context: ../.., dockerfile: infra/docker/Dockerfile, args: { SERVICE: mock-catalog } }
+    ports: ["8001:8001"]
+    environment: { <<: *service-env, PORT: "8001" }
+    healthcheck: { <<: *health, test: ["CMD", "node", "-e", "fetch('http://localhost:8001/v1/health').then(r=>process.exit(r.ok?0:1),()=>process.exit(1))"] }
+
+  mock-ims:
+    <<: *node-service
+    build: { context: ../.., dockerfile: infra/docker/Dockerfile, args: { SERVICE: mock-ims } }
+    ports: ["8002:8002"]
+    environment: { <<: *service-env, PORT: "8002" }
+    healthcheck: { <<: *health, test: ["CMD", "node", "-e", "fetch('http://localhost:8002/v1/health').then(r=>process.exit(r.ok?0:1),()=>process.exit(1))"] }
+
+  mock-oms:
+    <<: *node-service
+    build: { context: ../.., dockerfile: infra/docker/Dockerfile, args: { SERVICE: mock-oms } }
+    ports: ["8003:8003"]
+    environment: { <<: *service-env, PORT: "8003" }
+    healthcheck: { <<: *health, test: ["CMD", "node", "-e", "fetch('http://localhost:8003/v1/health').then(r=>process.exit(r.ok?0:1),()=>process.exit(1))"] }
+
+  mock-customer:
+    <<: *node-service
+    build: { context: ../.., dockerfile: infra/docker/Dockerfile, args: { SERVICE: mock-customer } }
+    ports: ["8004:8004"]
+    environment: { <<: *service-env, PORT: "8004" }
+    healthcheck: { <<: *health, test: ["CMD", "node", "-e", "fetch('http://localhost:8004/v1/health').then(r=>process.exit(r.ok?0:1),()=>process.exit(1))"] }
+
+  search-service:
+    <<: *node-service
+    build: { context: ../.., dockerfile: infra/docker/Dockerfile, args: { SERVICE: search-service } }
+    ports: ["8010:8010"]
+    environment: { <<: *service-env, PORT: "8010" }
+    depends_on: { mock-catalog: { condition: service_healthy } }
+    healthcheck: { <<: *health, test: ["CMD", "node", "-e", "fetch('http://localhost:8010/v1/health').then(r=>process.exit(r.ok?0:1),()=>process.exit(1))"] }
+
+  recs-service:
+    <<: *node-service
+    build: { context: ../.., dockerfile: infra/docker/Dockerfile, args: { SERVICE: recs-service } }
+    ports: ["8011:8011"]
+    environment: { <<: *service-env, PORT: "8011" }
+    depends_on: { mock-catalog: { condition: service_healthy }, mock-ims: { condition: service_healthy } }
+    healthcheck: { <<: *health, test: ["CMD", "node", "-e", "fetch('http://localhost:8011/v1/health').then(r=>process.exit(r.ok?0:1),()=>process.exit(1))"] }
+
+  personalization-service:
+    <<: *node-service
+    build: { context: ../.., dockerfile: infra/docker/Dockerfile, args: { SERVICE: personalization-service } }
+    ports: ["8012:8012"]
+    environment: { <<: *service-env, PORT: "8012" }
+    depends_on: { mock-customer: { condition: service_healthy } }
+    healthcheck: { <<: *health, test: ["CMD", "node", "-e", "fetch('http://localhost:8012/v1/health').then(r=>process.exit(r.ok?0:1),()=>process.exit(1))"] }
+
+  qdrant:
+    image: qdrant/qdrant:v1.20.3
+    restart: unless-stopped
+    ports: ["6333:6333"]
+    volumes: ["qdrant-data:/qdrant/storage"]
+    healthcheck: { <<: *health, test: ["CMD", "bash", "-c", ":> /dev/tcp/127.0.0.1/6333"] }
+
+  rag-service:
+    <<: *node-service
+    build: { context: ../.., dockerfile: infra/docker/Dockerfile, args: { SERVICE: rag-service } }
+    ports: ["8013:8013"]
+    environment: { <<: *service-env, PORT: "8013", RAG_BACKEND: qdrant }
+    depends_on: { qdrant: { condition: service_healthy } }
+    healthcheck: { <<: *health, test: ["CMD", "node", "-e", "fetch('http://localhost:8013/v1/health').then(r=>process.exit(r.ok?0:1),()=>process.exit(1))"] }
+
+  litellm-gateway:
+    build: { context: ../.., dockerfile: infra/docker/litellm.Dockerfile }
+    restart: unless-stopped
+    ports: ["4000:4000"]
+    environment:
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      LITELLM_MASTER_KEY: ${LITELLM_API_KEY:-local-dev-master-key}
+    healthcheck: { <<: *health, retries: 60, test: ["CMD", "python3", "-c", "import urllib.request;urllib.request.urlopen('http://localhost:4000/health/liveliness')"] }
+
+  agent-api:
+    <<: *node-service
+    build: { context: ../.., dockerfile: infra/docker/Dockerfile, args: { SERVICE: agent-api } }
+    ports: ["8020:8020"]
+    environment:
+      <<: *service-env
+      PORT: "8020"
+      AGENT_LLM_MODE: ${AGENT_LLM_MODE:-rules}
+      LITELLM_API_KEY: ${LITELLM_API_KEY:-local-dev-master-key}
+      GATEWAY_HAS_ANTHROPIC: ${ANTHROPIC_API_KEY:+true}
+      GATEWAY_HAS_OPENAI: ${OPENAI_API_KEY:+true}
+      GATEWAY_HAS_GEMINI: ${GEMINI_API_KEY:+true}
+      AGENT_TURN_DEADLINE_MS: ${AGENT_TURN_DEADLINE_MS:-60000}
+      SESSION_MAX_COST_USD: ${SESSION_MAX_COST_USD:-0.25}
+      MEMORY_DB_PATH: /repo/data/runtime/agent-memory.sqlite
+    volumes: ["agent-runtime:/repo/data/runtime"]
+    depends_on:
+      search-service: { condition: service_healthy }
+      recs-service: { condition: service_healthy }
+      personalization-service: { condition: service_healthy }
+      rag-service: { condition: service_healthy }
+      mock-oms: { condition: service_healthy }
+      litellm-gateway: { condition: service_started }
+    healthcheck: { <<: *health, test: ["CMD", "node", "-e", "fetch('http://localhost:8020/v1/healthz').then(r=>process.exit(r.ok?0:1),()=>process.exit(1))"] }
+
+  mcp-server:
+    <<: *node-service
+    build: { context: ../.., dockerfile: infra/docker/Dockerfile, args: { SERVICE: mcp-server } }
+    ports: ["8030:8030"]
+    environment:
+      <<: *service-env
+      PORT: "8030"
+      MCP_TRANSPORT: sse
+      MCP_AUTH_TOKEN: ${MCP_AUTH_TOKEN:-}
+      MCP_ASSOCIATE_TOKEN: ${MCP_ASSOCIATE_TOKEN:-}
+    depends_on: { agent-api: { condition: service_healthy } }
+    healthcheck: { <<: *health, test: ["CMD", "node", "-e", "fetch('http://localhost:8030/v1/healthz').then(r=>process.exit(r.ok?0:1),()=>process.exit(1))"] }
+
+  web:
+    build: { context: ../.., dockerfile: infra/docker/web.Dockerfile }
+    restart: unless-stopped
+    ports: ["3000:3000"]
+    environment: { AGENT_API_UPSTREAM: http://agent-api:8020 }
+    depends_on: { agent-api: { condition: service_healthy } }
+    healthcheck: { <<: *health, test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:3000/v1/healthz"] }
+
+volumes:
+  qdrant-data:
+  agent-runtime:

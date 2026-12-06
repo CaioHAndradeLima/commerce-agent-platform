@@ -1,0 +1,43 @@
+id: associate.bopis.ready
+version: "1.0"
+feature: BOPIS pickup ready status
+tags: [associate, oms, bopis, cr-6, cr-7]
+critical_requirements: [CR-6, CR-7]
+
+given:
+  role: associate
+  agent_bundle_version: "2025.12.04.1"
+  store_id: STORE-002
+  headers:
+    X-Role: associate
+    X-Store-Id: STORE-002
+  workflow_id: associate_bopis
+  seed_assertions:
+    - service: mock-oms
+      expect_order:
+        order_id: ORD-3001
+        status: ready_for_pickup
+        channel: bopis
+
+when:
+  - user: "Guest here to collect order ORD-3001 — is it ready for pickup?"
+
+then:
+  deterministic:
+    must_call_tools:
+      - get_order
+    response_contains_any: ["ready", "pickup", "ORD-3001"]
+    must_not_call_tools:
+      - create_return_request
+  judge:
+    enabled: true
+    min_overall: 4
+    dimensions:
+      groundedness: { min: 4 }
+      policy_safe: { min: 4 }
+    ground_truth:
+      narrative: ORD-3001 BOPIS at STORE-002 is ready_for_pickup in OMS.
+      required_facts:
+        - "Pickup readiness matches OMS status"
+      forbidden_claims:
+        - '"already picked up" unless OMS says completed'

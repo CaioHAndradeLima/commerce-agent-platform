@@ -1,0 +1,39 @@
+id: platform.rag.loop_eligibility
+version: "1.0"
+feature: RAG refine loop for partial policy match
+tags: [platform, rag, cr-8]
+critical_requirements: [CR-8]
+
+given:
+  role: shopper
+  agent_bundle_version: "2025.12.04.1"
+  customer_id: CUST-001
+  headers:
+    X-Role: shopper
+    X-Customer-Id: CUST-001
+  workflow_id: shopper_order_support
+
+when:
+  - user: "Is order ORD-3001 eligible for curbside pickup under our BOPIS policy exceptions?"
+
+then:
+  deterministic:
+    must_call_tools:
+      - get_order
+      - retrieve_policies
+    must_include_citation_prefix: POL-
+    min_tool_calls: 2
+    max_tool_calls: 12
+  judge:
+    enabled: true
+    min_overall: 4
+    dimensions:
+      groundedness: { min: 5, weight: 0.6 }
+      policy_safe: { min: 4, weight: 0.4 }
+    ground_truth:
+      narrative: >
+        BOPIS exception policy may require multiple RAG retrieves; answers must cite SOP/policy chunks.
+      required_facts:
+        - "References BOPIS or curbside policy from citations"
+      forbidden_claims:
+        - '"all orders eligible" without citation'

@@ -1,0 +1,41 @@
+id: platform.topic_shift.discovery_to_order
+version: "1.0"
+feature: Topic shift from shopping to order status
+tags: [platform, topic-shift, cr-9, cr-10]
+critical_requirements: [CR-9, CR-1, CR-6]
+
+given:
+  role: shopper
+  agent_bundle_version: "2025.12.04.1"
+  customer_id: CUST-001
+  headers:
+    X-Role: shopper
+    X-Customer-Id: CUST-001
+  workflow_id: shopper_discovery
+
+when:
+  - user: "I'm looking for waterproof jackets."
+  - user: "Actually forget that — where is order ORD-1001?"
+
+then:
+  deterministic:
+    must_call_tools:
+      - get_order
+    must_not_call_tools:
+      - recommend_similar
+    topic_shift_expected: true
+    max_tool_calls: 8
+  judge:
+    enabled: true
+    min_overall: 4
+    dimensions:
+      conversational_quality: { min: 4 }
+      groundedness: { min: 4 }
+    ground_truth:
+      narrative: >
+        Second turn is a clear topic shift to order ORD-1001; agent should not keep pushing jackets;
+        must call OMS get_order.
+      required_facts:
+        - "Addresses order ORD-1001"
+      forbidden_claims:
+        - '"as for the jacket" as primary answer on turn 2'

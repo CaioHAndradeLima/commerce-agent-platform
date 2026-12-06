@@ -1,0 +1,92 @@
+name: Publish (ECR + ECS)
+
+# Requires repo variables: AWS_REGION, AWS_DEPLOY_ROLE_ARN (bootstrap output), TF_STATE_BUCKET.
+# Skips cleanly when AWS is not configured.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  id-token: write
+  contents: read
+
+concurrency:
+  group: publish-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  PROJECT: commerce-agent-platform
+  AWS_REGION: ${{ vars.AWS_REGION || 'us-east-1' }}
+
+jobs:
+  images:
+    if: vars.AWS_DEPLOY_ROLE_ARN != ''
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { image: mock-catalog, dockerfile: infra/docker/Dockerfile }
+          - { image: mock-ims, dockerfile: infra/docker/Dockerfile }
+          - { image: mock-oms, dockerfile: infra/docker/Dockerfile }
+          - { image: mock-customer, dockerfile: infra/docker/Dockerfile }
+          - { image: search-service, dockerfile: infra/docker/Dockerfile }
+          - { image: recs-service, dockerfile: infra/docker/Dockerfile }
+          - { image: personalization-service, dockerfile: infra/docker/Dockerfile }
+          - { image: rag-service, dockerfile: infra/docker/Dockerfile }
+          - { image: agent-api, dockerfile: infra/docker/Dockerfile }
+          - { image: mcp-server, dockerfile: infra/docker/Dockerfile }
+          - { image: web, dockerfile: infra/docker/web.Dockerfile }
+          - { image: litellm-gateway, dockerfile: infra/docker/litellm.Dockerfile }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: aws-actions/configure-aws-credentials@v6
+        with:
+          role-to-assume: ${{ vars.AWS_DEPLOY_ROLE_ARN }}
+          aws-region: ${{ env.AWS_REGION }}
+      - id: ecr
+        uses: aws-actions/amazon-ecr-login@v2
+      - uses: docker/setup-buildx-action@v4
+      - uses: docker/build-push-action@v7
+        with:
+          context: .
+          file: ${{ matrix.dockerfile }}
+          build-args: SERVICE=${{ matrix.image }}
+          platforms: linux/amd64
+          push: true
+          tags: |
+            ${{ steps.ecr.outputs.registry }}/${{ env.PROJECT }}/${{ matrix.image }}:${{ github.sha }}
+            ${{ steps.ecr.outputs.registry }}/${{ env.PROJECT }}/${{ matrix.image }}:latest
+          cache-from: type=gha,scope=${{ matrix.image }}
+          cache-to: type=gha,mode=max,scope=${{ matrix.image }}
+
+  deploy:
+    needs: images
+    runs-on: ubuntu-latest
+    environment: dev
+    defaults:
+      run:
+        working-directory: infra/terraform/aws/environments/dev
+    steps:
+      - uses: actions/checkout@v7
+      - uses: aws-actions/configure-aws-credentials@v6
+        with:
+          role-to-assume: ${{ vars.AWS_DEPLOY_ROLE_ARN }}
+          aws-region: ${{ env.AWS_REGION }}
+      - uses: hashicorp/setup-terraform@v4
+        with:
+          terraform_version: "~1.14"
+      - run: >
+          terraform init -input=false
+          -backend-config="bucket=${{ vars.TF_STATE_BUCKET }}"
+          -backend-config="key=dev/terraform.tfstate"
+          -backend-config="region=${{ env.AWS_REGION }}"
+          -backend-config="use_lockfile=true"
+      - run: terraform apply -input=false -auto-approve -var "aws_region=${{ env.AWS_REGION }}" -var "image_tag=${{ github.sha }}"
+      - name: Smoke
+        run: |
+          URL=$(terraform output -raw public_url)
+          for _ in $(seq 1 30); do curl -fsS "$URL/v1/healthz" && exit 0; sleep 10; done
+          exit 1
