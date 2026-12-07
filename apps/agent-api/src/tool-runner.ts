@@ -8,7 +8,7 @@ function summarize(result: unknown): string {
   const head = summaryHead(result);
   if (result == null || typeof result !== "object") return head;
   const json = JSON.stringify(result);
-  return `${head} ${json.length > 700 ? `${json.slice(0, 700)}…` : json}`;
+  return `${head} ${json.length > 1500 ? `${json.slice(0, 1500)}…` : json}`;
 }
 
 function summaryHead(result: unknown): string {
@@ -18,7 +18,11 @@ function summaryHead(result: unknown): string {
     if (typeof r.sku_id === "string") return r.sku_id;
     if (typeof r.order_id === "string") return r.order_id;
     if (Array.isArray(r.results)) return `${r.results.length} hits`;
-    if (Array.isArray(r.chunks)) return `${r.chunks.length} chunks`;
+    // Retrieved ids go in the (never truncated) head: the eval judge treats every retrieved chunk as admissible evidence.
+    if (Array.isArray(r.chunks)) {
+      const ids = (r.chunks as { citation_id?: unknown }[]).map((c) => c.citation_id).filter((id) => typeof id === "string");
+      return `${r.chunks.length} chunks${ids.length ? ` [${ids.join(", ")}]` : ""}`;
+    }
     if (Array.isArray(r.items)) return `${r.items.length} items`;
   }
   return "ok";

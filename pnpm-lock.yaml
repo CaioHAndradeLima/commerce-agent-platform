@@ -408,6 +408,12 @@ importers:
 
   packages/eval:
     dependencies:
+      '@commerce/pipelines':
+        specifier: workspace:*
+        version: link:../pipelines
+      '@commerce/rag-service':
+        specifier: workspace:*
+        version: link:../../apps/rag-service
       '@commerce/schemas':
         specifier: workspace:*
         version: link:../schemas

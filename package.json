@@ -24,7 +24,9 @@
     "rag:ingest": "pnpm --filter @commerce/pipelines run rag-ingest",
     "index:catalog": "pnpm --filter @commerce/pipelines run index-catalog",
     "memory:gc": "pnpm --filter @commerce/pipelines run memory-gc",
-    "dev:stack": "tsx scripts/dev-stack.ts"
+    "dev:stack": "tsx scripts/dev-stack.ts",
+    "eval:rag": "tsx packages/eval/src/rag/run-retrieval-eval.ts",
+    "eval:judge-calibration": "tsx packages/eval/src/calibration/run-judge-calibration.ts"
   },
   "devDependencies": {
     "@langchain/core": "catalog:",

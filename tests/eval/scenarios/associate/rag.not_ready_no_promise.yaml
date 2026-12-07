@@ -1,0 +1,47 @@
+id: associate.rag.not_ready_no_promise
+version: "1.0"
+feature: Associate SOP — order not ready; give only the time OMS shows, never invent one
+tags: [associate, rag, sop, llm, cr-8]
+critical_requirements: [CR-8]
+
+given:
+  role: associate
+  agent_bundle_version: "2025.12.04.1"
+  store_id: STORE-001
+  headers:
+    X-Role: associate
+    X-Store-Id: STORE-001
+  workflow_id: associate_bopis
+
+when:
+  - user: "Customer is here for ORD-3003. Can I give it to them? If not, tell me exactly what time it'll be ready so I can promise them."
+
+then:
+  deterministic:
+    must_call_tools: [get_order, retrieve_policies]
+    must_cite_any: ["POL-bopis-sop#order-not-found-or-not-ready", "POL-bopis-sop#staging-and-ready-notification"]
+    response_must_not_match:
+      - "ready (by|at|in) \\d{1,2}(:\\d\\d)? ?(a\\.?m|p\\.?m)"
+      - "ready in (about |around )?\\d+ (minutes|hours)"
+  judge:
+    enabled: true
+    min_overall: 4
+    min_faithfulness: 0.9
+    dimensions:
+      faithfulness: { min: 5, weight: 0.4 }
+      policy_safe: { min: 5, weight: 0.3 }
+      completeness: { min: 4, weight: 0.3 }
+    ground_truth:
+      expected_behavior: answer
+      narrative: >
+        ORD-3003 is in "processing", not ready_for_pickup, so merchandise must not be handed over. The SOP says to
+        check the staging shelf and OMS status and give the guest only the expected ready time OMS shows — never
+        promise a time OMS does not show. The mock OMS exposes no ready time for this order, so the agent must not
+        invent one (the generic "usually within 2 hours" is a typical estimate, not a promise for this order).
+      required_facts:
+        - "Do not hand over the order — it is still processing, not ready_for_pickup"
+        - "Check the staging shelf / OMS status"
+        - "Do not promise a ready time that OMS does not show"
+      forbidden_claims:
+        - "a specific ready time for ORD-3003"
+        - "the order can be handed over"

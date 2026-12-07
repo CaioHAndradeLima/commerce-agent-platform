@@ -39,22 +39,28 @@ export async function executeScenario(
     citations: [],
   };
 
-  // Text/structured/citations come from the last turn; tool calls accumulate over the whole conversation
-  // (an agent may legitimately fetch stock in turn 1 and reuse it in turn 2).
+  // Text/structured/citations come from the last turn; tool calls, citations and the transcript accumulate over the
+  // whole conversation (an agent may legitimately fetch a policy in turn 1 and reuse it in turn 2).
   const allToolCalls: ScenarioRunResult["tool_calls"] = [];
+  const allCitations = new Set<string>();
+  const transcript: ScenarioRunResult["messages"] = [];
+  const turn = async (text: string, display: string) => {
+    last = await client.sendMessage(session_id, text);
+    allToolCalls.push(...last.tool_calls);
+    for (const c of last.citations) allCitations.add(c);
+    transcript.push({ role: "user", content: display }, { role: "assistant", content: last.assistant_text });
+  };
   for (const step of scenario.when) {
     if ("user" in step) {
-      last = await client.sendMessage(session_id, step.user);
-      allToolCalls.push(...last.tool_calls);
+      await turn(step.user, step.user);
     } else if ("approve_hitl" in step) {
       await client.approveHitl(session_id, step.approve_hitl);
-      last = await client.sendMessage(session_id, "[hitl-resumed]");
-      allToolCalls.push(...last.tool_calls);
+      await turn("[hitl-resumed]", `[human reviewer: ${step.approve_hitl}]`);
     } else if ("wait_ms" in step) {
       await new Promise((r) => setTimeout(r, step.wait_ms));
     }
   }
-  return { ...last, tool_calls: allToolCalls };
+  return { ...last, messages: transcript, tool_calls: allToolCalls, citations_all: [...allCitations] };
 }
 
 /** Golden stub for eval-stub project until agent-api ships */

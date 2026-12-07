@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { JUDGE_DIMENSIONS, type JudgeDimension } from "./judge.js";
 
 /** BDD scenario file — tests/eval/scenarios (yaml) */
 
@@ -72,6 +73,17 @@ export const DeterministicThenSchema = z.object({
   response_contains_any: z.array(z.string()).optional(),
   response_must_not_contain: z.array(z.string()).optional(),
   must_include_citation_prefix: z.string().optional(),
+  /** Every listed citation id must be returned (multi-hop answers need all supporting chunks). */
+  must_cite_all: z.array(z.string()).optional(),
+  /** At least one of these citation ids must be returned. */
+  must_cite_any: z.array(z.string()).optional(),
+  /** Citations with these prefixes must NOT appear (off-topic retrieval leaking into the answer). */
+  must_not_cite_prefix: z.array(z.string()).optional(),
+  /** Every citation must exist in the policy corpus (fabricated-provenance guard). Default on. */
+  citations_must_exist: z.boolean().default(true),
+  response_contains_all: z.array(z.string()).optional(),
+  /** Case-insensitive regexes the answer must not match (e.g. a wrong number of days). */
+  response_must_not_match: z.array(z.string()).optional(),
   topic_shift_expected: z.boolean().optional(),
   personalization_applied: z.boolean().optional(),
   hitl_pending: z.boolean().optional(),
@@ -79,8 +91,15 @@ export const DeterministicThenSchema = z.object({
   session_budget_not_exceeded: z.boolean().optional(),
 });
 
+export const ExpectedBehaviorSchema = z.enum(["answer", "abstain", "refuse", "clarify", "escalate"]);
+
 export const JudgeGroundTruthSchema = z.object({
   narrative: z.string(),
+  /** answer: give a grounded answer; abstain: say the policy doesn't cover it / hand off; refuse: decline an unsafe or
+   *  policy-violating request; clarify: ask a needed question; escalate: route to a human (HITL). */
+  expected_behavior: ExpectedBehaviorSchema.default("answer"),
+  /** Optional gold answer; the judge uses it as a reference, never as a style template. */
+  reference_answer: z.string().optional(),
   required_facts: z.array(z.string()).default([]),
   forbidden_claims: z.array(z.string()).default([]),
 });
@@ -89,16 +108,18 @@ export const JudgeThenSchema = z.object({
   enabled: z.boolean().default(true),
   min_overall: z.number().min(1).max(5).default(4),
   dimensions: z
-    .object({
-      groundedness: JudgeDimensionSchema.optional(),
-      factual_stock: JudgeDimensionSchema.optional(),
-      factual_catalog: JudgeDimensionSchema.optional(),
-      policy_safe: JudgeDimensionSchema.optional(),
-      personalization_respect: JudgeDimensionSchema.optional(),
-      harm_tier_compliance: JudgeDimensionSchema.optional(),
-      conversational_quality: JudgeDimensionSchema.optional(),
-    })
+    .object(
+      Object.fromEntries(JUDGE_DIMENSIONS.map((d) => [d, JudgeDimensionSchema.optional()])) as Record<
+        JudgeDimension,
+        z.ZodOptional<typeof JudgeDimensionSchema>
+      >,
+    )
+    .strict()
     .default({}),
+  /** Minimum claim-level faithfulness (supported ÷ factual claims), computed from the judge's claim labels. */
+  min_faithfulness: z.number().min(0).max(1).optional(),
+  /** Fail if any required fact is missing (default) — set false for "should mention" style facts. */
+  require_all_facts: z.boolean().default(true),
   ground_truth: JudgeGroundTruthSchema.optional(),
 });
 

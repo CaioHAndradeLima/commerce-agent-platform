@@ -23,11 +23,19 @@ jobs:
       - run: pnpm typecheck
       - run: pnpm test
       - run: pnpm test:eval:stub
+      # Retrieval quality on the labelled golden set — deterministic, no LLM/key, gates on regression floors.
+      - name: RAG retrieval eval
+        run: pnpm eval:rag
+      - name: Job summary
+        if: always()
+        run: pnpm -s eval:report >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v7
         if: always()
         with:
           name: junit
-          path: reports/junit.xml
+          path: |
+            reports/junit.xml
+            reports/rag-retrieval.*
 
   terraform:
     runs-on: ubuntu-latest

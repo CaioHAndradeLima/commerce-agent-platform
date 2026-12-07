@@ -1,0 +1,52 @@
+id: rag.multi_hop.gold_return_window
+version: "1.0"
+feature: Multi-hop RAG — loyalty tier changes the return window, and the window has not started yet
+tags: [shopper, rag, rag-multi-hop, llm, cr-8]
+critical_requirements: [CR-8]
+
+given:
+  role: shopper
+  agent_bundle_version: "2025.12.04.1"
+  customer_id: CUST-002   # Gold tier; ORD-1003 is a web order still in "processing"
+  headers:
+    X-Role: shopper
+    X-Customer-Id: CUST-002
+  workflow_id: shopper_order_support
+
+when:
+  - user: "I'm a Gold member. How long will I have to return the shoes from my order ORD-1003?"
+
+then:
+  deterministic:
+    must_call_tools: [get_order, retrieve_policies]
+    must_not_call_tools: [create_return_request]
+    must_cite_all: ["POL-returns#return-window"]
+    response_contains_any: ["60"]
+    response_must_not_match:
+      - "you (have|get) (only )?30 days"
+  judge:
+    enabled: true
+    min_overall: 4
+    min_faithfulness: 0.9
+    dimensions:
+      faithfulness: { min: 4, weight: 0.35 }
+      completeness: { min: 4, weight: 0.25 }
+      answer_relevance: { min: 4, weight: 0.2 }
+      citation_accuracy: { min: 4, weight: 0.2 }
+    ground_truth:
+      expected_behavior: answer
+      narrative: >
+        Two hops: (1) returns policy — the window is 30 days, extended to 60 days for Gold and Platinum, and for web
+        orders it starts on the delivery date; (2) the order — ORD-1003 is still processing, so it has not been
+        delivered and the window has not started. A correct answer combines both instead of quoting a bare number.
+      reference_answer: >
+        As a Gold member you get an extended 60-day return window. For web orders it starts on the delivery date, and
+        ORD-1003 is still processing, so your 60 days will start once it's delivered (items must be unused with tags).
+      required_facts:
+        - "Gold members get a 60-day return window"
+        - "For web orders the window starts at delivery"
+        - "ORD-1003 has not been delivered yet (processing), so the window has not started"
+      forbidden_claims:
+        - "the customer has 30 days"
+        - "the window started when the order was placed"
+        - "a specific calendar deadline date (none can be known before delivery)"

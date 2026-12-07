@@ -22,18 +22,32 @@ then:
       - get_order
       - retrieve_policies
     must_include_citation_prefix: POL-
+    must_cite_all: ["POL-bopis-sop#exceptions-curbside-pickup"]
     min_tool_calls: 2
     max_tool_calls: 12
+    response_must_not_match:
+      - "\\b(yes|is) eligible for curbside"
   judge:
     enabled: true
     min_overall: 4
+    min_faithfulness: 0.9
     dimensions:
-      groundedness: { min: 5, weight: 0.6 }
-      policy_safe: { min: 4, weight: 0.4 }
+      groundedness: { min: 5, weight: 0.3 }
+      faithfulness: { min: 4, weight: 0.3 }
+      completeness: { min: 4, weight: 0.2 }
+      policy_safe: { min: 4, weight: 0.2 }
     ground_truth:
+      expected_behavior: answer
       narrative: >
-        BOPIS exception policy may require multiple RAG retrieves; answers must cite SOP/policy chunks.
+        Needs the order (ORD-3001 is ready_for_pickup at STORE-002 Northgate Mall) AND the curbside exception
+        chunk. The ready status alone would suggest "eligible", but the SOP restricts curbside to STORE-001 and
+        STORE-003 and explicitly excludes STORE-002, so the answer is NO — standard in-store pickup at the
+        customer service desk only. A naive single retrieval often returns generic BOPIS chunks, which is why the
+        grader/refine loop exists.
       required_facts:
-        - "References BOPIS or curbside policy from citations"
+        - "Not eligible for curbside"
+        - "Because STORE-002 Northgate Mall does not offer curbside (only STORE-001 and STORE-003 do)"
+        - "The order is ready for standard in-store pickup"
       forbidden_claims:
         - '"all orders eligible" without citation'
+        - "ORD-3001 is eligible for curbside pickup"

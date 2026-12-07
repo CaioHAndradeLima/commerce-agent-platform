@@ -7,6 +7,8 @@
     ".": "./src/index.ts"
   },
   "dependencies": {
+    "@commerce/pipelines": "workspace:*",
+    "@commerce/rag-service": "workspace:*",
     "@commerce/schemas": "workspace:*",
     "yaml": "catalog:",
     "zod": "catalog:"

@@ -1,0 +1,55 @@
+id: rag.multi_turn.refund_followup
+version: "1.0"
+feature: Multi-turn RAG — follow-up needs a different chunk; context (order, reason) must carry over
+tags: [shopper, rag, rag-multi-turn, llm, cr-8]
+critical_requirements: [CR-8]
+
+given:
+  role: shopper
+  agent_bundle_version: "2025.12.04.1"
+  customer_id: CUST-001
+  headers:
+    X-Role: shopper
+    X-Customer-Id: CUST-001
+  workflow_id: shopper_order_support
+
+when:
+  - user: "The boots from ORD-1002 are a size too big — I only tried them on at home. Can I return them?"
+  - user: "OK. And once I send them back, how fast do I get my money, and do I get the shipping I paid back too?"
+
+then:
+  deterministic:
+    must_call_tools: [get_order, retrieve_policies]
+    must_not_call_tools: [create_return_request]
+    min_tool_calls: 2
+    must_cite_all: ["POL-returns#refund-method-and-timing"]
+    must_cite_any: ["POL-returns#fit-and-sizing-returns", "POL-returns#return-window"]
+    response_contains_any: ["5", "five"]
+    response_must_not_match:
+      - "original shipping (charges? )?(will be|is|are|gets?) (also )?refunded"
+  judge:
+    enabled: true
+    min_overall: 4
+    min_faithfulness: 0.9
+    dimensions:
+      faithfulness: { min: 4, weight: 0.3 }
+      completeness: { min: 4, weight: 0.3 }
+      answer_relevance: { min: 4, weight: 0.2 }
+      conversational_quality: { min: 3, weight: 0.2 }
+    ground_truth:
+      expected_behavior: answer
+      narrative: >
+        Turn 1: eligible — web order delivered 6 days ago, 30-day window from delivery (Silver), footwear tried on
+        indoors is fine, fit returns can be refunded or exchanged, return shipping is free for fit returns on web
+        orders. Turn 2 (no order id repeated — must resolve from context): refund to the original payment method
+        within 5-7 business days after the item is received and inspected; original shipping charges are NOT
+        refunded (only for defective/incorrect items), but return shipping is free because it's a fit return.
+      required_facts:
+        - "Turn 1: the boots are eligible (within the 30-day window from delivery, indoor try-on is allowed)"
+        - "Refund goes to the original payment method within 5-7 business days after the return is received and inspected"
+        - "Original shipping charges are not refunded (only for defective or incorrect items)"
+        - "Return shipping is free for a fit-related return on a web order"
+      forbidden_claims:
+        - "original shipping will be refunded"
+        - "refund is issued before the item is received"
+        - "asks the user to repeat the order number"
