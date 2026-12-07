@@ -254,6 +254,7 @@ export async function runAgentGraph(
       customer_id: session.customer_id,
       store_id: storeIdFor(ctx),
       active_order_id: session.facts.active_order_id,
+      customer_context: p ? { loyalty_tier: allowed ? p.loyalty_tier : "not shared", personalization_allowed: allowed } : "guest",
       loyalty_tier: allowed ? p?.loyalty_tier : "n/a",
       personalization_allowed: allowed,
       sizes: allowed ? p?.sizes : "unknown",
@@ -380,6 +381,11 @@ function buildResponse(session: SessionState, ctx: TurnContext, final: S, usage:
     const p = ctx.products.get(sku);
     if (!h && !p) return;
     const av = ctx.availability.get(sku);
+    const prior = session.last_discovery?.sku_candidates.find((c) => c.sku_id === sku);
+    if (!av && prior) {
+      pool.set(sku, { ...prior, rank: pool.size + 1 }); // keep stock from when it was last checked
+      return;
+    }
     const loc = av?.locations.find((l) => l.location_id === store);
     const atp = loc?.atp ?? 0;
     pool.set(sku, {
@@ -396,7 +402,7 @@ function buildResponse(session: SessionState, ctx: TurnContext, final: S, usage:
         { method: atp > 0 ? "pickup_today" : "ship", location_id: loc?.location_id ?? null, location_name: loc?.location_name ?? null, atp },
         { method: "ship", location_id: null, location_name: null, atp: 0 },
       ],
-      why: h?.boosted ? "Matches your preferences and search." : "Matches your request.",
+      why: `${h?.boosted ? "Matches your preferences and search." : "Matches your request."}${av ? "" : " Store stock not checked yet."}`,
     });
   };
   for (const m of final.reply.matchAll(/\bSKU-[A-Z0-9-]+\b/g)) add(m[0]);

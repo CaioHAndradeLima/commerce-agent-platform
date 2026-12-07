@@ -9,12 +9,23 @@ model_list:
       api_key: os.environ/OPENAI_API_KEY
   - model_name: fast
     litellm_params:
-      model: anthropic/claude-haiku-4-5
+      model: anthropic/claude-haiku-5-5
       api_key: os.environ/ANTHROPIC_API_KEY
+      additional_drop_params: [temperature, top_p]   # rejected by current Claude models
   - model_name: fast-openai
     litellm_params:
       model: openai/gpt-4.1-mini
       api_key: os.environ/OPENAI_API_KEY
+  - model_name: fast-anthropic              # cheap tier: router + worker agents
+    litellm_params:
+      model: anthropic/claude-haiku-5-5
+      api_key: os.environ/ANTHROPIC_API_KEY
+      additional_drop_params: [temperature, top_p]
+  - model_name: reasoning-anthropic         # escalation tier + LLM-as-judge
+    litellm_params:
+      model: anthropic/claude-opus-5-5
+      api_key: os.environ/ANTHROPIC_API_KEY
+      additional_drop_params: [temperature, top_p]
   - model_name: fast-gemini
     litellm_params:
       model: gemini/gemini-3.5-flash-lite
@@ -29,8 +40,9 @@ model_list:
       api_key: os.environ/OPENAI_API_KEY
   - model_name: reasoning
     litellm_params:
-      model: anthropic/claude-sonnet-4-5
+      model: anthropic/claude-opus-5-5
       api_key: os.environ/ANTHROPIC_API_KEY
+      additional_drop_params: [temperature, top_p]   # rejected by current Claude models
   - model_name: reasoning-openai
     litellm_params:
       model: openai/gpt-4.1
@@ -44,6 +56,7 @@ router_settings:
     - reasoning: [fast]
     - reasoning-openai: [fast-openai]
     - reasoning-gemini: [fast-gemini]
+    - reasoning-anthropic: [fast-anthropic]
 
 litellm_settings:
   drop_params: true

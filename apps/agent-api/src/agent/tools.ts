@@ -77,6 +77,12 @@ function compact(value: unknown, max = 6000): string {
   return s.length > max ? `${s.slice(0, max)}…(truncated)` : s;
 }
 
+/** Trace record for agent-local tools so audit + judge see what they did (catalog tools are recorded by runTool). */
+function recordLocal(ctx: TurnContext, agent: string, name: string, args: unknown, result: unknown, harm = "green", ok = true) {
+  const s = typeof result === "string" ? result : JSON.stringify(result);
+  ctx.records.push({ name, harm_tier: harm, args, ok, result_summary: s.length > 700 ? `${s.slice(0, 700)}…` : s, latency_ms: 0, turn_id: ctx.turnId, node: agent });
+}
+
 function errText(err: unknown): string {
   return `ERROR: ${err instanceof Error ? err.message : String(err)}. Tell the user briefly if it matters, or try another approach.`;
 }
@@ -92,6 +98,10 @@ function catalogTool(name: ToolName, ctx: TurnContext, agent: string): Structure
           if (ctx.session.role !== "associate" && args.customer_id !== ctx.session.customer_id) {
             return "ERROR: you can only list orders for the signed-in customer.";
           }
+        }
+        if (name === "recommend_similar" && typeof args.sku_id === "string" && !ctx.availability.has(args.sku_id)) {
+          const av = await runTool(ctx.execute, "get_availability", { sku_id: args.sku_id }, { actor: ctx.session.role }, ctx.turnId, agent, ctx.records);
+          collect("get_availability", av, ctx);
         }
         if (name === "search_products") {
           args.limit ??= 8;
@@ -229,18 +239,11 @@ function sessionTools(ctx: TurnContext, agent: string): Record<string, Structure
             ctx.products.set(p.sku_id, p);
             ctx.seenSkus.add(p.sku_id);
           }
-          ctx.records.push({
-            name: "search_products",
-            harm_tier: "green",
-            args: { browse: { category, audience, text } },
-            ok: true,
-            result_summary: `${rows.length} catalog rows`,
-            latency_ms: 0,
-            turn_id: ctx.turnId,
-            node: agent,
-          });
-          if (!rows.length) return "No products match those filters. Try a broader browse (drop text or audience).";
-          return compact(
+          if (!rows.length) {
+            recordLocal(ctx, agent, "search_products", { browse: { category, audience, text } }, "0 rows");
+            return "No products match those filters. Try a broader browse (drop text or audience).";
+          }
+          const out = compact(
             rows.map((p) => ({
               sku_id: p.sku_id,
               title: p.title,
@@ -249,8 +252,11 @@ function sessionTools(ctx: TurnContext, agent: string): Record<string, Structure
               on_sale: p.on_sale,
               sizes: p.attributes.sizes,
               color: p.attributes.color,
+              material: p.attributes.material,
             })),
           );
+          recordLocal(ctx, agent, "search_products", { browse: { category, audience, text } }, out);
+          return out;
         } catch (err) {
           return errText(err);
         }
@@ -302,6 +308,7 @@ function sessionTools(ctx: TurnContext, agent: string): Record<string, Structure
           s.facts.active_sku = p.sku_id;
           s.checkout = null;
           ctx.bagChanged = true;
+          recordLocal(ctx, agent, "add_to_bag", { sku_id, size: chosen, qty: qty ?? 1 }, bagSummary(s));
           return `Added. Bag now: ${bagSummary(s)}`;
         } catch (err) {
           return errText(err);
@@ -369,6 +376,7 @@ function sessionTools(ctx: TurnContext, agent: string): Record<string, Structure
             status,
           };
           ctx.checkedOut = true;
+          recordLocal(ctx, agent, "checkout", { fulfillment }, s.checkout, status === "awaiting_hold_approval" ? "orange" : "green");
           return compact({ ...s.checkout, note: `Payment is completed on the secure checkout page (the assistant never takes card details).${stockNote}` });
         } catch (err) {
           return errText(err);
@@ -386,6 +394,7 @@ function sessionTools(ctx: TurnContext, agent: string): Record<string, Structure
         const loc = location_id ?? storeIdFor(ctx);
         ctx.hitl = newHitl(s, "create_hold", "orange", { sku_id, location_id: loc, qty: qty ?? 1, customer_id: s.customer_id ?? undefined }, `Soft hold on ${sku_id} at ${loc}`, false);
         ctx.seenSkus.add(sku_id);
+        recordLocal(ctx, agent, "request_hold", { sku_id, qty: qty ?? 1, location_id: loc }, { status: "pending_manager_approval", action_id: ctx.hitl.action_id }, "orange");
         return "Hold proposed — pending manager approval. Tell the user it needs approval; do not say it is placed.";
       },
       {
@@ -402,6 +411,7 @@ function sessionTools(ctx: TurnContext, agent: string): Record<string, Structure
         const cites = ctx.policies.flatMap((p) => p.citations);
         ctx.hitl = newHitl(s, "create_return_request", "critical", { order_id, lines, reason, policy_citations: cites }, `Return request for ${order_id}`, true, cites);
         s.facts.active_order_id = order_id;
+        recordLocal(ctx, agent, "request_return", { order_id, lines, reason }, { status: "pending_supervisor_approval", action_id: ctx.hitl.action_id, policy_citations: cites }, "critical");
         const basis = ctx.policies.flatMap((p) => p.answer_bullets).slice(0, 2).map((b) => `${b.text} [${b.citation_id}]`).join(" ");
         return `Return request PREPARED (not submitted). Pending supervisor review and approval. Tell the user exactly that, and restate the policy basis: ${basis || "see return policy"}`;
       },

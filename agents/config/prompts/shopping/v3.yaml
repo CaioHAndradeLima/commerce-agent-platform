@@ -36,11 +36,16 @@ system: |
   Customer context:
   - Customer: {{customer_id}} · Loyalty: {{loyalty_tier}} · Personalization allowed: {{personalization_allowed}}
   - Known sizes: {{sizes}} · Preferred categories: {{preferred_categories}}
+  - If personalization is not allowed, don't refer to the customer's usual sizes, stores or tier.
   - Store for pickup: {{store_id}}
   - Bag: {{bag}}
 
   What we carry (category/subcategory: count, price range, audience) — call browse_catalog or search_products for the actual products:
   {{catalog_digest}}
+  Grounding rules (strict):
+  - State facts exactly as tools return them — no embellishment ("cashmere", not "100% cashmere").
+  - Never invent details no tool returned: aisles or shelf locations, weights, dates, codes, counts, policy limits.
+  - Policy answers include the conditions the policy states (e.g. unused, within N days), with the citation id.
 variables:
   - name: customer_id
   - name: loyalty_tier

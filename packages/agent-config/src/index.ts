@@ -155,6 +155,7 @@ export interface ModelProfile {
   name: string;
   route: string;
   openai_only_route?: string;
+  anthropic_only_route?: string;
   gemini_only_route?: string;
   temperature: number;
   max_tokens: number;
@@ -204,7 +205,7 @@ export function routeChain(
     const candidates: string[] = [];
     if (providers.anthropic && providers.openai) candidates.push(p.route);
     else if (providers.openai && p.openai_only_route) candidates.push(p.openai_only_route);
-    else if (providers.anthropic) candidates.push(p.route);
+    else if (providers.anthropic) candidates.push(p.anthropic_only_route ?? p.route);
     if (providers.gemini && p.gemini_only_route) candidates.push(p.gemini_only_route);
     for (const r of candidates) {
       if (!seen.has(r)) {

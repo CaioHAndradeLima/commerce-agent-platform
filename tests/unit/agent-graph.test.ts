@@ -109,6 +109,11 @@ describe("model routing (key-aware fallback chain)", () => {
     expect(routeChain("router", profiles, g).map((r) => r.route)).toEqual(["fast-gemini"]);
     expect(routeChain("reasoning", profiles, g).map((r) => r.route)).toEqual(["reasoning-gemini", "fast-gemini"]);
   });
+  it("Anthropic key: Claude Haiku tier first, Claude Opus for reasoning, Gemini as cross-provider fallback", () => {
+    const g = { anthropic: true, openai: false, gemini: true };
+    expect(routeChain("router", profiles, g).map((r) => r.route)).toEqual(["fast-anthropic", "fast-gemini"]);
+    expect(routeChain("reasoning", profiles, g).map((r) => r.route)).toEqual(["reasoning-anthropic", "reasoning-gemini", "fast-anthropic", "fast-gemini"]);
+  });
   it("OpenAI-only gateway never routes to Anthropic groups", () => {
     const routes = routeChain("reasoning", profiles, { anthropic: false, openai: true, gemini: false }).map((r) => r.route);
     expect(routes[0]).toBe("reasoning-openai");

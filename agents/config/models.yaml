@@ -3,36 +3,40 @@ profile_sets:
   default:
     router:                               # cheapest tier: tiny structured jobs (supervisor plan, RAG grader)
       route: fast
+      anthropic_only_route: fast-anthropic
       openai_only_route: fast-openai
       gemini_only_route: fast-gemini
       temperature: 0
-      max_tokens: 256
+      max_tokens: 2048                    # cap only; includes adaptive thinking on Claude
       timeout_ms: 8000
       structured_output: true
       fallback_profile: fast
       cost_class: low
     fast:
       route: fast                         # LiteLLM model_name group (infra/local/litellm.config.yaml)
+      anthropic_only_route: fast-anthropic
       gemini_only_route: fast-gemini      # used when the gateway only has a Gemini key
       openai_only_route: fast-openai      # used when the gateway has no Anthropic key (§19.2 key-aware routing)
       temperature: 0.2
-      max_tokens: 1024
+      max_tokens: 4096
       timeout_ms: 15000
       structured_output: true
       fallback_profile: economical        # only if gateway + allow_degrade (§19.2)
       cost_class: low
     reasoning:
       route: reasoning
+      anthropic_only_route: reasoning-anthropic
       openai_only_route: reasoning-openai
       gemini_only_route: reasoning-gemini
       temperature: 0.3
-      max_tokens: 4096
-      timeout_ms: 45000
+      max_tokens: 16000
+      timeout_ms: 60000
       structured_output: true
       fallback_profile: fast              # structured-capable fast only
       cost_class: high
     economical:
       route: fast-openai                  # OpenAI-only cheap path when no Anthropic key
+      anthropic_only_route: fast-anthropic
       openai_only_route: fast-openai
       gemini_only_route: fast-gemini
       temperature: 0.1
