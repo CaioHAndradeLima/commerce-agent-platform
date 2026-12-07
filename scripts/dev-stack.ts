@@ -1,5 +1,5 @@
 /**
- * Local development without Docker: every service in watch mode on its README §2 port.
+ * Local development without Docker: every service in watch mode on its SPEC §2 port.
  * Usage: pnpm dev:stack   (stop the Docker stack first — ports are shared)
  * rag-service uses Qdrant on :6333 if reachable, otherwise an in-memory index.
  */

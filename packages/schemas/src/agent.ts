@@ -6,7 +6,7 @@ import {
   RoleSchema,
 } from "./commerce.js";
 
-/** Structured layers between graph nodes (README §11). */
+/** Structured layers between graph nodes (SPEC §11). */
 
 export const WorkflowIdSchema = z.enum([
   "shopper_discovery",
@@ -295,7 +295,7 @@ export const BagSchema = z.object({
 });
 export type Bag = z.infer<typeof BagSchema>;
 
-/** Checkout hand-off — no payment is taken by the agent (README §1: no payment processing). */
+/** Checkout hand-off — no payment is taken by the agent (SPEC §1: no payment processing). */
 export const CheckoutSummarySchema = z.object({
   checkout_id: z.string(),
   fulfillment: z.enum(["ship", "pickup"]),

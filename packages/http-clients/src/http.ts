@@ -1,4 +1,4 @@
-/** Downstream HTTP policy (README §19.5): timeouts, retries on 502/503/connect, circuit breaker. */
+/** Downstream HTTP policy (SPEC §19.5): timeouts, retries on 502/503/connect, circuit breaker. */
 
 export const TOOL_TIMEOUT_MS = Number(process.env.TOOL_TIMEOUT_MS ?? 3000);
 export const RAG_TIMEOUT_MS = Number(process.env.RAG_TIMEOUT_MS ?? 2000);

@@ -38,7 +38,7 @@ interface Doc {
   len: number;
 }
 
-/** BM25 over weighted fields — keyword v1 per README §15 open decision #2. */
+/** BM25 over weighted fields — keyword v1 per SPEC §15 open decision #2. */
 export class ProductIndex {
   private docs: Doc[] = [];
   private df = new Map<string, number>();

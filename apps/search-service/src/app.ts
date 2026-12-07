@@ -3,7 +3,7 @@ import { SearchRequestSchema, type Product } from "@commerce/schemas";
 import { catalogClient, urlsFromEnv } from "@commerce/http-clients";
 import { ProductIndex } from "./index-engine.js";
 
-/** catalog_search_index pipeline (README §8.2): pull mock-catalog → in-memory index. */
+/** catalog_search_index pipeline (SPEC §8.2): pull mock-catalog → in-memory index. */
 export async function indexFromCatalog(index: ProductIndex, catalogUrl: string) {
   const client = catalogClient(catalogUrl);
   const all: Product[] = [];

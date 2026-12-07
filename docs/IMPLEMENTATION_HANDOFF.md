@@ -7,7 +7,7 @@ You are implementing **commerce-agent-platform** — an interview/portfolio **om
 ## Repository
 
 - **Path:** `commerce-agent-platform` (git clone from GitHub `CaioHAndradeLima/commerce-agent-platform` if needed)
-- **Authoritative spec:** `README.md` (spec **v7**)
+- **Authoritative spec:** `docs/SPEC.md` (spec **v7**)
 - **Also read:** `docs/testing.md`, `docs/frontend-mcp-and-stack.md`, `docs/makefile-and-cli.md` (if present), `.env.example`, `tests/eval/scenarios/_manifest.yaml`
 
 ## Mission
@@ -90,7 +90,7 @@ Use IDs from `packages/test-fixtures/src/seed-ids.ts` — **eval scenarios depen
 | CR-6 | Mock OMS + return request |
 | CR-7 | POS = `channel: pos` orders + `X-Store-Id` headers (no POS app) |
 | CR-8 | RAG service + ingest pipeline |
-| CR-9 | Memory L0–L3 (see README §10) |
+| CR-9 | Memory L0–L3 (see SPEC §10) |
 | CR-10 | Named LangGraph workflows |
 | CR-11 | LLM-as-judge eval (already scaffolded) |
 | CR-12 | Versioned YAML agents, prompts, models (§17) |
@@ -120,7 +120,7 @@ Use IDs from `packages/test-fixtures/src/seed-ids.ts` — **eval scenarios depen
 
 `topic_shift` → `supervisor` → worker agents (`shopping`, `inventory`, `orders`) → optional **`rag_refine` loop (max 3)** → `memory_compress` → `context_prune` → formatter
 
-### Memory (README §10)
+### Memory (SPEC §10)
 
 - **L0:** LangGraph checkpoint (SQLite local, DocumentDB AWS later)
 - **L1:** Session facts (24h TTL) — topic slice cleared on topic shift
@@ -229,7 +229,7 @@ Scripts exist under `scripts/` (`local-up`, `aws-*`, `env-init`). Add/finish `Ma
 
 ## Behavior rules for you (the implementing agent)
 
-1. **Read `README.md` sections** before coding each subsystem (§5 contracts, §10–11, §17, §19, §21–22).
+1. **Read `docs/SPEC.md` sections** before coding each subsystem (§5 contracts, §10–11, §17, §19, §21–22).
 2. **Match eval scenario IDs** and seed IDs exactly.
 3. **No hallucinated inventory/orders** — tools must back every fact.
 4. **Cite policies** via `citation_id` from rag-service.

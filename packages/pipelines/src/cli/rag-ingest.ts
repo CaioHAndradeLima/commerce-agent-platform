@@ -1,5 +1,5 @@
 #!/usr/bin/env tsx
-/** rag_ingest pipeline (README §8.2): data/seed/policies/** → Qdrant policies_v1 + data/rag/manifest.json */
+/** rag_ingest pipeline (SPEC §8.2): data/seed/policies/** → Qdrant policies_v1 + data/rag/manifest.json */
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";

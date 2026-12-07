@@ -82,7 +82,7 @@ async function qdrantBackend(chunks: PolicyChunk[]): Promise<Backend> {
   };
 }
 
-/** Policy RAG (README §5.1). Retrieval only — never calls an LLM. */
+/** Policy RAG (SPEC §5.1). Retrieval only — never calls an LLM. */
 export async function buildApp(opts: { backend?: "memory" | "qdrant" | "auto"; policyDir?: string } = {}) {
   const policyDir = opts.policyDir ?? process.env.POLICY_DIR ?? path.join(REPO_ROOT, "data/seed/policies");
   const chunks = loadPolicyChunks(policyDir, REPO_ROOT);

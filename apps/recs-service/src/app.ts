@@ -9,7 +9,7 @@ const Query = z.object({
   limit: z.coerce.number().int().positive().max(20).default(4),
 });
 
-/** Rule-based recs (README §1: same API reserved for a future ML model). */
+/** Rule-based recs (SPEC §1: same API reserved for a future ML model). */
 export function buildApp(opts: { urls?: ServiceUrls } = {}) {
   const clients = createClients(opts.urls ?? urlsFromEnv());
   const app = createService({ name: "recs-service", health: () => ({ strategy: "rules-v1" }) });

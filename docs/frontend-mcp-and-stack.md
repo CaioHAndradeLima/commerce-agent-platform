@@ -6,7 +6,7 @@ Answers three planning questions for the role (**TypeScript/Node backend**, **Re
 
 ## Was MCP in the plan before?
 
-**No.** It is **in scope from spec v7** as a first-class integration surface (§21 in `README.md`).
+**No.** It is **in scope from spec v7** as a first-class integration surface (§21 in `docs/SPEC.md`).
 
 ---
 
@@ -104,7 +104,7 @@ We **do not** require the React UI to use MCP; the UI talks **REST** to `agent-a
 
 - `docs/mcp/README.md` — how to connect from Cursor (`mcp.json` snippet)
 - `make mcp-dev` — run stdio server locally
-- CR-14 in README
+- CR-14 in docs/SPEC.md
 
 ---
 

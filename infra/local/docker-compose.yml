@@ -1,4 +1,4 @@
-# Local runtime map (README §2). Same images, hostnames, and ports as ECS (infra/terraform/aws).
+# Local runtime map (SPEC §2). Same images, hostnames, and ports as ECS (infra/terraform/aws).
 # make local-up  →  docker compose -f infra/local/docker-compose.yml --env-file .env up -d --build --wait
 
 name: commerce-agent-platform
